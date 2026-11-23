@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { PageHero } from "@/components/ui/PageHero";
 import { ButtonLink } from "@/components/ui/Button";
+import { BaseNetwork, VisionStatement } from "@/components/company/BaseNetwork";
 import type { Locale } from "@/i18n/locales";
 import { company } from "@/content/company";
 import { pageMetadata } from "@/lib/seo";
@@ -32,7 +33,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               [formatNumber(locale, company.figures.monthlyExportVolume), t("figures.monthly")],
               [formatNumber(locale, company.figures.parkingAreaSqm), t("figures.yard")],
               [company.figures.plateServiceStations, t("figures.stations")],
-              [company.figures.branchCount, t("figures.branches")],
+              [company.bases.length, t("figures.branches")],
             ].map(([value, label]) => (
               <div key={String(label)} className="bg-white p-5"><p className="text-3xl font-semibold">{value}</p><p className="mt-2 text-sm text-steel-500">{label}</p></div>
             ))}
@@ -41,19 +42,21 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         </div>
       </section>
       <section className="bg-ink-900 py-section text-white">
-        <div className="container-site grid gap-10 md:grid-cols-3">
-          {[
-            [t("philosophyTitle"), t("philosophy")],
-            [t("visionTitle"), t("vision")],
-            [t("missionTitle"), t("mission.1")],
-          ].map(([title, body]) => <div key={title}><p className="label-mono text-signal-500">{title}</p><p className="mt-5 text-xl leading-8">{body}</p></div>)}
+        <div className="container-site">
+          <VisionStatement />
+          <div className="mt-14 grid gap-10 border-t border-white/10 pt-10 md:grid-cols-2">
+            {[
+              [t("philosophyTitle"), t("philosophy")],
+              [t("missionTitle"), t("mission.1")],
+            ].map(([title, body]) => <div key={title}><p className="label-mono text-signal-500">{title}</p><p className="mt-5 text-xl leading-8">{body}</p></div>)}
+          </div>
         </div>
       </section>
       <section className="container-site py-section">
         <h2 className="text-display-md font-semibold">{t("branchesTitle")}</h2>
         <p className="mt-4 text-steel-500">{t("branchesLead")}</p>
-        <div className="mt-8 grid gap-px border border-porcelain-300 bg-porcelain-300 sm:grid-cols-2 lg:grid-cols-5">
-          {company.branches.map((branch) => <div key={branch} className="bg-white p-6"><p className="font-semibold">{branch}</p></div>)}
+        <div className="mt-8">
+          <BaseNetwork />
         </div>
         <ButtonLink href="/contact" className="mt-8">{t("ctaButton")}</ButtonLink>
       </section>

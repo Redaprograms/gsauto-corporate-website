@@ -60,8 +60,29 @@ export const company = {
     zhVerified: false,
   },
 
-  /** Cities listed as branch locations on the legacy Company Profile page. */
-  branches: ["Guangzhou (Baiyun)", "Foshan", "Taiyuan", "Khorgos", "Kashi"] as const,
+  /**
+   * Company bases, as supplied by GSAUTO (2026-11-23). Names and notes are
+   * translated in the "bases" message namespace. Cities abroad are not named
+   * where the company gave only the country.
+   */
+  bases: [
+    { key: "guangzhou", region: "china", headquarters: true },
+    { key: "foshan", region: "china" },
+    { key: "taiyuan", region: "china" },
+    { key: "jilin", region: "china" },
+    { key: "khorgos", region: "china" },
+    { key: "kashgar", region: "china" },
+    { key: "dubai", region: "international" },
+    { key: "djibouti", region: "international" },
+    { key: "ethiopia", region: "international" },
+    { key: "hungary", region: "international" },
+  ] as const satisfies readonly { key: string; region: "china" | "international"; headquarters?: boolean }[],
+
+  /** Company vision, as displayed at the Guangzhou headquarters. */
+  vision: {
+    zh: "做中国最优秀的汽车出口服务商",
+    en: "To be China’s most outstanding automobile export service provider",
+  },
 
   /**
    * Figures stated by the company on its legacy Company Profile page.
@@ -72,7 +93,6 @@ export const company = {
     monthlyExportVolume: 1000, // "exports more than 1,000 vehicles ... on average every month"
     parkingAreaSqm: 5000, // "5000 square meters of large-scale free parking"
     plateServiceStations: 2, // "2 comfortable license plate service stations"
-    branchCount: 5,
   },
 
   website: "https://auto.gs.cn",

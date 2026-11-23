@@ -85,7 +85,7 @@
       "label": "L’entreprise en bref",
       "monthly": "véhicules exportés par mois en moyenne¹",
       "yard": "m² de parc de véhicules à Canton¹",
-      "branches": "sites répartis en Chine¹",
+      "branches": "bases en Chine et à l’étranger¹",
       "chain": "services d’exportation sous un seul contrat",
       "footnote": "¹ Selon l’entreprise. Les chiffres sont mis à jour périodiquement.",
       "countries": "pays de destination desservis¹"
@@ -131,7 +131,8 @@
       "lead": "Nous avons livré des véhicules à des clients au Moyen-Orient, en Afrique, en Asie centrale, en Europe et en Amérique latine, par voie maritime et terrestre, et nous accueillons les demandes d’autres régions.",
       "cta": "Notre présence internationale",
       "origin": "Origine",
-      "destinations": "Destinations desservies, notamment"
+      "destinations": "Destinations desservies, notamment",
+      "bases": "Nos bases"
     },
     "news": {
       "eyebrow": "Actualités et analyses",
@@ -426,12 +427,12 @@
       "monthly": "véhicules exportés par mois en moyenne, issus des principaux constructeurs chinois",
       "yard": "mètres carrés de parc de véhicules",
       "stations": "stations d’immatriculation",
-      "branches": "sites"
+      "branches": "bases en Chine et à l’étranger"
     },
     "philosophyTitle": "Philosophie",
     "philosophy": "Le service d’abord. L’efficacité d’abord.",
     "visionTitle": "Vision",
-    "vision": "Devenir le premier prestataire de services d’exportation automobile intégrés à Canton.",
+    "vision": "Devenir le meilleur prestataire de services d’exportation automobile de Chine.",
     "missionTitle": "Mission",
     "mission": {
       "1": "Construire une plateforme de services professionnelle et complète pour la chaîne d’approvisionnement automobile.",
@@ -453,24 +454,12 @@
         "body": "Un grand parc de véhicules et nos propres stations d’immatriculation nous permettent de maîtriser la préparation."
       },
       "network": {
-        "title": "Réseau de sites",
-        "body": "Nos sites de Canton, Foshan, Taiyuan, Khorgos et Kashgar desservent à la fois les routes maritimes et les routes terrestres vers l’Asie centrale."
+        "title": "Bases en Chine et à l’étranger",
+        "body": "Nos bases de Canton, Foshan, Taiyuan, Jilin, Khorgos et Kachgar, ainsi que de Dubaï, Djibouti, Éthiopie et Hongrie, desservent les routes maritimes et les routes terrestres vers l’Asie centrale."
       }
     },
-    "branchesTitle": "Nos sites",
-    "branchesLead": "Nos sites offrent des services d’exportation efficaces et économiques, adaptés aux besoins de chaque client.",
-    "branches": {
-      "guangzhou": "Canton (Baiyun)",
-      "guangzhouNote": "Siège",
-      "foshan": "Foshan",
-      "foshanNote": "Province du Guangdong",
-      "taiyuan": "Taiyuan",
-      "taiyuanNote": "Province du Shanxi",
-      "khorgos": "Khorgos",
-      "khorgosNote": "Xinjiang · porte terrestre vers le Kazakhstan",
-      "kashi": "Kashgar (Kashi)",
-      "kashiNote": "Xinjiang · porte d’entrée de l’Asie centrale"
-    },
+    "branchesTitle": "Nos bases",
+    "branchesLead": "Depuis notre siège de Canton, nos bases en Chine et à l’étranger offrent des services d’exportation efficaces et économiques, adaptés aux besoins de chaque client.",
     "facilitiesTitle": "Installations",
     "facilitiesBody": "Les photos officielles de notre parc, de nos stations d’immatriculation et de nos bureaux seront ajoutées ici dès que l’entreprise les aura fournies.",
     "ctaTitle": "Venez nous voir à Canton",
@@ -482,7 +471,7 @@
     "metaDescription": "GSAUTO exporte des véhicules depuis Canton vers des clients au Moyen-Orient, en Afrique, en Asie centrale, en Europe et en Amérique latine, par voie maritime et terrestre.",
     "eyebrow": "Activité internationale",
     "title": "Des routes d’exportation de la Chine vers le monde.",
-    "lead": "Depuis notre base de Canton et nos sites aux portes terrestres de l’ouest de la Chine, nous livrons des véhicules par mer et par voie terrestre. Les pays ci-dessous sont des destinations vers lesquelles nous avons déjà expédié ; nous accueillons les demandes de toutes les régions.",
+    "lead": "Depuis notre siège de Canton et nos bases en Chine et à l’étranger, nous livrons des véhicules par mer et par voie terrestre. Les pays ci-dessous sont des destinations déjà desservies ; nous accueillons les demandes de toutes les régions.",
     "boardTitle": "Destinations desservies",
     "boardNote": "Liste des pays de destination publiée par l’entreprise. Liste non exhaustive.",
     "regions": {
@@ -532,7 +521,9 @@
     "originCity": "Canton, Chine",
     "ctaTitle": "Votre pays ne figure pas dans la liste ?",
     "ctaBody": "Indiquez-nous la destination : nous vérifierons les itinéraires, les documents et les exigences d’importation.",
-    "ctaButton": "Parlez-nous de votre marché"
+    "ctaButton": "Parlez-nous de votre marché",
+    "basesTitle": "Nos bases",
+    "basesLead": "Notre siège de Canton travaille avec des bases dans toute la Chine, dont les portes terrestres occidentales de Khorgos et Kachgar, et avec des bases aux Émirats arabes unis, à Djibouti, en Éthiopie et en Hongrie."
   },
   "news": {
     "metaTitle": "Actualités et analyses",
@@ -739,7 +730,7 @@
       "GBP": "Livre sterling"
     },
     "convertedFrom": "Conversion approximative de {price}.",
-    "yardNote": "Prix départ de notre parc de Canton (EXW). Documents d’export, transport intérieur et fret sont chiffrés séparément."
+    "yardNote": "Prix départ du lieu où se trouve le véhicule en Chine (EXW). Documents d’export, acheminement jusqu’au port et fret sont chiffrés séparément."
   },
   "dock": {
     "call": "Appeler",
@@ -946,7 +937,7 @@
     "inquiryBody": "Indiquez-nous votre pays de destination. Nous confirmerons la disponibilité du véhicule et chiffrerons les documents d’export et le transport.",
     "detailsTitle": "Détails du véhicule",
     "detailsNote": "Ces informations proviennent de notre gestion de stock. Merci de confirmer tout point important avec notre équipe commerciale avant l’achat.",
-    "summary": "{condition, select, used {Occasion} other {Neuf}} : {name} {year}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, première immatriculation {registered}} other {}}. En stock dans notre parc de Canton, prêt à l’export.",
+    "summary": "{condition, select, used {Occasion} other {Neuf}} : {name} {year}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, première immatriculation {registered}} other {}}. {place, select, yard {En stock dans notre parc de Canton} other {Situé à {location}}}, prêt à l’export.",
     "condition": {
       "new": "Neuf",
       "used": "Occasion"
@@ -980,6 +971,58 @@
       "drive": "Transmission",
       "emission": "Norme d’émissions",
       "location": "Emplacement"
+    }
+  },
+  "bases": {
+    "theBest": "The best",
+    "visionLabel": "Vision",
+    "vision": "Devenir le meilleur prestataire de services d’exportation automobile de Chine.",
+    "headquarters": "Siège",
+    "regions": {
+      "china": "Chine",
+      "international": "International"
+    },
+    "items": {
+      "guangzhou": {
+        "name": "Canton (Guangzhou)",
+        "note": "District de Baiyun, Guangdong"
+      },
+      "foshan": {
+        "name": "Foshan",
+        "note": "Province du Guangdong"
+      },
+      "taiyuan": {
+        "name": "Taiyuan",
+        "note": "Province du Shanxi"
+      },
+      "jilin": {
+        "name": "Jilin",
+        "note": "Nord-est de la Chine"
+      },
+      "khorgos": {
+        "name": "Khorgos",
+        "note": "Xinjiang · porte terrestre vers le Kazakhstan"
+      },
+      "kashgar": {
+        "name": "Kachgar",
+        "note": "Xinjiang · porte de l’Asie centrale"
+      },
+      "dubai": {
+        "name": "Dubaï",
+        "note": "Émirats arabes unis"
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "note": "Corne de l’Afrique"
+      },
+      "ethiopia": {
+        "name": "Éthiopie",
+        "note": "Afrique de l’Est"
+      },
+      "hungary": {
+        "name": "Hongrie",
+        "note": "Europe centrale"
+      }
     }
   }
 }

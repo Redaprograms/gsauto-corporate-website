@@ -25,6 +25,13 @@ export function generateStaticParams() {
 /** "12/2024" style month for a "YYYY-MM" value. */
 const monthYear = (value: string) => `${value.slice(5, 7)}/${value.slice(0, 4)}`;
 
+/** Where a stock car is, in the visitor's language; null = our Guangzhou yard. */
+function stockLocation(v: Vehicle, locale: Locale): string | null {
+  const place = v.stock?.location;
+  if (!place) return null;
+  return locale === "zh" ? place.zh : place.en;
+}
+
 /** One-sentence summary of a stock car, used as its description. */
 async function stockSummary(v: Vehicle, locale: Locale): Promise<string | null> {
   if (!v.stock) return null;
@@ -37,6 +44,8 @@ async function stockSummary(v: Vehicle, locale: Locale): Promise<string | null> 
     hasKm: v.stock.mileageKm != null ? "yes" : "no",
     registered: v.stock.registered ? monthYear(v.stock.registered) : "",
     hasRegistered: v.stock.registered ? "yes" : "no",
+    place: v.stock.location ? "elsewhere" : "yard",
+    location: stockLocation(v, locale) ?? "",
   });
 }
 
@@ -84,6 +93,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   const price = vehicle.price;
   const representative = vehicle.images.some((i) => i.kind === "representative");
   const km = stock?.mileageKm != null ? sl("km", { km: formatNumber(locale, stock.mileageKm) }) : null;
+  const location = stockLocation(vehicle, locale) ?? sl("yard");
 
   const highlights = (
     stock
@@ -120,7 +130,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
         [sl("labels.drive"), stock.drive ? sl(`drive.${stock.drive}`) : null],
         [t("seats"), vehicle.seats ? String(vehicle.seats) : null],
         [sl("labels.emission"), stock.emission ? sl(`emission.${stock.emission}`) : null],
-        [sl("labels.location"), sl("yard")],
+        [sl("labels.location"), location],
       ] as [string, string | null | undefined][])
         .filter((row): row is [string, string] => Boolean(row[1]))
         .map(([label, value]) => ({ label, value }))
@@ -205,7 +215,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                 <>
                   {km && <Row label={sl("labels.mileage")} value={km} />}
                   {stock.registered && <Row label={sl("labels.registered")} value={monthYear(stock.registered)} />}
-                  <Row label={sl("labels.location")} value={sl("yard")} />
+                  <Row label={sl("labels.location")} value={location} />
                 </>
               ) : (
                 vehicle.modelYear && <Row label={t("modelYear")} value={String(vehicle.modelYear)} />

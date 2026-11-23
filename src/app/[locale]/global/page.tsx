@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { PageHero } from "@/components/ui/PageHero";
 import { ButtonLink } from "@/components/ui/Button";
+import { BaseNetwork } from "@/components/company/BaseNetwork";
 import type { Locale } from "@/i18n/locales";
 import { pageMetadata } from "@/lib/seo";
 
@@ -18,6 +19,15 @@ export default async function GlobalPage({ params }: { params: Promise<{ locale:
   return (
     <div className="bg-porcelain-100">
       <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/vehicles/volkswagen-tiguan-l/2.jpg" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("global") }]} />
+      <section className="bg-ink-950 py-section text-white">
+        <div className="container-site">
+          <h2 className="text-display-md font-semibold">{t("basesTitle")}</h2>
+          <p className="mt-3 max-w-3xl text-steel-300">{t("basesLead")}</p>
+          <div className="mt-8">
+            <BaseNetwork tone="dark" />
+          </div>
+        </div>
+      </section>
       <section className="container-site py-section">
         <h2 className="text-display-md font-semibold">{t("boardTitle")}</h2>
         <p className="mt-3 text-sm text-steel-500">{t("boardNote")}</p>

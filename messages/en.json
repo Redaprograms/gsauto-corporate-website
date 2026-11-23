@@ -85,7 +85,7 @@
       "label": "Company facts",
       "monthly": "vehicles exported per month on average¹",
       "yard": "m² vehicle yard in Guangzhou¹",
-      "branches": "branch locations across China¹",
+      "branches": "bases in China and abroad¹",
       "chain": "export services under one contract",
       "footnote": "¹ As stated by the company. Figures are reviewed periodically.",
       "countries": "destination countries served¹"
@@ -131,7 +131,8 @@
       "lead": "We have supplied vehicles to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land, and we welcome inquiries from other regions.",
       "cta": "Our global reach",
       "origin": "Origin",
-      "destinations": "Destinations served include"
+      "destinations": "Destinations served include",
+      "bases": "Our bases"
     },
     "news": {
       "eyebrow": "News & insights",
@@ -426,12 +427,12 @@
       "monthly": "vehicles exported per month on average, from major Chinese manufacturers",
       "yard": "square metres of vehicle yard",
       "stations": "licence-plate service stations",
-      "branches": "branch locations"
+      "branches": "bases in China and abroad"
     },
     "philosophyTitle": "Business philosophy",
     "philosophy": "Service first. Efficiency first.",
     "visionTitle": "Vision",
-    "vision": "To be the largest full-chain automobile export service provider in Guangzhou.",
+    "vision": "To be China’s most outstanding automobile export service provider.",
     "missionTitle": "Mission",
     "mission": {
       "1": "Build a professional, comprehensive service platform for the automotive supply chain.",
@@ -453,24 +454,12 @@
         "body": "A large vehicle yard and our own licence-plate service stations keep preparation under our control."
       },
       "network": {
-        "title": "Branch network",
-        "body": "Branches in Guangzhou, Foshan, Taiyuan, Khorgos and Kashi support both sea routes and overland routes to Central Asia."
+        "title": "Bases in China and abroad",
+        "body": "Bases in Guangzhou, Foshan, Taiyuan, Jilin, Khorgos and Kashgar, and in Dubai, Djibouti, Ethiopia and Hungary, support sea routes and overland routes to Central Asia."
       }
     },
-    "branchesTitle": "Branch locations",
-    "branchesLead": "Our branches provide low-cost, efficient export services suited to different customer needs.",
-    "branches": {
-      "guangzhou": "Guangzhou (Baiyun)",
-      "guangzhouNote": "Headquarters",
-      "foshan": "Foshan",
-      "foshanNote": "Guangdong Province",
-      "taiyuan": "Taiyuan",
-      "taiyuanNote": "Shanxi Province",
-      "khorgos": "Khorgos",
-      "khorgosNote": "Xinjiang · land gateway to Kazakhstan",
-      "kashi": "Kashi (Kashgar)",
-      "kashiNote": "Xinjiang · gateway to Central Asia"
-    },
+    "branchesTitle": "Our bases",
+    "branchesLead": "From our headquarters in Guangzhou, bases across China and abroad provide low-cost, efficient export services suited to different customer needs.",
     "facilitiesTitle": "Facilities",
     "facilitiesBody": "Official photography of our yard, plate service stations and offices will be added here once supplied by the company.",
     "ctaTitle": "Visit us in Guangzhou",
@@ -482,7 +471,7 @@
     "metaDescription": "GSAUTO exports vehicles from Guangzhou to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land.",
     "eyebrow": "Global business",
     "title": "Export routes from China to the world.",
-    "lead": "From our base in Guangzhou and our branches at China's western land gateways, we deliver vehicles by sea and over land. The countries below are destinations we have shipped to; we welcome inquiries from every region.",
+    "lead": "From our headquarters in Guangzhou and our bases in China and abroad, we deliver vehicles by sea and over land. The countries below are destinations we have shipped to; we welcome inquiries from every region.",
     "boardTitle": "Destinations served",
     "boardNote": "List of destination countries as published by the company. Not an exhaustive list.",
     "regions": {
@@ -532,7 +521,9 @@
     "originCity": "Guangzhou, China",
     "ctaTitle": "Shipping to a country not listed?",
     "ctaBody": "Tell us the destination and we will check routes, documentation and import requirements.",
-    "ctaButton": "Ask about your market"
+    "ctaButton": "Ask about your market",
+    "basesTitle": "Our bases",
+    "basesLead": "Our headquarters in Guangzhou works with bases across China, including the western land gateways of Khorgos and Kashgar, and with bases in the United Arab Emirates, Djibouti, Ethiopia and Hungary."
   },
   "news": {
     "metaTitle": "News & insights",
@@ -739,7 +730,7 @@
       "GBP": "British pound"
     },
     "convertedFrom": "Approximate conversion of {price}.",
-    "yardNote": "Price at our Guangzhou yard (EXW). Export documents, inland transport and shipping are quoted separately."
+    "yardNote": "Price at the car’s location in China (EXW). Export documents, transport to the port and shipping are quoted separately."
   },
   "dock": {
     "call": "Call",
@@ -946,7 +937,7 @@
     "inquiryBody": "Tell us your destination country. We will confirm the car is still available and quote export documents and shipping.",
     "detailsTitle": "Vehicle details",
     "detailsNote": "Details come from our stock records. Please confirm anything important with our sales team before you buy.",
-    "summary": "{condition, select, used {Used} other {New}} {year} {name}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, first registered {registered}} other {}}. In stock at our Guangzhou yard, ready for export.",
+    "summary": "{condition, select, used {Used} other {New}} {year} {name}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, first registered {registered}} other {}}. {place, select, yard {In stock at our Guangzhou yard} other {Located in {location}}}, ready for export.",
     "condition": {
       "new": "New",
       "used": "Used"
@@ -980,6 +971,58 @@
       "drive": "Drive",
       "emission": "Emission standard",
       "location": "Location"
+    }
+  },
+  "bases": {
+    "theBest": "The best",
+    "visionLabel": "Vision",
+    "vision": "To be China’s most outstanding automobile export service provider.",
+    "headquarters": "Headquarters",
+    "regions": {
+      "china": "China",
+      "international": "International"
+    },
+    "items": {
+      "guangzhou": {
+        "name": "Guangzhou",
+        "note": "Baiyun District, Guangdong"
+      },
+      "foshan": {
+        "name": "Foshan",
+        "note": "Guangdong Province"
+      },
+      "taiyuan": {
+        "name": "Taiyuan",
+        "note": "Shanxi Province"
+      },
+      "jilin": {
+        "name": "Jilin",
+        "note": "Northeast China"
+      },
+      "khorgos": {
+        "name": "Khorgos",
+        "note": "Xinjiang · land gateway to Kazakhstan"
+      },
+      "kashgar": {
+        "name": "Kashgar",
+        "note": "Xinjiang · gateway to Central Asia"
+      },
+      "dubai": {
+        "name": "Dubai",
+        "note": "United Arab Emirates"
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "note": "Horn of Africa"
+      },
+      "ethiopia": {
+        "name": "Ethiopia",
+        "note": "East Africa"
+      },
+      "hungary": {
+        "name": "Hungary",
+        "note": "Central Europe"
+      }
     }
   }
 }

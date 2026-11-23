@@ -29,9 +29,9 @@ npm run build
 npm run check
 ```
 
-## Yard stock (Car-inventory.xlsx)
+## Yard stock (stock list spreadsheet)
 
-The cars in the GSAUTO yard come from `Car-inventory.xlsx` at the project root (the stock list exported from the dealer system). To add, change or remove cars:
+The cars come from the stock list exported from the dealer system: the newest `.xlsx` file in the project root whose name contains 车辆库存 or `inventory` (the import prints which file it read). Its 车源地 (Origin) column, when filled, is shown as the car's location; otherwise the car is shown at the Guangzhou yard. To add, change or remove cars:
 
 1. Edit the spreadsheet: add a row, change a row, or delete it (status 已售 or 下架 also hides a car; 已订 shows it as Reserved).
 2. Put photos in `inventory/photos/<Stock ID>/` (see the README there).
@@ -39,9 +39,9 @@ The cars in the GSAUTO yard come from `Car-inventory.xlsx` at the project root (
 
 The import (`scripts/import-cars.ts`) writes `src/data/stock/cars.generated.ts` and resized, metadata-free photos to `public/images/stock/`. It copies public fields only: floor prices, negotiation room, purchase dates, appraisers, plates and VINs are never read. For that reason the spreadsheet itself is not committed (see `.gitignore`).
 
-Chinese brand, model and trim names are translated with `scripts/cars/dictionary.ts`. A car whose brand or model series is missing there is skipped until it is added; a missing trim is shown with an English trim built from the engine and gearbox. Cars without a stock ID get a temporary ID (`N` + row number) until one is added.
+Chinese brand, model and trim names are translated with `scripts/cars/dictionary.ts`. A car whose brand or model series is missing there is skipped until it is added; a missing trim is shown with an English trim built from the engine and gearbox. Cars without a stock ID, or with an ID already used by another car, get a temporary ID (`N` + row number) until one is added.
 
-Prices are the online price (网络标价) in yuan, shown as the price at the Guangzhou yard (EXW) with an approximate conversion to the visitor's currency.
+Prices are the online price (网络标价) in yuan, shown as the price at the car's location (EXW) with an approximate conversion to the visitor's currency.
 
 ## Updating vehicles
 

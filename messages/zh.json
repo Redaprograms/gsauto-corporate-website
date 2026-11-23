@@ -85,7 +85,7 @@
       "label": "公司概况",
       "monthly": "辆，月均出口量¹",
       "yard": "平方米，广州车辆堆场¹",
-      "branches": "个，全国分支机构¹",
+      "branches": "国内外基地¹",
       "chain": "项出口服务，一份合同全覆盖",
       "footnote": "¹ 数据由公司提供，并定期更新。",
       "countries": "个已服务的目的地国家¹"
@@ -131,7 +131,8 @@
       "lead": "我们已通过海运和陆运向中东、非洲、中亚、欧洲和拉丁美洲的客户供应车辆，也欢迎其他地区的询价。",
       "cta": "我们的全球网络",
       "origin": "始发地",
-      "destinations": "已服务的目的地包括"
+      "destinations": "已服务的目的地包括",
+      "bases": "我们的基地"
     },
     "news": {
       "eyebrow": "新闻与洞察",
@@ -426,12 +427,12 @@
       "monthly": "辆，月均出口量，车源来自中国主要汽车制造商",
       "yard": "平方米车辆堆场",
       "stations": "个上牌服务站",
-      "branches": "个分支机构"
+      "branches": "国内外基地"
     },
     "philosophyTitle": "经营理念",
     "philosophy": "服务第一，效率第一。",
     "visionTitle": "愿景",
-    "vision": "成为广州最大的汽车出口全链条服务商。",
+    "vision": "做中国最优秀的汽车出口服务商。",
     "missionTitle": "使命",
     "mission": {
       "1": "打造专业、全面的汽车供应链服务平台。",
@@ -453,24 +454,12 @@
         "body": "大型车辆堆场和自有上牌服务站，让整备工作始终在我们的掌控之中。"
       },
       "network": {
-        "title": "分支网络",
-        "body": "广州、佛山、太原、霍尔果斯和喀什的分支机构，同时支持海运路线和通往中亚的陆运路线。"
+        "title": "国内外基地",
+        "body": "我们在广州、佛山、太原、吉林、霍尔果斯、喀什，以及迪拜、吉布提、埃塞俄比亚和匈牙利设有基地，支持海运及通往中亚的陆路运输。"
       }
     },
-    "branchesTitle": "分支机构",
-    "branchesLead": "我们的分支机构提供低成本、高效率的出口服务，满足不同客户的需求。",
-    "branches": {
-      "guangzhou": "广州（白云）",
-      "guangzhouNote": "总部",
-      "foshan": "佛山",
-      "foshanNote": "广东省",
-      "taiyuan": "太原",
-      "taiyuanNote": "山西省",
-      "khorgos": "霍尔果斯",
-      "khorgosNote": "新疆 · 通往哈萨克斯坦的陆路口岸",
-      "kashi": "喀什",
-      "kashiNote": "新疆 · 通往中亚的门户"
-    },
+    "branchesTitle": "我们的基地",
+    "branchesLead": "以广州总部为中心，我们在国内外的基地为不同需求的客户提供低成本、高效率的出口服务。",
     "facilitiesTitle": "设施",
     "facilitiesBody": "公司提供堆场、上牌服务站和办公室的官方照片后，将在此处展示。",
     "ctaTitle": "欢迎到访广州",
@@ -482,7 +471,7 @@
     "metaDescription": "GSAUTO 通过海运和陆运，将车辆从广州出口至中东、非洲、中亚、欧洲和拉丁美洲的客户。",
     "eyebrow": "全球业务",
     "title": "从中国通往世界的出口路线。",
-    "lead": "依托广州总部及位于中国西部陆路口岸的分支机构，我们通过海运和陆运交付车辆。以下国家是我们已发运过的目的地；我们欢迎来自所有地区的询价。",
+    "lead": "依托广州总部及国内外基地，我们通过海运和陆运交付车辆。以下为我们已出口的目的国，欢迎各地区客户咨询。",
     "boardTitle": "已服务的目的地",
     "boardNote": "目的地国家列表由公司公布，并非全部。",
     "regions": {
@@ -532,7 +521,9 @@
     "originCity": "中国广州",
     "ctaTitle": "目的地国家不在列表中？",
     "ctaBody": "告诉我们目的地，我们将为您核实运输路线、单证和进口要求。",
-    "ctaButton": "咨询您的市场"
+    "ctaButton": "咨询您的市场",
+    "basesTitle": "我们的基地",
+    "basesLead": "广州总部与遍布全国的基地协同运作，包括西部陆路口岸霍尔果斯和喀什，以及位于阿联酋、吉布提、埃塞俄比亚和匈牙利的海外基地。"
   },
   "news": {
     "metaTitle": "新闻与洞察",
@@ -739,7 +730,7 @@
       "GBP": "英镑"
     },
     "convertedFrom": "由 {price} 换算的近似金额。",
-    "yardNote": "广州车场交车价（EXW）。出口手续、国内运输及海运费用另行报价。"
+    "yardNote": "车辆所在地交车价（EXW）。出口手续、运至港口的运输及海运费用另行报价。"
   },
   "dock": {
     "call": "致电",
@@ -946,7 +937,7 @@
     "inquiryBody": "请告知目的国，我们将确认车辆是否在库，并报价出口手续及运输费用。",
     "detailsTitle": "车辆信息",
     "detailsNote": "以上信息来自我司库存记录。购买前请与销售团队确认重要信息。",
-    "summary": "{year}年 {name}，{condition, select, used {二手车} other {新车}}{hasKm, select, yes {，表显里程 {km} 公里} other {}}{hasRegistered, select, yes {，{registered} 上牌} other {}}。现停放于我司广州车场，可安排出口。",
+    "summary": "{year}年 {name}，{condition, select, used {二手车} other {新车}}{hasKm, select, yes {，表显里程 {km} 公里} other {}}{hasRegistered, select, yes {，{registered} 上牌} other {}}。{place, select, yard {现停放于我司广州车场} other {车辆位于{location}}}，可安排出口。",
     "condition": {
       "new": "新车",
       "used": "二手车"
@@ -980,6 +971,58 @@
       "drive": "驱动方式",
       "emission": "排放标准",
       "location": "所在地"
+    }
+  },
+  "bases": {
+    "theBest": "THE BEST",
+    "visionLabel": "VISION",
+    "vision": "做中国最优秀的汽车出口服务商",
+    "headquarters": "总部",
+    "regions": {
+      "china": "中国",
+      "international": "海外"
+    },
+    "items": {
+      "guangzhou": {
+        "name": "广州",
+        "note": "广东省白云区"
+      },
+      "foshan": {
+        "name": "佛山",
+        "note": "广东省"
+      },
+      "taiyuan": {
+        "name": "太原",
+        "note": "山西省"
+      },
+      "jilin": {
+        "name": "吉林",
+        "note": "中国东北"
+      },
+      "khorgos": {
+        "name": "霍尔果斯",
+        "note": "新疆 · 通往哈萨克斯坦的陆路口岸"
+      },
+      "kashgar": {
+        "name": "喀什",
+        "note": "新疆 · 通往中亚的门户"
+      },
+      "dubai": {
+        "name": "迪拜",
+        "note": "阿拉伯联合酋长国"
+      },
+      "djibouti": {
+        "name": "吉布提",
+        "note": "非洲之角"
+      },
+      "ethiopia": {
+        "name": "埃塞俄比亚",
+        "note": "东非"
+      },
+      "hungary": {
+        "name": "匈牙利",
+        "note": "中欧"
+      }
     }
   }
 }

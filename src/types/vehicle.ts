@@ -182,6 +182,8 @@ export interface StockInfo {
   reserved: boolean;
   /** Manufacturer's price in China when new, in CNY. */
   msrpCny: number | null;
+  /** Where the car is (from the 车源地 column); null = our Guangzhou yard. */
+  location?: { zh: string; en: string } | null;
 }
 
 export interface Vehicle {

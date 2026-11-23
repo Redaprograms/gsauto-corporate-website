@@ -9,6 +9,7 @@ import { ButtonAnchor, ButtonLink } from "@/components/ui/Button";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { VehicleCard } from "@/components/vehicles/VehicleCard";
+import { VisionStatement } from "@/components/company/BaseNetwork";
 import { company } from "@/content/company";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
@@ -49,9 +50,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
   const bt = await getTranslations({ locale, namespace: "bodyTypesPlural" });
   const services = await getTranslations({ locale, namespace: "services" });
   const g = await getTranslations({ locale, namespace: "global" });
+  const b = await getTranslations({ locale, namespace: "bases" });
   const featured = getFeaturedVehicles(4);
   const counts = getBodyTypeCounts();
   const brands = getBrands();
+  // Brands with the most cars first; the full list is in the catalog filters.
+  const topBrands = [...brands].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 8);
   const lots = getOpenLots().slice(0, 3);
   const all = getAllVehicles();
   const suggestions = [...new Set([...brands.map((b) => b.name), ...all.map((v) => `${v.brand} ${v.model}`)])];
@@ -81,7 +85,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
             />
             <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-sm">
               <span className="text-steel-400">{t("hero.popular")}</span>
-              {brands.map((b) => (
+              {topBrands.slice(0, 6).map((b) => (
                 <Link key={b.key} href={`/vehicles?brand=${b.key}`} className="rounded-full border border-white/15 px-3.5 py-1.5 text-steel-200 transition-colors hover:border-white/50 hover:text-white">
                   {b.name}
                 </Link>
@@ -100,7 +104,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
           <div className="container-site grid grid-cols-2 divide-white/10 py-2 lg:grid-cols-4 lg:divide-x">
             <Fact value={`${formatNumber(locale, company.figures.monthlyExportVolume)}+`} label={t("facts.monthly")} />
             <Fact value={formatNumber(locale, company.figures.parkingAreaSqm)} label={t("facts.yard")} />
-            <Fact value={formatNumber(locale, company.figures.branchCount)} label={t("facts.branches")} />
+            <Fact value={formatNumber(locale, company.bases.length)} label={t("facts.branches")} />
             <Fact value={formatNumber(locale, 19)} label={t("facts.countries")} />
           </div>
         </div>
@@ -172,7 +176,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
             <SectionHeader eyebrow={t("brands.eyebrow")} title={t("brands.title")} compact />
             <p className="mt-6 leading-7 text-steel-500">{t("brands.lead")}</p>
             <ul className="mt-8 divide-y divide-porcelain-300 border-y border-porcelain-300">
-              {brands.map((b) => (
+              {topBrands.map((b) => (
                 <li key={b.key}>
                   <Link href={`/vehicles?brand=${b.key}`} className="group flex items-center justify-between py-4">
                     <span className="font-semi-expanded text-xl font-semibold">{b.name}</span>
@@ -257,10 +261,23 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
               </div>
             ))}
             <div className="flex flex-col justify-between bg-signal-600 p-6">
-              <p className="label-mono text-signal-100">{t("global.origin")}</p>
-              <p className="mt-6 text-2xl font-semibold">{g("originCity")}</p>
+              <p className="label-mono text-signal-100">{t("global.bases")}</p>
+              <ul className="mt-6 space-y-1.5 font-semibold">
+                <li>{b("items.guangzhou.name")} · {b("headquarters")}</li>
+                {company.bases
+                  .filter((base) => base.region === "international")
+                  .map((base) => <li key={base.key}>{b(`items.${base.key}.name`)}</li>)}
+              </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ---- Vision (as on the wall of the Guangzhou headquarters) ------- */}
+      <section className="relative isolate overflow-hidden border-t border-white/10 bg-ink-900 py-section text-white">
+        <div aria-hidden="true" className="absolute -end-24 top-0 -z-10 h-full w-80 -skew-x-12 bg-signal-600/15" />
+        <div className="container-site">
+          <VisionStatement />
         </div>
       </section>
 

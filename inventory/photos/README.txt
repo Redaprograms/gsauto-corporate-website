@@ -1,6 +1,6 @@
 GSAUTO — car photos
 
-There is one folder per car, named with its stock ID from Car-inventory.xlsx
+There is one folder per car, named with its stock ID from the stock list
 (A0080, A0137 ...). The folders are created automatically by the import.
 Put the car's photos in its folder, then run the import again.
 

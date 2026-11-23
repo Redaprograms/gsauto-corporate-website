@@ -3,8 +3,10 @@
  *
  *   npm run cars:import
  *
- * Reads `Car-inventory.xlsx` (first sheet, as exported from the dealer
- * system) and the photos in `inventory/photos/<Stock ID>/`, then writes:
+ * Reads the newest stock list in the project folder (an .xlsx file whose
+ * name contains 车辆库存 or "inventory"; first sheet, as exported from the
+ * dealer system) and the photos in `inventory/photos/<Stock ID>/`, then
+ * writes:
  *
  * - `src/data/stock/cars.generated.ts`  the cars shown on the website
  * - `public/images/stock/<id>/NN.webp`  resized photos (location data removed)
@@ -23,10 +25,21 @@ import { readSheet } from "read-excel-file/node";
 import sharp from "sharp";
 import { brandKey } from "../src/lib/catalog.ts";
 import type { Drive, EmissionStandard, Powertrain, Transmission, Vehicle, VehicleImage } from "../src/types/vehicle.ts";
-import { BRANDS, SERIES, TRIMS, type SeriesInfo } from "./cars/dictionary.ts";
+import { BRANDS, PLACES, SERIES, TRIMS, type SeriesInfo } from "./cars/dictionary.ts";
 
 const root = process.cwd();
-const INVENTORY = path.join(root, process.argv[2] ?? "Car-inventory.xlsx");
+
+/** The file given on the command line, or the newest stock list in the project folder. */
+function findInventory(): string | null {
+  if (process.argv[2]) return path.resolve(root, process.argv[2]);
+  const candidates = fs
+    .readdirSync(root)
+    .filter((f) => /\.xlsx$/i.test(f) && !f.startsWith("~$") && /车辆库存|inventory/i.test(f))
+    .map((f) => ({ file: path.join(root, f), mtime: fs.statSync(path.join(root, f)).mtimeMs }))
+    .sort((a, b) => b.mtime - a.mtime);
+  return candidates[0]?.file ?? null;
+}
+const INVENTORY = findInventory();
 const PHOTOS_DIR = path.join(root, "inventory", "photos");
 const IMAGES_DIR = path.join(root, "public", "images", "stock");
 const PHOTO_CACHE = path.join(root, "inventory", ".photo-cache.json");
@@ -41,7 +54,7 @@ const warn = (message: string) => warnings.push(message);
 
 // --------------------------------------------------------------------------- columns
 
-type Column = "no" | "id" | "brand" | "name" | "year" | "registered" | "manufactured" | "mileage" | "engine" | "emission" | "price" | "msrp" | "status";
+type Column = "no" | "id" | "brand" | "name" | "year" | "registered" | "manufactured" | "mileage" | "engine" | "emission" | "price" | "msrp" | "status" | "origin";
 
 /** Header text (English line or Chinese line of the bilingual header) → column. */
 const HEADERS: Record<Column, string[]> = {
@@ -58,6 +71,7 @@ const HEADERS: Record<Column, string[]> = {
   price: ["online price", "网络标价(万元)", "网络标价"],
   msrp: ["new msrp", "新车指导价(万元)", "新车指导价"],
   status: ["status", "库存状态"],
+  origin: ["origin", "车源地"],
 };
 const REQUIRED: Column[] = ["brand", "name", "year", "mileage", "price", "status"];
 
@@ -173,6 +187,18 @@ function fallbackTrim(engine: string | null, transmission: Transmission | null, 
   return parts.join(" ");
 }
 
+/** "湖南 长沙" → { zh: "湖南长沙", en: "Changsha, Hunan" }. */
+function placeOf(value: string, id: string): { zh: string; en: string } | null {
+  const parts = value.split(/\s+/).filter((p) => p && p !== "-");
+  if (!parts.length) return null;
+  const english = parts.map((p) => PLACES[p]);
+  if (english.some((e) => !e)) {
+    warn(`${id}: place "${value}" is not in scripts/cars/dictionary.ts yet, location not shown.`);
+    return null;
+  }
+  return { zh: parts.join(""), en: english.reverse().join(", ") };
+}
+
 type Status = "available" | "reserved" | "hidden";
 
 function statusOf(value: string): Status | null {
@@ -246,10 +272,11 @@ async function processPhotos(id: string, alt: string, cache: PhotoCache): Promis
 // --------------------------------------------------------------------------- main
 
 async function main() {
-  if (!fs.existsSync(INVENTORY)) {
-    console.error(`Inventory file not found: ${path.relative(root, INVENTORY)}`);
+  if (!INVENTORY || !fs.existsSync(INVENTORY)) {
+    console.error("No stock list found. Put the .xlsx file (name containing 车辆库存 or inventory) in the project folder.");
     process.exit(1);
   }
+  console.log(`Reading ${path.basename(INVENTORY)}`);
   const rows = (await readSheet(INVENTORY, 1)) as Cell[][];
   const headerRow = rows.findIndex((r) => r.some((c) => /brand|品牌/i.test(text(c))));
   if (headerRow < 0) {
@@ -295,9 +322,14 @@ async function main() {
       continue;
     }
     if (seen.has(id.toLowerCase())) {
-      warn(`${line}: stock ID "${id}" is used twice, second row skipped.`);
-      skipped++;
-      continue;
+      const temporary = no != null ? `N${no}` : null;
+      if (!temporary || seen.has(temporary.toLowerCase())) {
+        warn(`${line}: stock ID "${id}" is used twice, second row skipped.`);
+        skipped++;
+        continue;
+      }
+      warn(`${line} (${brandZh} ${name}): stock ID "${id}" is already used by another car, using "${temporary}" for now. Give this car its own stock ID.`);
+      id = temporary;
     }
     seen.add(id.toLowerCase());
 
@@ -380,6 +412,7 @@ async function main() {
         originalName: `${brandZh} ${name}`,
         reserved: status === "reserved",
         msrpCny: msrp && msrp > 0 ? Math.round(msrp * units.msrp) : null,
+        location: placeOf(text(get(row, "origin")), id),
       },
       source: { origin: "inventory", retrievedAt: updatedAt },
     });
