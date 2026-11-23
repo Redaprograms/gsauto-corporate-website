@@ -7,15 +7,19 @@
  * pages keep working unchanged.
  */
 import { samplePrices } from "@/data/samples";
+import { stockCars } from "@/data/stock/cars.generated";
 import { vehicles } from "@/data/vehicles";
 import { brandKey } from "@/lib/catalog";
 import { showSampleData } from "@/lib/site";
 import type { BodyType, Vehicle } from "@/types/vehicle";
 
 // Preview deployments may fill missing prices with labelled sample prices.
-const allVehicles: Vehicle[] = showSampleData
+const catalogModels: Vehicle[] = showSampleData
   ? vehicles.map((v) => (v.price || !samplePrices[v.slug] ? v : { ...v, price: samplePrices[v.slug] }))
   : vehicles;
+
+// Cars in the yard (imported from the stock list) first, then models we source to order.
+const allVehicles: Vehicle[] = [...stockCars, ...catalogModels];
 
 export function getAllVehicles(): Vehicle[] {
   return allVehicles;
@@ -71,6 +75,18 @@ export function getBodyTypeCounts(): Record<BodyType, number> {
   const counts = { sedan: 0, suv: 0, mpv: 0, van: 0, pickup: 0, hatchback: 0, sports: 0 } satisfies Record<BodyType, number>;
   for (const v of allVehicles) counts[v.bodyType] += 1;
   return counts;
+}
+
+/** Display name. Chinese visitors see stock cars exactly as named in the stock list. */
+export function vehicleName(v: Vehicle, locale: string, { trim = true }: { trim?: boolean } = {}): string {
+  if (v.stock && locale === "zh") return trim ? v.stock.originalName : v.stock.originalName.replace(/\s*\d{4}款.*$/, "");
+  return `${v.brand} ${v.model}${trim && v.variant ? ` ${v.variant}` : ""}`;
+}
+
+/** Trim line shown under the name (Chinese visitors see the original trim). */
+export function vehicleTrim(v: Vehicle, locale: string): string | null {
+  if (v.stock && locale === "zh") return v.stock.originalName.match(/\d{4}款\s*(.*)$/)?.[1] || null;
+  return v.variant ?? null;
 }
 
 /** Localized description with English fallback. */

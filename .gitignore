@@ -25,3 +25,15 @@ npm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# original car photos (large; optimised copies are generated into public/)
+/inventory/photos/**/*
+!/inventory/photos/README.txt
+!/inventory/photos/*/
+/inventory/.photo-cache.json
+
+# stock list from the dealer system: contains floor prices and staff names.
+# The website only uses the public fields copied into src/data/stock/.
+/Car-inventory.xlsx
+/*.xlsx
+~$*.xlsx

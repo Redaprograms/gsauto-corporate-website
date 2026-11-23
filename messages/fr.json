@@ -228,10 +228,10 @@
   },
   "catalog": {
     "metaTitle": "Catalogue de véhicules",
-    "metaDescription": "Parcourez les véhicules électrifiés et thermiques disponibles à l’exportation depuis la Chine : berlines, SUV, monospaces, fourgons et pick-up de BYD, Toyota, AITO, ZEEKR, XPeng et d’autres marques.",
+    "metaDescription": "Véhicules d’occasion en stock dans notre parc de Canton et véhicules neufs sur commande, exportés depuis la Chine : BYD, Toyota, Jetour, Volkswagen et plus.",
     "eyebrow": "Catalogue de véhicules",
     "title": "Véhicules à l’exportation",
-    "lead": "Recherchez et filtrez notre catalogue actuel. Les prix dépendent de la configuration, de la quantité, de la destination et des conditions de transport : chaque devis est donc établi individuellement.",
+    "lead": "Véhicules en stock dans notre parc de Canton, prêts à l’export, et modèles neufs sur commande. Filtrez par marque, état, kilométrage et prix.",
     "searchLabel": "Recherche",
     "searchPlaceholder": "Rechercher une marque ou un modèle",
     "filters": "Filtres",
@@ -250,7 +250,8 @@
       "brand": "Marque",
       "newest": "Millésime le plus récent",
       "price-asc": "Prix croissant",
-      "price-desc": "Prix décroissant"
+      "price-desc": "Prix décroissant",
+      "mileage-asc": "Kilométrage : croissant"
     },
     "results": "{count, plural, =0 {Aucun véhicule} one {# véhicule} other {# véhicules}}",
     "showing": "{from}–{to} sur {total}",
@@ -269,7 +270,8 @@
     "priceMin": "Min.",
     "priceMax": "Max.",
     "any": "Indifférent",
-    "priceNote": "Prix export en dollars US. Les véhicules au prix sur demande sont masqués lorsqu’une fourchette de prix est définie."
+    "priceNote": "Montants approximatifs en dollars US. Les véhicules au prix sur demande sont masqués lorsqu’une fourchette de prix est définie.",
+    "mileageMax": "Maximum"
   },
   "vehicle": {
     "overview": "Présentation",
@@ -735,7 +737,9 @@
       "RUB": "Rouble russe",
       "KZT": "Tenge kazakh",
       "GBP": "Livre sterling"
-    }
+    },
+    "convertedFrom": "Conversion approximative de {price}.",
+    "yardNote": "Prix départ de notre parc de Canton (EXW). Documents d’export, transport intérieur et fret sont chiffrés séparément."
   },
   "dock": {
     "call": "Appeler",
@@ -931,6 +935,51 @@
         "title": "Expédiées avec vos véhicules",
         "body": "Les pièces peuvent voyager dans la même expédition que vos véhicules pour réduire le fret."
       }
+    }
+  },
+  "stock": {
+    "km": "{km} km",
+    "reserved": "Réservé",
+    "yard": "Parc de Canton, Chine",
+    "photosOnRequest": "Demandez-nous sur WhatsApp des photos récentes ou une vidéo de ce véhicule.",
+    "msrp": "Prix neuf en Chine : {price}",
+    "inquiryBody": "Indiquez-nous votre pays de destination. Nous confirmerons la disponibilité du véhicule et chiffrerons les documents d’export et le transport.",
+    "detailsTitle": "Détails du véhicule",
+    "detailsNote": "Ces informations proviennent de notre gestion de stock. Merci de confirmer tout point important avec notre équipe commerciale avant l’achat.",
+    "summary": "{condition, select, used {Occasion} other {Neuf}} : {name} {year}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, première immatriculation {registered}} other {}}. En stock dans notre parc de Canton, prêt à l’export.",
+    "condition": {
+      "new": "Neuf",
+      "used": "Occasion"
+    },
+    "transmission": {
+      "automatic": "Automatique",
+      "manual": "Manuelle",
+      "dct": "Double embrayage (DCT)",
+      "cvt": "CVT",
+      "single-speed": "Rapport unique"
+    },
+    "drive": {
+      "2wd": "2 roues motrices",
+      "4wd": "4 roues motrices"
+    },
+    "emission": {
+      "china-4": "Chine IV",
+      "china-5": "Chine V",
+      "china-6": "Chine VI",
+      "euro-4": "Euro IV"
+    },
+    "labels": {
+      "stockNo": "N° de stock",
+      "condition": "État",
+      "trim": "Finition",
+      "registered": "Première immatriculation",
+      "manufactured": "Date de fabrication",
+      "mileage": "Kilométrage",
+      "engine": "Moteur",
+      "transmission": "Boîte de vitesses",
+      "drive": "Transmission",
+      "emission": "Norme d’émissions",
+      "location": "Emplacement"
     }
   }
 }

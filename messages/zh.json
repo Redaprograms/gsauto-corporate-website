@@ -228,10 +228,10 @@
   },
   "catalog": {
     "metaTitle": "车型目录",
-    "metaDescription": "浏览可从中国出口的新能源及传统燃油车辆：BYD、Toyota、AITO、ZEEKR、XPeng 等品牌的轿车、SUV、MPV、厢式车和皮卡。",
+    "metaDescription": "广州车场在售二手车及按需采购新车，从中国出口：比亚迪、丰田、捷途、大众等。",
     "eyebrow": "车型目录",
     "title": "出口车型",
-    "lead": "搜索和筛选我们当前的车型目录。价格取决于配置、数量、目的地和运输条款，因此每份报价都单独制定。",
+    "lead": "广州车场现车，可随时出口；另有按需采购的新车车型。可按品牌、车况、里程和价格筛选。",
     "searchLabel": "搜索",
     "searchPlaceholder": "搜索品牌或车型",
     "filters": "筛选",
@@ -250,7 +250,8 @@
       "brand": "品牌",
       "newest": "最新年款",
       "price-asc": "价格从低到高",
-      "price-desc": "价格从高到低"
+      "price-desc": "价格从高到低",
+      "mileage-asc": "里程：由低到高"
     },
     "results": "{count, plural, =0 {无车型} other {# 款车型}}",
     "showing": "显示第 {from}–{to} 款，共 {total} 款",
@@ -269,7 +270,8 @@
     "priceMin": "最低",
     "priceMax": "最高",
     "any": "不限",
-    "priceNote": "出口价格以美元计。设置价格区间时，价格面议的车型将被隐藏。"
+    "priceNote": "美元近似值。设置价格区间时，不显示价格面议的车辆。",
+    "mileageMax": "最高"
   },
   "vehicle": {
     "overview": "概览",
@@ -735,7 +737,9 @@
       "RUB": "俄罗斯卢布",
       "KZT": "哈萨克斯坦坚戈",
       "GBP": "英镑"
-    }
+    },
+    "convertedFrom": "由 {price} 换算的近似金额。",
+    "yardNote": "广州车场交车价（EXW）。出口手续、国内运输及海运费用另行报价。"
   },
   "dock": {
     "call": "致电",
@@ -931,6 +935,51 @@
         "title": "随车发运",
         "body": "配件可与车辆同批发运，节省运费。"
       }
+    }
+  },
+  "stock": {
+    "km": "{km} 公里",
+    "reserved": "已预订",
+    "yard": "中国广州车场",
+    "photosOnRequest": "可通过 WhatsApp 向我们索取该车的最新照片或视频。",
+    "msrp": "国内新车指导价：{price}",
+    "inquiryBody": "请告知目的国，我们将确认车辆是否在库，并报价出口手续及运输费用。",
+    "detailsTitle": "车辆信息",
+    "detailsNote": "以上信息来自我司库存记录。购买前请与销售团队确认重要信息。",
+    "summary": "{year}年 {name}，{condition, select, used {二手车} other {新车}}{hasKm, select, yes {，表显里程 {km} 公里} other {}}{hasRegistered, select, yes {，{registered} 上牌} other {}}。现停放于我司广州车场，可安排出口。",
+    "condition": {
+      "new": "新车",
+      "used": "二手车"
+    },
+    "transmission": {
+      "automatic": "自动",
+      "manual": "手动",
+      "dct": "双离合（DCT）",
+      "cvt": "CVT 无级变速",
+      "single-speed": "单速"
+    },
+    "drive": {
+      "2wd": "两驱",
+      "4wd": "四驱"
+    },
+    "emission": {
+      "china-4": "国IV",
+      "china-5": "国V",
+      "china-6": "国VI",
+      "euro-4": "欧IV"
+    },
+    "labels": {
+      "stockNo": "车辆编号",
+      "condition": "车况",
+      "trim": "配置",
+      "registered": "上牌日期",
+      "manufactured": "出厂日期",
+      "mileage": "表显里程",
+      "engine": "排量",
+      "transmission": "变速箱",
+      "drive": "驱动方式",
+      "emission": "排放标准",
+      "location": "所在地"
     }
   }
 }

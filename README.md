@@ -29,9 +29,23 @@ npm run build
 npm run check
 ```
 
+## Yard stock (Car-inventory.xlsx)
+
+The cars in the GSAUTO yard come from `Car-inventory.xlsx` at the project root (the stock list exported from the dealer system). To add, change or remove cars:
+
+1. Edit the spreadsheet: add a row, change a row, or delete it (status 已售 or 下架 also hides a car; 已订 shows it as Reserved).
+2. Put photos in `inventory/photos/<Stock ID>/` (see the README there).
+3. Run `npm run cars:import`, check the notes it prints, then rebuild and deploy.
+
+The import (`scripts/import-cars.ts`) writes `src/data/stock/cars.generated.ts` and resized, metadata-free photos to `public/images/stock/`. It copies public fields only: floor prices, negotiation room, purchase dates, appraisers, plates and VINs are never read. For that reason the spreadsheet itself is not committed (see `.gitignore`).
+
+Chinese brand, model and trim names are translated with `scripts/cars/dictionary.ts`. A car whose brand or model series is missing there is skipped until it is added; a missing trim is shown with an English trim built from the engine and gearbox. Cars without a stock ID get a temporary ID (`N` + row number) until one is added.
+
+Prices are the online price (网络标价) in yuan, shown as the price at the Guangzhou yard (EXW) with an approximate conversion to the visitor's currency.
+
 ## Updating vehicles
 
-Vehicle records are maintained in `src/data/vehicles/index.ts`. Each vehicle should use a stable slug and omit unverified prices, specifications, stock quantities and availability claims.
+Catalog models (new cars sourced to order) are maintained in `src/data/vehicles/index.ts`. Each vehicle should use a stable slug and omit unverified prices, specifications, stock quantities and availability claims.
 
 Add model photography under `public/images/vehicles/<slug>/` and reference those public paths in the vehicle record.
 

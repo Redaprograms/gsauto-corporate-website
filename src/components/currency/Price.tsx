@@ -1,13 +1,15 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { BASE_CURRENCY, convertFromUsd, formatMoney } from "@/lib/currency";
+import { convertAmount, formatMoney, type CurrencyCode } from "@/lib/currency";
 import { cn } from "@/lib/utils";
 import { useCurrency, useRates } from "./currency-store";
 
 interface Props {
-  /** Price in whole US dollars; omit for "Price on request". */
+  /** Price in whole units of `currency`; omit for "Price on request". */
   amount?: number | null;
+  /** Currency the price is stored in (default US dollars). */
+  currency?: Extract<CurrencyCode, "USD" | "CNY">;
   basis?: string;
   from?: boolean;
   sample?: boolean;
@@ -19,7 +21,7 @@ interface Props {
 }
 
 /** Price in the visitor's chosen currency (approximate when not USD). */
-export function Price({ amount, basis, from, sample, size = "md", tone = "light", note, className }: Props) {
+export function Price({ amount, currency: source = "USD", basis, from, sample, size = "md", tone = "light", note, className }: Props) {
   const t = useTranslations("price");
   const locale = useLocale();
   const currency = useCurrency();
@@ -31,10 +33,11 @@ export function Price({ amount, basis, from, sample, size = "md", tone = "light"
     return <p className={cn("font-medium", size === "lg" ? "text-xl" : "text-base", className)}>{t("onRequest")}</p>;
   }
 
-  const converted = convertFromUsd(amount, currency, rates);
+  const converted = convertAmount(amount, source, currency, rates);
   const shown = converted ?? amount;
-  const code = converted == null ? BASE_CURRENCY : currency;
-  const approximate = code !== BASE_CURRENCY;
+  const code = converted == null ? source : currency;
+  const approximate = code !== source;
+  const original = formatMoney(locale, amount, source);
 
   return (
     <div className={className}>
@@ -49,7 +52,11 @@ export function Price({ amount, basis, from, sample, size = "md", tone = "light"
       </p>
       {note && (
         <p className={cn("mt-2 text-xs leading-5", muted)}>
-          {approximate ? t("approximateNote", { usd: formatMoney(locale, amount, BASE_CURRENCY) }) : t("usdNote")}
+          {source === "CNY"
+            ? `${approximate ? `${t("convertedFrom", { price: original })} ` : ""}${t("yardNote")}`
+            : approximate
+              ? t("approximateNote", { usd: original })
+              : t("usdNote")}
           {approximate && (
             <>
               {" "}

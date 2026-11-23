@@ -228,10 +228,10 @@
   },
   "catalog": {
     "metaTitle": "Vehicle catalog",
-    "metaDescription": "Browse new-energy and conventional vehicles available for export from China: sedans, SUVs, MPVs, vans and pickups from BYD, Toyota, AITO, ZEEKR, XPeng and more.",
+    "metaDescription": "Used cars in stock at our Guangzhou yard and new vehicles sourced to order, for export from China: BYD, Toyota, Jetour, Volkswagen and more.",
     "eyebrow": "Vehicle catalog",
     "title": "Vehicles for export",
-    "lead": "Search and filter our current catalog. Prices depend on specification, quantity, destination and shipping terms, so every quote is prepared individually.",
+    "lead": "Cars in stock at our Guangzhou yard, ready for export, plus new models we source to order. Filter by brand, condition, mileage and price.",
     "searchLabel": "Search",
     "searchPlaceholder": "Search brand or model",
     "filters": "Filters",
@@ -250,7 +250,8 @@
       "brand": "Brand",
       "newest": "Newest model year",
       "price-asc": "Price: low to high",
-      "price-desc": "Price: high to low"
+      "price-desc": "Price: high to low",
+      "mileage-asc": "Mileage: lowest first"
     },
     "results": "{count, plural, =0 {No vehicles} one {# vehicle} other {# vehicles}}",
     "showing": "Showing {from}–{to} of {total}",
@@ -269,7 +270,8 @@
     "priceMin": "Min",
     "priceMax": "Max",
     "any": "Any",
-    "priceNote": "Export prices in US dollars. Vehicles priced on request are hidden while a price range is set."
+    "priceNote": "Approximate, in US dollars. Vehicles priced on request are hidden while a price range is set.",
+    "mileageMax": "Maximum"
   },
   "vehicle": {
     "overview": "Overview",
@@ -735,7 +737,9 @@
       "RUB": "Russian rouble",
       "KZT": "Kazakh tenge",
       "GBP": "British pound"
-    }
+    },
+    "convertedFrom": "Approximate conversion of {price}.",
+    "yardNote": "Price at our Guangzhou yard (EXW). Export documents, inland transport and shipping are quoted separately."
   },
   "dock": {
     "call": "Call",
@@ -931,6 +935,51 @@
         "title": "Ship with your vehicles",
         "body": "Parts can travel in the same shipment as your vehicles to save on freight."
       }
+    }
+  },
+  "stock": {
+    "km": "{km} km",
+    "reserved": "Reserved",
+    "yard": "Guangzhou yard, China",
+    "photosOnRequest": "Ask us on WhatsApp for current photos or a video of this car.",
+    "msrp": "New price in China: {price}",
+    "inquiryBody": "Tell us your destination country. We will confirm the car is still available and quote export documents and shipping.",
+    "detailsTitle": "Vehicle details",
+    "detailsNote": "Details come from our stock records. Please confirm anything important with our sales team before you buy.",
+    "summary": "{condition, select, used {Used} other {New}} {year} {name}{hasKm, select, yes {, {km} km} other {}}{hasRegistered, select, yes {, first registered {registered}} other {}}. In stock at our Guangzhou yard, ready for export.",
+    "condition": {
+      "new": "New",
+      "used": "Used"
+    },
+    "transmission": {
+      "automatic": "Automatic",
+      "manual": "Manual",
+      "dct": "Dual-clutch (DCT)",
+      "cvt": "CVT",
+      "single-speed": "Single-speed"
+    },
+    "drive": {
+      "2wd": "2WD",
+      "4wd": "4WD"
+    },
+    "emission": {
+      "china-4": "China IV",
+      "china-5": "China V",
+      "china-6": "China VI",
+      "euro-4": "Euro IV"
+    },
+    "labels": {
+      "stockNo": "Stock no.",
+      "condition": "Condition",
+      "trim": "Trim",
+      "registered": "First registration",
+      "manufactured": "Production date",
+      "mileage": "Mileage",
+      "engine": "Engine",
+      "transmission": "Transmission",
+      "drive": "Drive",
+      "emission": "Emission standard",
+      "location": "Location"
     }
   }
 }

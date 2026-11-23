@@ -113,14 +113,19 @@ export interface VehicleImage {
 export const PRICE_BASES = ["FOB", "CIF", "EXW"] as const;
 export type PriceBasis = (typeof PRICE_BASES)[number];
 
+/** Currencies a price can be stored in. */
+export const PRICE_CURRENCIES = ["USD", "CNY"] as const;
+export type PriceCurrency = (typeof PRICE_CURRENCIES)[number];
+
 /**
- * Export price. Always stored in US dollars; the currency switcher shows an
+ * Vehicle price. Catalog models are priced in US dollars; cars from the yard
+ * stock list are priced in Chinese yuan. The currency switcher shows an
  * approximate conversion. Only publish prices confirmed by the sales team.
  */
 export interface VehiclePrice {
-  /** Whole US dollars. */
+  /** Whole units of `currency`. */
   amount: number;
-  currency: "USD";
+  currency: PriceCurrency;
   basis: PriceBasis;
   /** Show as "From …" (price of the entry trim). */
   from?: boolean;
@@ -132,12 +137,51 @@ export interface VehiclePrice {
 
 export interface VehicleSource {
   /** Where the data was migrated from. */
-  origin: "legacy-website" | "company" | "cms";
+  origin: "legacy-website" | "company" | "inventory" | "cms";
   url?: string;
   /** ISO date when the data was captured. */
   retrievedAt?: string;
   /** Name exactly as it appeared on the legacy website (for traceability). */
   legacyName?: string;
+}
+
+export const CONDITIONS = ["new", "used"] as const;
+export type Condition = (typeof CONDITIONS)[number];
+
+export const TRANSMISSIONS = ["automatic", "manual", "dct", "cvt", "single-speed"] as const;
+export type Transmission = (typeof TRANSMISSIONS)[number];
+
+export const DRIVES = ["2wd", "4wd"] as const;
+export type Drive = (typeof DRIVES)[number];
+
+export const EMISSION_STANDARDS = ["china-4", "china-5", "china-6", "euro-4"] as const;
+export type EmissionStandard = (typeof EMISSION_STANDARDS)[number];
+
+/**
+ * A specific car in the GSAUTO yard, imported from `Car-inventory.xlsx` by
+ * `npm run cars:import`. Catalog models (factory orders) have no stock info.
+ */
+export interface StockInfo {
+  /** Stock number from the inventory file, e.g. "A0080". */
+  id: string;
+  condition: Condition;
+  mileageKm: number | null;
+  /** First registration, "YYYY-MM". */
+  registered: string | null;
+  /** Production date, "YYYY-MM". */
+  manufactured: string | null;
+  /** Engine as written in the inventory, e.g. "1.5T". */
+  engine: string | null;
+  emission: EmissionStandard | null;
+  transmission: Transmission | null;
+  drive: Drive | null;
+  /** Trim in English (shown in every language except Chinese). */
+  trim: string;
+  /** Model and trim exactly as written in the inventory (shown in Chinese). */
+  originalName: string;
+  reserved: boolean;
+  /** Manufacturer's price in China when new, in CNY. */
+  msrpCny: number | null;
 }
 
 export interface Vehicle {
@@ -178,6 +222,9 @@ export interface Vehicle {
   featured?: boolean;
   /** Display order for "featured" listings (lower first). */
   featuredRank?: number;
+
+  /** Present for specific cars from the yard stock list. */
+  stock?: StockInfo;
 
   source: VehicleSource;
   /** Internal data-quality notes. Never rendered publicly. */

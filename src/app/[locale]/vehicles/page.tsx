@@ -6,11 +6,12 @@ import { FilterForm } from "@/components/vehicles/FilterForm";
 import { VehicleCard } from "@/components/vehicles/VehicleCard";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
-import { facetCounts, hasActiveFilters, parseCatalogQuery, runCatalogQuery, SORT_KEYS, toSearchString, type CatalogQuery } from "@/lib/catalog";
+import { facetCounts, hasActiveFilters, MILEAGE_STEPS, parseCatalogQuery, runCatalogQuery, SORT_KEYS, toSearchString, type CatalogQuery } from "@/lib/catalog";
 import { formatMoney } from "@/lib/currency";
+import { formatNumber } from "@/lib/utils";
 import { pageMetadata } from "@/lib/seo";
 import { getAllVehicles, getBrands } from "@/lib/vehicles";
-import { BODY_TYPES, POWERTRAINS } from "@/types/vehicle";
+import { BODY_TYPES, CONDITIONS, POWERTRAINS } from "@/types/vehicle";
 
 export async function generateMetadata({ params, searchParams }: PageProps<"/[locale]/vehicles">) {
   const { locale } = (await params) as { locale: Locale };
@@ -20,7 +21,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[lo
   return pageMetadata({ locale, path: "/vehicles", title: t("metaTitle"), description: t("metaDescription"), noindex: filtered });
 }
 
-const PRICE_STEPS = [10000, 15000, 20000, 30000, 50000];
+const PRICE_STEPS = [3000, 5000, 7500, 10000, 15000, 20000, 30000, 50000];
 
 export default async function CatalogPage({ params, searchParams }: PageProps<"/[locale]/vehicles">) {
   const { locale } = (await params) as { locale: Locale };
@@ -33,6 +34,8 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
   const nav = await getTranslations({ locale, namespace: "nav" });
   const bt = await getTranslations({ locale, namespace: "bodyTypes" });
   const pt = await getTranslations({ locale, namespace: "powertrains" });
+  const sl = await getTranslations({ locale, namespace: "stock" });
+  const kmLabel = (km: number) => sl("km", { km: formatNumber(locale, km) });
   const active = hasActiveFilters(query);
   const href = (q: Partial<CatalogQuery>) => {
     const qs = toSearchString({ ...query, page: 1, ...q });
@@ -43,6 +46,8 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
     ...query.brand.map((b) => ({ label: brands.find((x) => x.key === b)?.name ?? b, href: href({ brand: query.brand.filter((x) => x !== b) }) })),
     ...query.type.map((ty) => ({ label: bt(ty), href: href({ type: query.type.filter((x) => x !== ty) }) })),
     ...query.power.map((p) => ({ label: pt(p), href: href({ power: query.power.filter((x) => x !== p) }) })),
+    ...query.cond.map((c) => ({ label: sl(`condition.${c}`), href: href({ cond: query.cond.filter((x) => x !== c) }) })),
+    ...(query.km != null ? [{ label: `≤ ${kmLabel(query.km)}`, href: href({ km: null }) }] : []),
     ...(query.min != null ? [{ label: `≥ ${formatMoney(locale, query.min, "USD")}`, href: href({ min: null }) }] : []),
     ...(query.max != null ? [{ label: `≤ ${formatMoney(locale, query.max, "USD")}`, href: href({ max: null }) }] : []),
   ];
@@ -53,10 +58,28 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
         <label htmlFor={`${id}-q`} className="label-mono text-steel-500">{t("searchLabel")}</label>
         <input id={`${id}-q`} name="q" type="search" defaultValue={query.q} placeholder={t("searchPlaceholder")} className="mt-3 h-11 w-full rounded-xs border border-porcelain-300 bg-white px-3 text-sm outline-none focus:border-ink-900" />
       </div>
-      <Facet title={t("brand")}>
-        {brands.map((b) => (
-          <Check key={b.key} name="brand" value={b.key} checked={query.brand.includes(b.key)} label={b.name} count={facets.brand[b.key] ?? 0} />
+      <Facet title={sl("labels.condition")}>
+        {CONDITIONS.map((c) => (
+          <Check key={c} name="cond" value={c} checked={query.cond.includes(c)} label={sl(`condition.${c}`)} count={facets.cond[c] ?? 0} />
         ))}
+      </Facet>
+      <Facet title={sl("labels.mileage")}>
+        <label className="grid gap-1 text-xs text-steel-500">
+          {t("mileageMax")}
+          <select name="km" defaultValue={query.km ?? ""} className="h-10 rounded-xs border border-porcelain-300 bg-white px-2 text-sm text-ink-900">
+            <option value="">{t("any")}</option>
+            {(query.km != null && !MILEAGE_STEPS.includes(query.km) ? [...MILEAGE_STEPS, query.km].sort((a, b) => a - b) : MILEAGE_STEPS).map((km) => (
+              <option key={km} value={km}>{`≤ ${kmLabel(km)}`}</option>
+            ))}
+          </select>
+        </label>
+      </Facet>
+      <Facet title={t("brand")}>
+        <div className="max-h-72 space-y-1 overflow-y-auto pe-1">
+          {brands.map((b) => (
+            <Check key={b.key} name="brand" value={b.key} checked={query.brand.includes(b.key)} label={b.name} count={facets.brand[b.key] ?? 0} />
+          ))}
+        </div>
       </Facet>
       <Facet title={t("bodyType")}>
         {BODY_TYPES.filter((ty) => (facets.type[ty] ?? 0) > 0 || query.type.includes(ty)).map((ty) => (
@@ -90,7 +113,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
         breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("vehicles") }]}
       />
 
-      <div className="container-site grid gap-10 py-10 lg:grid-cols-[17rem_1fr] lg:py-14">
+      <div className="container-site grid grid-cols-1 gap-10 py-10 lg:grid-cols-[17rem_minmax(0,1fr)] lg:py-14">
         {/* Filters: sidebar on desktop, collapsible on mobile */}
         <aside className="hidden lg:block">
           <div className="sticky top-32">{filters("desktop")}</div>
@@ -111,7 +134,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
               {page.total > 0 && <> · {t("showing", { from: page.from, to: page.to, total: page.total })}</>}
             </p>
             <FilterForm action={`/${locale}/vehicles`} className="flex items-center gap-3">
-              {Object.entries({ q: query.q, brand: query.brand.join(","), type: query.type.join(","), power: query.power.join(","), min: query.min ?? "", max: query.max ?? "" }).map(([k, v]) =>
+              {Object.entries({ q: query.q, brand: query.brand.join(","), type: query.type.join(","), power: query.power.join(","), cond: query.cond.join(","), km: query.km ?? "", min: query.min ?? "", max: query.max ?? "" }).map(([k, v]) =>
                 v ? <input key={k} type="hidden" name={k} value={String(v)} /> : null,
               )}
               <label htmlFor="catalog-sort" className="text-sm text-steel-500">{t("sort")}</label>
@@ -152,7 +175,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
           )}
 
           {page.pageCount > 1 && (
-            <nav aria-label={t("pagination")} className="mt-10 flex gap-2">
+            <nav aria-label={t("pagination")} className="mt-10 flex flex-wrap gap-2">
               {Array.from({ length: page.pageCount }, (_, i) => i + 1).map((n) => {
                 const qs = toSearchString({ ...query, page: n });
                 return (

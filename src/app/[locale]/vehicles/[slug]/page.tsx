@@ -1,4 +1,4 @@
-import { CalendarDays, Check, Fuel, Gauge, ShieldCheck, Users } from "lucide-react";
+import { CalendarDays, CarFront, Check, Cog, Fuel, Gauge, ShieldCheck, Users } from "lucide-react";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Price } from "@/components/currency/Price";
@@ -12,8 +12,9 @@ import { company } from "@/content/company";
 import type { Locale } from "@/i18n/locales";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { absoluteUrl, localizedPath } from "@/lib/site";
-import { vehicleReference } from "@/lib/utils";
-import { getAllVehicles, getRelatedVehicles, getVehicle, vehicleDescription } from "@/lib/vehicles";
+import { formatNumber, vehicleReference } from "@/lib/utils";
+import { formatMoney } from "@/lib/currency";
+import { getAllVehicles, getRelatedVehicles, getVehicle, vehicleDescription, vehicleName, vehicleTrim } from "@/lib/vehicles";
 import { whatsappLink } from "@/lib/whatsapp";
 import type { Vehicle } from "@/types/vehicle";
 
@@ -21,19 +22,37 @@ export function generateStaticParams() {
   return getAllVehicles().map((v) => ({ slug: v.slug }));
 }
 
-const nameOf = (v: Vehicle) => `${v.brand} ${v.model}${v.variant ? ` ${v.variant}` : ""}`;
+/** "12/2024" style month for a "YYYY-MM" value. */
+const monthYear = (value: string) => `${value.slice(5, 7)}/${value.slice(0, 4)}`;
+
+/** One-sentence summary of a stock car, used as its description. */
+async function stockSummary(v: Vehicle, locale: Locale): Promise<string | null> {
+  if (!v.stock) return null;
+  const st = await getTranslations({ locale, namespace: "stock" });
+  return st("summary", {
+    condition: v.stock.condition,
+    year: String(v.modelYear ?? ""),
+    name: vehicleName(v, locale),
+    km: v.stock.mileageKm != null ? formatNumber(locale, v.stock.mileageKm) : "",
+    hasKm: v.stock.mileageKm != null ? "yes" : "no",
+    registered: v.stock.registered ? monthYear(v.stock.registered) : "",
+    hasRegistered: v.stock.registered ? "yes" : "no",
+  });
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale; slug: string }> }) {
   const { locale, slug } = await params;
   const vehicle = getVehicle(slug);
   if (!vehicle) return {};
   const t = await getTranslations({ locale, namespace: "vehicle" });
-  const title = nameOf(vehicle);
+  // The Chinese name already contains the model year ("2024款").
+  const year = vehicle.stock && locale !== "zh" ? `${vehicle.modelYear ?? ""} ` : "";
+  const title = vehicle.stock ? `${year}${vehicleName(vehicle, locale)} · ${vehicle.stock.id}`.trim() : vehicleName(vehicle, locale);
   return pageMetadata({
     locale,
     path: `/vehicles/${slug}`,
     title,
-    description: vehicleDescription(vehicle, locale) ?? t("metaDescription", { vehicle: title }),
+    description: (await stockSummary(vehicle, locale)) ?? vehicleDescription(vehicle, locale) ?? t("metaDescription", { vehicle: title }),
     image: vehicle.images[0] ? { url: vehicle.images[0].src, alt: vehicle.images[0].alt } : undefined,
   });
 }
@@ -52,32 +71,82 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   // Spec tables are stored in English; translate the labels and values we know.
   const st = await getTranslations({ locale, namespace: "specText" });
   const spec = (text: string) => (st.has(text) ? st(text) : text);
+  const sl = await getTranslations({ locale, namespace: "stock" });
 
   const related = getRelatedVehicles(vehicle);
-  const title = nameOf(vehicle);
+  const stock = vehicle.stock;
+  const title = vehicleName(vehicle, locale, { trim: !stock });
+  const trim = stock ? vehicleTrim(vehicle, locale) : null;
+  const fullName = vehicleName(vehicle, locale);
   const ref = vehicleReference(vehicle);
   const pageUrl = absoluteUrl(localizedPath(locale, `/vehicles/${slug}`));
-  const description = vehicleDescription(vehicle, locale);
+  const description = (await stockSummary(vehicle, locale)) ?? vehicleDescription(vehicle, locale);
   const price = vehicle.price;
   const representative = vehicle.images.some((i) => i.kind === "representative");
+  const km = stock?.mileageKm != null ? sl("km", { km: formatNumber(locale, stock.mileageKm) }) : null;
 
-  const highlights = [
-    { icon: ShieldCheck, label: t("bodyType"), value: bt(vehicle.bodyType) },
-    vehicle.powertrain ? { icon: Fuel, label: t("powertrain"), value: pt(vehicle.powertrain) } : null,
-    ...vehicle.keySpecs.map((k) => ({ icon: k.key === "seats" ? Users : Gauge, label: sk(k.key), value: k.value })),
-    vehicle.modelYear ? { icon: CalendarDays, label: t("modelYear"), value: String(vehicle.modelYear) } : null,
-  ].filter(Boolean) as { icon: typeof Gauge; label: string; value: string }[];
+  const highlights = (
+    stock
+      ? [
+          km ? { icon: Gauge, label: sl("labels.mileage"), value: km } : null,
+          { icon: CalendarDays, label: stock.registered ? sl("labels.registered") : t("modelYear"), value: stock.registered ? monthYear(stock.registered) : String(vehicle.modelYear ?? "") },
+          vehicle.powertrain ? { icon: Fuel, label: t("powertrain"), value: pt(vehicle.powertrain) } : null,
+          stock.transmission ? { icon: Cog, label: sl("labels.transmission"), value: sl(`transmission.${stock.transmission}`) } : { icon: ShieldCheck, label: t("bodyType"), value: bt(vehicle.bodyType) },
+        ]
+      : [
+          { icon: ShieldCheck, label: t("bodyType"), value: bt(vehicle.bodyType) },
+          vehicle.powertrain ? { icon: Fuel, label: t("powertrain"), value: pt(vehicle.powertrain) } : null,
+          ...vehicle.keySpecs.map((k) => ({ icon: k.key === "seats" ? Users : Gauge, label: sk(k.key), value: k.value })),
+          vehicle.modelYear ? { icon: CalendarDays, label: t("modelYear"), value: String(vehicle.modelYear) } : null,
+        ]
+  ).filter(Boolean) as { icon: typeof Gauge; label: string; value: string }[];
+
+  // Stock cars: one table built from the inventory fields, in the visitor's language.
+  const stockRows: { label: string; value: string }[] = stock
+    ? ([
+        [sl("labels.stockNo"), stock.id],
+        [sl("labels.condition"), sl(`condition.${stock.condition}`)],
+        [st("Brand"), vehicle.brand],
+        [st("Model"), locale === "zh" ? vehicleName(vehicle, locale, { trim: false }) : vehicle.model],
+        [sl("labels.trim"), trim],
+        [t("bodyType"), bt(vehicle.bodyType)],
+        [t("modelYear"), vehicle.modelYear ? String(vehicle.modelYear) : null],
+        [sl("labels.registered"), stock.registered ? monthYear(stock.registered) : null],
+        [sl("labels.manufactured"), stock.manufactured ? monthYear(stock.manufactured) : null],
+        [sl("labels.mileage"), km],
+        [t("powertrain"), vehicle.powertrain ? pt(vehicle.powertrain) : null],
+        [sl("labels.engine"), stock.engine],
+        [sl("labels.transmission"), stock.transmission ? sl(`transmission.${stock.transmission}`) : null],
+        [sl("labels.drive"), stock.drive ? sl(`drive.${stock.drive}`) : null],
+        [t("seats"), vehicle.seats ? String(vehicle.seats) : null],
+        [sl("labels.emission"), stock.emission ? sl(`emission.${stock.emission}`) : null],
+        [sl("labels.location"), sl("yard")],
+      ] as [string, string | null | undefined][])
+        .filter((row): row is [string, string] => Boolean(row[1]))
+        .map(([label, value]) => ({ label, value }))
+    : [];
 
   const productJsonLd =
     price && !price.sample
       ? {
           "@context": "https://schema.org",
-          "@type": "Product",
+          "@type": stock ? ["Product", "Car"] : "Product",
           name: title,
           brand: { "@type": "Brand", name: vehicle.brand },
           image: vehicle.images.map((i) => absoluteUrl(i.src)),
           description: description ?? undefined,
-          offers: { "@type": "Offer", priceCurrency: "USD", price: price.amount, url: pageUrl, seller: { "@id": `${absoluteUrl("/")}#organization` } },
+          sku: stock?.id,
+          vehicleModelDate: vehicle.modelYear ? String(vehicle.modelYear) : undefined,
+          mileageFromOdometer: stock?.mileageKm != null ? { "@type": "QuantitativeValue", value: stock.mileageKm, unitCode: "KMT" } : undefined,
+          offers: {
+            "@type": "Offer",
+            priceCurrency: price.currency,
+            price: price.amount,
+            url: pageUrl,
+            itemCondition: stock?.condition === "used" ? "https://schema.org/UsedCondition" : "https://schema.org/NewCondition",
+            availability: stock?.reserved ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock",
+            seller: { "@id": `${absoluteUrl("/")}#organization` },
+          },
         }
       : null;
 
@@ -99,29 +168,54 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
         </div>
       </div>
 
-      <div className="container-site grid gap-10 py-10 lg:grid-cols-[1.6fr_1fr] lg:py-14">
-        <Gallery images={vehicle.images} badge={representative ? common("representativeImage") : undefined} />
+      <div className="container-site grid gap-10 py-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:py-14">
+        {vehicle.images.length ? (
+          <Gallery images={vehicle.images} badge={representative ? common("representativeImage") : undefined} />
+        ) : (
+          <div className="flex aspect-[4/3] flex-col items-center justify-center gap-4 rounded-sm bg-gradient-to-br from-porcelain-200 to-porcelain-300 p-8 text-center text-steel-500">
+            <CarFront aria-hidden="true" strokeWidth={1} className="size-24 text-steel-400" />
+            <p className="font-medium text-ink-900">{common("noImage")}</p>
+            {stock && <p className="max-w-sm text-sm">{sl("photosOnRequest")}</p>}
+          </div>
+        )}
 
         <aside className="h-fit lg:sticky lg:top-32">
           <div className="rounded-sm border border-porcelain-300 bg-white p-7 shadow-lift">
-            <p className="label-mono text-signal-600">{vehicle.brand}</p>
+            <p className="label-mono text-signal-600">
+              {stock ? [vehicle.modelYear, sl(`condition.${stock.condition}`), km].filter(Boolean).join(" · ") : vehicle.brand}
+            </p>
             <h1 className="font-semi-expanded mt-3 text-display-md font-semibold tracking-tight">{title}</h1>
-            <p className="mt-2 font-mono text-xs text-steel-500">{t("reference")}: {ref}</p>
+            {trim && <p className="mt-2 text-steel-500">{trim}</p>}
+            <p className="mt-2 font-mono text-xs text-steel-500">{stock ? sl("labels.stockNo") : t("reference")}: {ref}</p>
+            {stock?.reserved && <p className="label-mono mt-3 inline-block bg-signal-600 px-2 py-1 text-white">{sl("reserved")}</p>}
 
             <div className="mt-6 border-y border-porcelain-300 py-5">
               <p className="label-mono text-steel-500">{t("priceTitle")}</p>
-              <Price amount={price?.amount} basis={price?.basis} from={price?.from} sample={price?.sample} size="lg" note={Boolean(price)} className="mt-2" />
+              <Price amount={price?.amount} currency={price?.currency} basis={price?.basis} from={price?.from} sample={price?.sample} size="lg" note={Boolean(price)} className="mt-2" />
+              {stock?.msrpCny && (
+                <p className="mt-3 text-xs text-steel-500">
+                  {sl("msrp", { price: formatMoney(locale, stock.msrpCny, "CNY") })}
+                </p>
+              )}
             </div>
 
             <dl className="divide-y divide-porcelain-300 text-sm">
-              <Row label={t("availability")} value={av(vehicle.availability)} />
-              {vehicle.modelYear && <Row label={t("modelYear")} value={String(vehicle.modelYear)} />}
+              <Row label={t("availability")} value={stock?.reserved ? sl("reserved") : av(vehicle.availability)} />
+              {stock ? (
+                <>
+                  {km && <Row label={sl("labels.mileage")} value={km} />}
+                  {stock.registered && <Row label={sl("labels.registered")} value={monthYear(stock.registered)} />}
+                  <Row label={sl("labels.location")} value={sl("yard")} />
+                </>
+              ) : (
+                vehicle.modelYear && <Row label={t("modelYear")} value={String(vehicle.modelYear)} />
+              )}
             </dl>
 
             <div className="mt-6 grid gap-3">
-              <ButtonLink href={{ pathname: "/contact", query: { vehicle: title } }} size="lg" className="w-full">{t("requestQuote")}</ButtonLink>
+              <ButtonLink href={{ pathname: "/contact", query: { vehicle: stock ? `${vehicle.modelYear ?? ""} ${fullName} (${ref})`.trim() : fullName } }} size="lg" className="w-full">{t("requestQuote")}</ButtonLink>
               <ButtonAnchor
-                href={whatsappLink(company.contact.whatsapp, t("whatsappMessage", { vehicle: title, ref, url: pageUrl }))}
+                href={whatsappLink(company.contact.whatsapp, t("whatsappMessage", { vehicle: stock ? `${vehicle.modelYear ?? ""} ${vehicleName(vehicle, "en")}`.trim() : fullName, ref, url: pageUrl }))}
                 target="_blank"
                 rel="noopener noreferrer"
                 variant="outline"
@@ -132,7 +226,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                 {t("whatsappCta")}
               </ButtonAnchor>
             </div>
-            <p className="mt-5 text-xs leading-5 text-steel-500">{t("inquiryBody")}</p>
+            <p className="mt-5 text-xs leading-5 text-steel-500">{stock ? sl("inquiryBody") : t("inquiryBody")}</p>
           </div>
         </aside>
       </div>
@@ -152,7 +246,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
         </ul>
       </section>
 
-      <div className="container-site grid gap-12 py-14 lg:grid-cols-[1.6fr_1fr]">
+      <div className="container-site grid gap-12 py-14 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <div>
           {description && (
             <section>
@@ -160,7 +254,17 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
               <p className="mt-4 text-lg leading-8 text-steel-500">{description}</p>
             </section>
           )}
-          {vehicle.specGroups.length > 0 ? (
+          {stock ? (
+            <section className={description ? "mt-12" : undefined}>
+              <h2 className="text-2xl font-semibold">{sl("detailsTitle")}</h2>
+              <div className="mt-6 overflow-hidden rounded-sm border border-porcelain-300 bg-white">
+                <dl className="divide-y divide-porcelain-300 px-6">
+                  {stockRows.map((row) => <Row key={row.label} label={row.label} value={row.value} />)}
+                </dl>
+              </div>
+              <p className="mt-4 text-xs leading-5 text-steel-500">{sl("detailsNote")}</p>
+            </section>
+          ) : vehicle.specGroups.length > 0 ? (
             <section className="mt-12">
               <h2 className="text-2xl font-semibold">{t("fullSpecs")}</h2>
               <div className="mt-6 space-y-5">
