@@ -72,6 +72,15 @@
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
 
   --animate-rise: rise 0.9s var(--ease-out-quint) both;
+  --animate-drift: drift 48s ease-in-out infinite alternate;
+  @keyframes drift {
+    from {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    to {
+      transform: translate3d(-2.5%, -2%, 0) scale(1.05);
+    }
+  }
   @keyframes rise {
     from {
       opacity: 0;

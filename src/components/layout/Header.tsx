@@ -1,5 +1,6 @@
 import { Mail, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { CurrencySwitcher } from "@/components/currency/CurrencySwitcher";
 import { ButtonLink } from "@/components/ui/Button";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/content/company";
@@ -45,6 +46,8 @@ export async function Header() {
             </a>
             <span aria-hidden="true" className="h-4 w-px bg-white/15" />
             <LanguageSwitcher />
+            <span aria-hidden="true" className="h-4 w-px bg-white/15" />
+            <CurrencySwitcher />
           </div>
         </div>
       </div>
@@ -55,8 +58,8 @@ export async function Header() {
           <Wordmark />
         </Link>
 
-        <nav aria-label={t("primary")} className="hidden lg:block">
-          <ul className="flex items-center gap-9">
+        <nav aria-label={t("primary")} className="hidden xl:block">
+          <ul className="flex items-center gap-7 2xl:gap-9">
             {NAV_ITEMS.map((item) => (
               <li key={item.key}>
                 <NavLink href={item.href}>{t(item.key)}</NavLink>
@@ -66,10 +69,10 @@ export async function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <ButtonLink href="/contact" size="sm" className="hidden whitespace-nowrap sm:inline-flex">
+          <ButtonLink href="/contact" size="sm" className="whitespace-nowrap max-sm:hidden">
             {t("requestQuote")}
           </ButtonLink>
-          <div className="lg:hidden">
+          <div className="xl:hidden">
             <MobileMenu />
           </div>
         </div>

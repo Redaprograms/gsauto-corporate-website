@@ -3,11 +3,11 @@
 import { FormEvent, useEffect, useId, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/Button";
-import { INQUIRY_TYPES, MIN_FILL_MS, validateInquiry, type FieldErrors } from "@/lib/inquiry/schema";
+import { INQUIRY_TYPES, MIN_FILL_MS, validateInquiry, type FieldErrors, type InquiryType } from "@/lib/inquiry/schema";
 
 type FailureCode = "unavailable" | "rateLimited" | "invalid" | "generic";
 const FAILURE_CODES: readonly string[] = ["unavailable", "rateLimited", "invalid", "generic"];
-const ERROR_CODES: readonly string[] = ["required", "email", "tooLong", "tooShort", "quantity", "consent", "contactMethod"];
+const ERROR_CODES: readonly string[] = ["required", "email", "tooLong", "tooShort", "quantity", "consent", "contactMethod", "bidAmount"];
 
 type Status = { kind: "idle" } | { kind: "sending" } | { kind: "sent"; reference: string } | { kind: "error"; code: FailureCode };
 
@@ -26,7 +26,18 @@ function initialStatus(outcome?: InquiryOutcome): Status {
   return { kind: "idle" };
 }
 
-export function InquiryForm({ preselected = "", outcome }: { preselected?: string; outcome?: InquiryOutcome }) {
+/** Context the form was opened from (contact page query string). */
+export interface InquiryPreset {
+  inquiryType?: InquiryType;
+  /** Vehicle or product name. */
+  subject?: string;
+  lotId?: string;
+  productSku?: string;
+}
+
+export function InquiryForm({ preset = {}, outcome }: { preset?: InquiryPreset; outcome?: InquiryOutcome }) {
+  const preselected = preset.subject ?? "";
+  const isBid = preset.inquiryType === "bid" && Boolean(preset.lotId);
   const t = useTranslations("form");
   const locale = useLocale();
   const startedAt = useRef(0);
@@ -107,7 +118,7 @@ export function InquiryForm({ preselected = "", outcome }: { preselected?: strin
       <input name="locale" type="hidden" value={locale} />
       <label className="grid gap-2 text-sm font-medium">
         {t("inquiryType")}
-        <select name="inquiryType" defaultValue="vehicle" className="h-12 border border-porcelain-300 bg-white px-4">
+        <select name="inquiryType" defaultValue={preset.inquiryType ?? "vehicle"} className="h-12 border border-porcelain-300 bg-white px-4">
           {INQUIRY_TYPES.map((type) => (
             <option key={type} value={type}>
               {t(`types.${type}`)}
@@ -123,7 +134,13 @@ export function InquiryForm({ preselected = "", outcome }: { preselected?: strin
         <Field name="country" label={t("country")} maxLength={80} autoComplete="country-name" error={errorFor("country")} />
         <Field name="vehicle" label={t("vehicle")} defaultValue={preselected} placeholder={t("vehiclePlaceholder")} maxLength={160} error={errorFor("vehicle")} />
       </div>
-      <Field name="quantity" label={t("quantity")} type="number" min={1} max={10000} error={errorFor("quantity")} />
+      {preset.lotId && <input name="lotId" type="hidden" value={preset.lotId} />}
+      {preset.productSku && <input name="productSku" type="hidden" value={preset.productSku} />}
+      {isBid ? (
+        <Field name="bidAmount" label={`${t("bidAmount")} *`} type="number" required min={1} error={errorFor("bidAmount")} />
+      ) : (
+        <Field name="quantity" label={t("quantity")} type="number" min={1} max={10000} error={errorFor("quantity")} />
+      )}
       <Field
         name="message"
         label={`${t("message")} *`}
@@ -131,7 +148,13 @@ export function InquiryForm({ preselected = "", outcome }: { preselected?: strin
         required
         minLength={10}
         maxLength={4000}
-        defaultValue={preselected ? t("interestedIn", { vehicle: preselected }) : ""}
+        defaultValue={
+          isBid
+            ? t("bidMessage", { lot: preset.lotId ?? "", vehicle: preselected })
+            : preselected
+              ? t("interestedIn", { vehicle: preselected })
+              : ""
+        }
         placeholder={t("messagePlaceholder")}
         error={errorFor("message")}
       />

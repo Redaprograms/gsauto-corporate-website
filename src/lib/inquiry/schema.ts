@@ -6,7 +6,7 @@
 import { z } from "zod";
 import { locales } from "../../i18n/locales.ts";
 
-export const INQUIRY_TYPES = ["vehicle", "services", "partnership", "other"] as const;
+export const INQUIRY_TYPES = ["vehicle", "lease", "bid", "parts", "services", "partnership", "other"] as const;
 export type InquiryType = (typeof INQUIRY_TYPES)[number];
 
 /** Minimum time (ms) a human needs to fill the form — faster submissions are bots. */
@@ -35,6 +35,22 @@ export const inquirySchema = z
       .regex(/^[a-z0-9-]+$/)
       .optional(),
     quantity: z.coerce.number().int("quantity").min(1, "quantity").max(10000, "quantity").optional(),
+    /** Auction lot number (Bid). */
+    lotId: z
+      .string()
+      .trim()
+      .max(40)
+      .regex(/^[A-Za-z0-9-]+$/)
+      .optional(),
+    /** Sealed bid in whole USD (Bid). */
+    bidAmount: z.coerce.number().int("bidAmount").min(1, "bidAmount").max(100_000_000, "bidAmount").optional(),
+    /** Mall product SKU (Parts). */
+    productSku: z
+      .string()
+      .trim()
+      .max(40)
+      .regex(/^[A-Za-z0-9-]+$/)
+      .optional(),
     inquiryType: z.enum(INQUIRY_TYPES).default("vehicle"),
     message: text(4000).min(10, "tooShort"),
     consent: z.literal(true, { error: "consent" }),
@@ -45,7 +61,8 @@ export const inquirySchema = z
     /** Client timestamp (ms) when the form was rendered. */
     startedAt: z.coerce.number().optional(),
   })
-  .refine((d) => Boolean(d.email || d.phone), { message: "contactMethod", path: ["email"] });
+  .refine((d) => Boolean(d.email || d.phone), { message: "contactMethod", path: ["email"] })
+  .refine((d) => d.inquiryType !== "bid" || (d.bidAmount != null && Boolean(d.lotId)), { message: "bidAmount", path: ["bidAmount"] });
 
 export type InquiryInput = z.input<typeof inquirySchema>;
 export type Inquiry = z.output<typeof inquirySchema>;
@@ -72,7 +89,7 @@ export function validateInquiry(raw: Record<string, unknown>):
   for (const issue of parsed.error.issues) {
     const field = String(issue.path[0] ?? "form");
     if (errors[field]) continue;
-    const known = ["required", "email", "tooLong", "tooShort", "quantity", "consent", "contactMethod"];
+    const known = ["required", "email", "tooLong", "tooShort", "quantity", "consent", "contactMethod", "bidAmount"];
     errors[field] = known.includes(issue.message) ? issue.message : "required";
   }
   return { ok: false, errors };

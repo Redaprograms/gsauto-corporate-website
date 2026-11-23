@@ -26,7 +26,11 @@
     "changeLanguage": "Changer de langue",
     "currentLanguage": "Langue actuelle : {language}",
     "translationDraft": "Traduction provisoire",
-    "backToTop": "Retour en haut"
+    "backToTop": "Retour en haut",
+    "lease": "Location",
+    "bid": "Enchères",
+    "mall": "Boutique",
+    "currency": "Devise"
   },
   "topbar": {
     "hours": "Lun–sam, 9 h–18 h (UTC+8)",
@@ -70,7 +74,12 @@
       "searchButton": "Rechercher",
       "typeLabel": "Type de carrosserie",
       "anyType": "Toutes les carrosseries",
-      "imageCredit": "Image : {author}, {license}"
+      "imageCredit": "Image : {author}, {license}",
+      "popular": "Populaires :",
+      "chips": {
+        "bev": "Électrique",
+        "phev": "Hybride rechargeable"
+      }
     },
     "facts": {
       "label": "L’entreprise en bref",
@@ -78,13 +87,14 @@
       "yard": "m² de parc de véhicules à Canton¹",
       "branches": "sites répartis en Chine¹",
       "chain": "services d’exportation sous un seul contrat",
-      "footnote": "¹ Selon l’entreprise. Les chiffres sont mis à jour périodiquement."
+      "footnote": "¹ Selon l’entreprise. Les chiffres sont mis à jour périodiquement.",
+      "countries": "pays de destination desservis¹"
     },
     "categories": {
       "eyebrow": "Catalogue",
       "title": "Parcourir par type de carrosserie",
       "lead": "Des citadines électriques compactes aux monospaces sept places et aux pick-up utilitaires — chaque modèle bénéficie de l’accompagnement export de notre équipe à Canton.",
-      "count": "{count, plural, =0 {Aucun modèle pour l’instant} one {# modèle} other {# modèles}}"
+      "count": "{count, plural, =0 {Sur demande} one {# modèle en ligne} other {# modèles en ligne}}"
     },
     "featured": {
       "eyebrow": "Sélection",
@@ -97,7 +107,8 @@
       "title": "Les marques que nous proposons",
       "lead": "Nous nous approvisionnons auprès des constructeurs chinois ainsi que des marques en coentreprise et internationales fabriquées ou vendues en Chine, y compris en véhicules utilitaires.",
       "inCatalog": "{count, plural, one {# modèle en ligne} other {# modèles en ligne}}",
-      "onRequest": "Sur demande"
+      "onRequest": "Sur demande",
+      "more": "Autres marques sur demande"
     },
     "intro": {
       "eyebrow": "Qui sommes-nous",
@@ -133,6 +144,37 @@
       "lead": "Notre équipe export est disponible du lundi au samedi, de 9 h à 18 h (heure de Chine), par e-mail, téléphone et WhatsApp.",
       "primary": "Demander un devis",
       "secondary": "Nous écrire sur WhatsApp"
+    },
+    "ways": {
+      "eyebrow": "Comment acheter",
+      "title": "Quatre façons d’acheter en Chine. Un seul partenaire pour toutes.",
+      "lead": "Achat comptant, financement, enchères ou pièces ajoutées à votre expédition — chaque option inclut notre service export complet.",
+      "cars": {
+        "title": "Acheter des véhicules",
+        "body": "Véhicules électrifiés et thermiques issus des constructeurs et groupes de concessionnaires chinois.",
+        "cta": "Parcourir le catalogue"
+      },
+      "lease": {
+        "title": "Location et financement",
+        "body": "Réservez les véhicules avant le paiement intégral, selon des conditions adaptées à votre activité.",
+        "cta": "Comment fonctionne le financement"
+      },
+      "bid": {
+        "title": "Enchérir",
+        "body": "Enchères sous pli fermé sur des véhicules neufs et d’occasion de nos parcs.",
+        "cta": "Voir les lots ouverts"
+      },
+      "mall": {
+        "title": "Pièces et accessoires",
+        "body": "Bornes de recharge, pièces d’entretien et accessoires, expédiés avec vos véhicules.",
+        "cta": "Visiter la boutique"
+      }
+    },
+    "auctions": {
+      "eyebrow": "Enchères",
+      "title": "Lots bientôt clôturés",
+      "lead": "Envoyez une offre sous pli fermé avant la clôture du lot. Aucun compte nécessaire — notre équipe confirme chaque vente.",
+      "cta": "Tous les lots"
     }
   },
   "bodyTypes": {
@@ -206,7 +248,9 @@
       "name-asc": "Nom (A–Z)",
       "name-desc": "Nom (Z–A)",
       "brand": "Marque",
-      "newest": "Millésime le plus récent"
+      "newest": "Millésime le plus récent",
+      "price-asc": "Prix croissant",
+      "price-desc": "Prix décroissant"
     },
     "results": "{count, plural, =0 {Aucun véhicule} one {# véhicule} other {# véhicules}}",
     "showing": "{from}–{to} sur {total}",
@@ -220,7 +264,12 @@
     "page": "Page {page}",
     "notListedTitle": "Vous cherchez un modèle absent du catalogue ?",
     "notListedBody": "Notre catalogue n’en présente qu’une sélection. Nous pouvons fournir bien d’autres modèles auprès des constructeurs et groupes de concessionnaires chinois, y compris des véhicules utilitaires.",
-    "notListedCta": "Demander un modèle"
+    "notListedCta": "Demander un modèle",
+    "price": "Prix (USD)",
+    "priceMin": "Min.",
+    "priceMax": "Max.",
+    "any": "Indifférent",
+    "priceNote": "Prix export en dollars US. Les véhicules au prix sur demande sont masqués lorsqu’une fourchette de prix est définie."
   },
   "vehicle": {
     "overview": "Présentation",
@@ -248,7 +297,20 @@
     "relatedLead": "Modèles comparables de notre catalogue",
     "backToCatalog": "Retour au catalogue",
     "includedServices": "Services d’exportation disponibles pour ce véhicule",
-    "includedServicesList": "Approvisionnement, financement, préparation avant expédition, déclaration en douane, gestion du remboursement de taxes et transport international."
+    "includedServicesList": "Approvisionnement, financement, préparation avant expédition, déclaration en douane, gestion du remboursement de taxes et transport international.",
+    "priceTitle": "Prix export",
+    "requestQuote": "Demander un devis",
+    "whatsappCta": "Demander sur WhatsApp",
+    "metaDescription": "Exportez le modèle {vehicle} depuis la Chine avec GSAUTO : approvisionnement, préparation, douane et transport.",
+    "servicesCta": "Tous les services d’exportation",
+    "servicesList": {
+      "sourcing": "Approvisionnement auprès des constructeurs et concessionnaires",
+      "financing": "Financement et préfinancement des achats",
+      "preparation": "Préparation et immatriculation avant expédition",
+      "customs": "Déclaration en douane à l’export",
+      "taxRebate": "Gestion du remboursement des taxes à l’export",
+      "shipping": "Transport roulier, conteneur et terrestre"
+    }
   },
   "services": {
     "metaTitle": "Services d’exportation et de chaîne logistique",
@@ -522,7 +584,10 @@
       "vehicle": "Achat de véhicules",
       "services": "Services d’exportation uniquement",
       "partnership": "Concessionnaire / partenariat",
-      "other": "Autre"
+      "other": "Autre",
+      "lease": "Location / financement",
+      "bid": "Offre aux enchères",
+      "parts": "Pièces et accessoires"
     },
     "message": "Message",
     "messagePlaceholder": "Modèles, configurations, couleurs, conditions de livraison, calendrier…",
@@ -541,7 +606,8 @@
       "quantity": "Saisissez un nombre entre 1 et 10 000.",
       "consent": "Veuillez accepter la politique de confidentialité pour continuer.",
       "contactMethod": "Saisissez une adresse e-mail ou un numéro de téléphone.",
-      "summary": "Veuillez corriger les champs signalés."
+      "summary": "Veuillez corriger les champs signalés.",
+      "bidAmount": "Indiquez votre offre en dollars US."
     },
     "success": {
       "title": "Merci — votre demande a bien été envoyée.",
@@ -555,7 +621,9 @@
       "invalid": "Certains champs doivent être corrigés. Vérifiez le formulaire et réessayez.",
       "generic": "Votre demande n’a pas pu être envoyée. Réessayez, ou contactez-nous directement par e-mail ou WhatsApp."
     },
-    "interestedIn": "Je suis intéressé(e) par le modèle {vehicle}."
+    "interestedIn": "Je suis intéressé(e) par le modèle {vehicle}.",
+    "bidAmount": "Votre offre (USD)",
+    "bidMessage": "Je souhaite faire une offre sur le lot {lot} ({vehicle})."
   },
   "footer": {
     "tagline": "Services d’exportation automobile intégrés depuis Canton, en Chine.",
@@ -567,7 +635,8 @@
     "imageCredits": "Crédits photo",
     "sitemap": "Plan du site",
     "rights": "© {year} {company}. Tous droits réservés.",
-    "bodyTypes": "Types de carrosserie"
+    "bodyTypes": "Types de carrosserie",
+    "buy": "Acheter"
   },
   "privacy": {
     "metaTitle": "Politique de confidentialité",
@@ -647,5 +716,221 @@
     "SUV": "SUV",
     "Battery electric": "100 % électrique",
     "Gasoline": "Essence"
+  },
+  "price": {
+    "onRequest": "Prix sur demande",
+    "from": "À partir de",
+    "sample": "Exemple",
+    "approximateNote": "Conversion indicative. Les devis sont établis en dollars US ({usd}).",
+    "usdNote": "Prix export indicatif. Le prix définitif est confirmé dans votre devis.",
+    "ratesBy": "Taux fournis par Exchange Rate API",
+    "currency": "Devise",
+    "changeCurrency": "Changer de devise (actuelle : {currency})",
+    "names": {
+      "USD": "Dollar américain",
+      "EUR": "Euro",
+      "CNY": "Yuan chinois",
+      "AED": "Dirham des EAU",
+      "SAR": "Riyal saoudien",
+      "RUB": "Rouble russe",
+      "KZT": "Tenge kazakh",
+      "GBP": "Livre sterling"
+    }
+  },
+  "dock": {
+    "call": "Appeler",
+    "email": "E-mail",
+    "whatsapp": "Discuter avec nous sur WhatsApp",
+    "whatsappTip": "Discuter avec notre équipe export",
+    "wechat": "WeChat",
+    "wechatQr": "QR code WeChat",
+    "close": "Fermer",
+    "backToTop": "Retour en haut"
+  },
+  "lease": {
+    "metaTitle": "Location et financement",
+    "metaDescription": "Location et financement de véhicules pour concessionnaires, importateurs et flottes à l’étranger : réservez des véhicules en Chine avant le paiement intégral, selon des conditions convenues.",
+    "eyebrow": "Location et financement",
+    "title": "Réservez les véhicules maintenant. Payez selon des conditions adaptées à votre activité.",
+    "lead": "Grâce à notre trésorerie, les véhicules de votre commande peuvent être réservés avant votre paiement intégral. Les conditions sont convenues par écrit avec chaque client avant tout achat.",
+    "cta": "Se renseigner sur le financement",
+    "browse": "Parcourir les véhicules",
+    "stepsEyebrow": "Fonctionnement",
+    "stepsTitle": "De la demande à la livraison en quatre étapes",
+    "stepsLead": "Une seule équipe gère le financement, l’achat et l’exportation : un seul contrat et un seul interlocuteur.",
+    "steps": {
+      "request": {
+        "title": "Décrivez votre besoin",
+        "body": "Modèles, quantités, destination et structure de paiement souhaitée."
+      },
+      "proposal": {
+        "title": "Recevez une proposition",
+        "body": "Nous proposons une structure de financement pour votre commande et précisons ce dont nous avons besoin."
+      },
+      "agreement": {
+        "title": "Validez et signez",
+        "body": "Acompte, échéancier et conditions sont fixés dans un accord écrit avant tout achat."
+      },
+      "delivery": {
+        "title": "Nous achetons, préparons et expédions",
+        "body": "Nous réservons les véhicules sur nos fonds, les préparons pour l’export et vous les expédions."
+      }
+    },
+    "benefitsEyebrow": "Pourquoi financer avec nous",
+    "benefitsTitle": "Pensé pour les importateurs qui doivent agir vite",
+    "benefitsLead": "Les prix et la disponibilité des modèles prisés évoluent vite. Le financement vous permet de réserver des véhicules quand le marché bouge, sans immobiliser toute votre trésorerie.",
+    "benefits": {
+      "secure": {
+        "title": "Réserver rapidement",
+        "body": "Nous pouvons acheter dès l’accord des conditions, avant que le stock ou les prix ne changent."
+      },
+      "cashflow": {
+        "title": "Préserver votre trésorerie",
+        "body": "Échelonnez les paiements au lieu de régler toute l’expédition d’avance."
+      },
+      "scale": {
+        "title": "Commander en volume",
+        "body": "Financez un seul lot ou un programme d’expéditions plus large."
+      },
+      "single": {
+        "title": "Un seul contrat",
+        "body": "Financement, achat et services d’exportation par la même entreprise."
+      }
+    },
+    "faqEyebrow": "Questions",
+    "faqTitle": "FAQ location et financement",
+    "faq": {
+      "who": {
+        "q": "Qui peut en bénéficier ?",
+        "a": "Les concessionnaires, importateurs et gestionnaires de flottes qui achètent des véhicules à l’export. Présentez-nous votre entreprise et votre commande : notre équipe vous expliquera ce qui est possible pour votre marché."
+      },
+      "terms": {
+        "q": "Quelles sont les conditions ?",
+        "a": "L’acompte, la durée et le coût dépendent de la commande, des véhicules et de votre entreprise. Les conditions sont convenues par écrit avec chaque client avant tout achat."
+      },
+      "documents": {
+        "q": "Quels documents faut-il fournir ?",
+        "a": "En général, les documents d’immatriculation de votre société, les coordonnées du décideur et le détail de la commande. Notre équipe vous indiquera précisément ce qu’il faut dans votre cas."
+      },
+      "ownership": {
+        "q": "Quand le véhicule devient-il ma propriété ?",
+        "a": "Cela dépend de la structure convenue et figure dans le contrat avant la confirmation de la commande."
+      },
+      "used": {
+        "q": "Puis-je financer une partie de la commande ?",
+        "a": "Le financement peut porter sur une commande entière ou sur une partie, par exemple un lot d’une expédition plus importante."
+      }
+    },
+    "ctaTitle": "Vous préparez une commande importante ?",
+    "ctaBody": "Indiquez-nous les modèles, les quantités et le calendrier : nous reviendrons vers vous avec une proposition de financement."
+  },
+  "bid": {
+    "metaTitle": "Enchères de véhicules",
+    "metaDescription": "Enchères sous pli fermé sur des véhicules neufs et d’occasion à l’export depuis la Chine. Envoyez votre offre en ligne avant la clôture, sans créer de compte.",
+    "eyebrow": "Enchères",
+    "title": "Enchérissez sur des véhicules prêts à l’export.",
+    "lead": "Enchères sous pli fermé sur des véhicules neufs et d’occasion de nos parcs en Chine. Envoyez votre meilleure offre avant la clôture du lot — sans compte.",
+    "openCount": "{count, plural, =0 {Aucun lot ouvert actuellement} one {# lot ouvert aux enchères} other {# lots ouverts aux enchères}}",
+    "lotsEyebrow": "Lots ouverts",
+    "lotsTitle": "Lots ouverts aux offres",
+    "lotsLead": "Le compte à rebours de chaque lot est mis à jour en direct. Les offres sont en dollars US.",
+    "emptyTitle": "Aucun lot n’est ouvert actuellement",
+    "emptyBody": "De nouveaux lots sont ajoutés régulièrement. Dites-nous quels véhicules vous recherchez et nous vous préviendrons à l’ouverture de lots correspondants.",
+    "notify": "Me prévenir",
+    "howEyebrow": "Fonctionnement",
+    "howTitle": "Des offres sous pli fermé, confirmées par notre équipe",
+    "stepLabel": "Étape {number}",
+    "steps": {
+      "browse": {
+        "title": "Parcourez les lots",
+        "body": "Consultez les photos, l’état et le lieu. Une inspection dans notre parc peut être organisée."
+      },
+      "bid": {
+        "title": "Envoyez une offre fermée",
+        "body": "Saisissez votre offre en dollars US avant la clôture. Les autres enchérisseurs ne la voient pas."
+      },
+      "confirm": {
+        "title": "Confirmation",
+        "body": "Après la clôture, notre équipe examine les offres et contacte le meilleur enchérisseur pour confirmer la vente."
+      },
+      "ship": {
+        "title": "Paiement et expédition",
+        "body": "Une fois le paiement convenu, nous préparons les véhicules et les expédions avec nos services d’exportation."
+      }
+    },
+    "rules": "Une offre n’est pas un achat. La vente n’est définitive qu’après confirmation écrite de GSAUTO ; les conditions de paiement, l’acompte et la livraison sont alors convenus avec l’enchérisseur retenu.",
+    "lot": "Lot {id}",
+    "sample": "Exemple",
+    "condition": {
+      "new": "Neuf",
+      "used": "Occasion"
+    },
+    "mileage": "{km} km",
+    "startingBid": "Mise à prix",
+    "placeBid": "Faire une offre",
+    "closesIn": "Clôture dans",
+    "closesOn": "Clôture le {date} (heure de Chine)",
+    "closed": "Clôturé",
+    "timeLeft": "{days} j {hours} h {minutes} min"
+  },
+  "mall": {
+    "metaTitle": "Pièces et accessoires",
+    "metaDescription": "Pièces, bornes de recharge et accessoires pour véhicules chinois, achetés en Chine et expédiés avec vos véhicules ou séparément.",
+    "eyebrow": "Boutique",
+    "title": "Pièces et accessoires pour véhicules chinois.",
+    "lead": "Bornes de recharge, pièces d’entretien et accessoires de fournisseurs chinois — expédiés avec vos véhicules ou séparément.",
+    "sample": "Exemple",
+    "fits": "Compatible : {models}",
+    "moq": "Qté min. {count}",
+    "productCount": "{count, plural, =0 {Sur demande} one {# produit} other {# produits}}",
+    "allProducts": "Tous les produits",
+    "allLead": "Prix unitaires en dollars US, hors transport. Les grandes quantités font l’objet d’un devis.",
+    "showAll": "Afficher tous les produits",
+    "emptyTitle": "Les produits arrivent bientôt",
+    "emptyBody": "Indiquez-nous les références ou les modèles recherchés : notre équipe s’occupe de l’approvisionnement.",
+    "requestPart": "Demander une pièce",
+    "categories": {
+      "ev-charging": {
+        "title": "Recharge électrique",
+        "body": "Bornes murales, chargeurs portables et adaptateurs."
+      },
+      "tyres-wheels": {
+        "title": "Pneus et jantes",
+        "body": "Pneus et jantes pour les modèles que nous exportons."
+      },
+      "maintenance": {
+        "title": "Pièces d’entretien",
+        "body": "Filtres, freinage et autres pièces de révision."
+      },
+      "body-lighting": {
+        "title": "Carrosserie et éclairage",
+        "body": "Phares, rétroviseurs et éléments de carrosserie."
+      },
+      "interior": {
+        "title": "Intérieur",
+        "body": "Tapis, housses et accessoires intérieurs."
+      },
+      "electronics": {
+        "title": "Électronique",
+        "body": "Caméras, écrans et accessoires électroniques."
+      }
+    },
+    "points": {
+      "sourcing": {
+        "label": "Approvisionnement",
+        "title": "Des pièces pour les modèles que vous importez",
+        "body": "Indiquez-nous les véhicules que vous vendez : nous trouvons les pièces correspondantes auprès de fournisseurs chinois."
+      },
+      "wholesale": {
+        "label": "Vente en gros",
+        "title": "Des prix pour les revendeurs",
+        "body": "Prix unitaires avec quantité minimale ; les grosses commandes font l’objet d’un devis."
+      },
+      "shipping": {
+        "label": "Transport",
+        "title": "Expédiées avec vos véhicules",
+        "body": "Les pièces peuvent voyager dans la même expédition que vos véhicules pour réduire le fret."
+      }
+    }
   }
 }

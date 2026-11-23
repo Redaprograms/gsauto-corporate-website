@@ -26,7 +26,11 @@
     "changeLanguage": "切换语言",
     "currentLanguage": "当前语言：{language}",
     "translationDraft": "翻译草稿",
-    "backToTop": "返回顶部"
+    "backToTop": "返回顶部",
+    "lease": "租赁",
+    "bid": "竞拍",
+    "mall": "商城",
+    "currency": "货币"
   },
   "topbar": {
     "hours": "周一至周六 9:00–18:00（UTC+8）",
@@ -70,7 +74,12 @@
       "searchButton": "搜索",
       "typeLabel": "车身类型",
       "anyType": "全部车身类型",
-      "imageCredit": "图片：{author}，{license}"
+      "imageCredit": "图片：{author}，{license}",
+      "popular": "热门：",
+      "chips": {
+        "bev": "纯电动",
+        "phev": "插电混动"
+      }
     },
     "facts": {
       "label": "公司概况",
@@ -78,13 +87,14 @@
       "yard": "平方米，广州车辆堆场¹",
       "branches": "个，全国分支机构¹",
       "chain": "项出口服务，一份合同全覆盖",
-      "footnote": "¹ 数据由公司提供，并定期更新。"
+      "footnote": "¹ 数据由公司提供，并定期更新。",
+      "countries": "个已服务的目的地国家¹"
     },
     "categories": {
       "eyebrow": "车型目录",
       "title": "按车身类型浏览",
       "lead": "从紧凑型城市电动车到七座 MPV 和工作皮卡——每款车型都由我们的广州团队提供出口支持。",
-      "count": "{count, plural, =0 {暂无车型} other {# 款车型}}"
+      "count": "{count, plural, =0 {可按需采购} other {在线 # 款车型}}"
     },
     "featured": {
       "eyebrow": "精选车型",
@@ -97,7 +107,8 @@
       "title": "我们采购的品牌",
       "lead": "我们的车源来自中国汽车制造商，以及在中国生产或销售的合资品牌和国际品牌，包括商用车。",
       "inCatalog": "{count, plural, other {在线 # 款车型}}",
-      "onRequest": "按需采购"
+      "onRequest": "按需采购",
+      "more": "更多品牌可按需采购"
     },
     "intro": {
       "eyebrow": "关于我们",
@@ -133,6 +144,37 @@
       "lead": "我们的出口团队周一至周六 9:00–18:00（中国时间）通过邮件、电话和 WhatsApp 为您服务。",
       "primary": "获取报价",
       "secondary": "WhatsApp 联系"
+    },
+    "ways": {
+      "eyebrow": "采购方式",
+      "title": "四种方式从中国采购车辆，一个合作伙伴全部搞定。",
+      "lead": "全款购买、分期融资、参与竞拍，或在货柜中加入配件——每种方式都包含我们完整的出口服务。",
+      "cars": {
+        "title": "购买车辆",
+        "body": "来自中国制造商和经销商集团的新能源及传统燃油车辆。",
+        "cta": "浏览车型目录"
+      },
+      "lease": {
+        "title": "租赁与融资",
+        "body": "在付清全款前锁定车辆，条款按您的业务约定。",
+        "cta": "了解融资流程"
+      },
+      "bid": {
+        "title": "参与竞拍",
+        "body": "对我们堆场的新车和二手车进行密封竞价。",
+        "cta": "查看竞拍车辆"
+      },
+      "mall": {
+        "title": "配件与用品",
+        "body": "充电设备、保养配件和汽车用品，可随车一同发运。",
+        "cta": "进入商城"
+      }
+    },
+    "auctions": {
+      "eyebrow": "竞拍",
+      "title": "即将截止的竞拍",
+      "lead": "在截止前提交密封出价。无需注册账户——每笔成交均由我们的团队确认。",
+      "cta": "全部竞拍车辆"
     }
   },
   "bodyTypes": {
@@ -206,7 +248,9 @@
       "name-asc": "名称（A–Z）",
       "name-desc": "名称（Z–A）",
       "brand": "品牌",
-      "newest": "最新年款"
+      "newest": "最新年款",
+      "price-asc": "价格从低到高",
+      "price-desc": "价格从高到低"
     },
     "results": "{count, plural, =0 {无车型} other {# 款车型}}",
     "showing": "显示第 {from}–{to} 款，共 {total} 款",
@@ -220,7 +264,12 @@
     "page": "第 {page} 页",
     "notListedTitle": "没有找到您要的车型？",
     "notListedBody": "目录中仅展示部分车型。我们还能从中国制造商和经销商集团采购更多车型，包括商用车。",
-    "notListedCta": "咨询车型"
+    "notListedCta": "咨询车型",
+    "price": "价格（美元）",
+    "priceMin": "最低",
+    "priceMax": "最高",
+    "any": "不限",
+    "priceNote": "出口价格以美元计。设置价格区间时，价格面议的车型将被隐藏。"
   },
   "vehicle": {
     "overview": "概览",
@@ -248,7 +297,20 @@
     "relatedLead": "目录中的相似车型",
     "backToCatalog": "返回目录",
     "includedServices": "该车型可提供的出口服务",
-    "includedServicesList": "采购、融资、出运前整备、报关、退税办理和国际运输。"
+    "includedServicesList": "采购、融资、出运前整备、报关、退税办理和国际运输。",
+    "priceTitle": "出口价格",
+    "requestQuote": "获取报价",
+    "whatsappCta": "WhatsApp 咨询",
+    "metaDescription": "通过 GSAUTO 从中国出口 {vehicle}：采购、整备、报关和运输。",
+    "servicesCta": "全部出口服务",
+    "servicesList": {
+      "sourcing": "从制造商和经销商集团采购",
+      "financing": "融资与垫资采购",
+      "preparation": "出运前整备与上牌",
+      "customs": "出口报关",
+      "taxRebate": "出口退税办理",
+      "shipping": "滚装船、集装箱及陆路运输"
+    }
   },
   "services": {
     "metaTitle": "出口与供应链服务",
@@ -522,7 +584,10 @@
       "vehicle": "购买车辆",
       "services": "仅需出口服务",
       "partnership": "经销商 / 合作",
-      "other": "其他"
+      "other": "其他",
+      "lease": "租赁 / 融资",
+      "bid": "竞拍出价",
+      "parts": "配件与用品"
     },
     "message": "留言",
     "messagePlaceholder": "车型、配置、颜色、交货条款、时间安排……",
@@ -541,7 +606,8 @@
       "quantity": "请输入 1 至 10,000 之间的数字。",
       "consent": "请同意隐私声明后继续。",
       "contactMethod": "请填写邮箱地址或电话号码。",
-      "summary": "请更正标出的字段。"
+      "summary": "请更正标出的字段。",
+      "bidAmount": "请输入以美元计的出价。"
     },
     "success": {
       "title": "谢谢，您的询价已发送。",
@@ -555,7 +621,9 @@
       "invalid": "部分字段需要修改。请检查表单后重试。",
       "generic": "您的询价未能发送。请重试，或直接通过邮件或 WhatsApp 联系我们。"
     },
-    "interestedIn": "我对 {vehicle} 感兴趣。"
+    "interestedIn": "我对 {vehicle} 感兴趣。",
+    "bidAmount": "您的出价（美元）",
+    "bidMessage": "我希望对竞拍编号 {lot}（{vehicle}）出价。"
   },
   "footer": {
     "tagline": "来自中国广州的汽车出口全链条服务。",
@@ -567,7 +635,8 @@
     "imageCredits": "图片版权",
     "sitemap": "网站地图",
     "rights": "© {year} {company}。保留所有权利。",
-    "bodyTypes": "车身类型"
+    "bodyTypes": "车身类型",
+    "buy": "采购方式"
   },
   "privacy": {
     "metaTitle": "隐私声明",
@@ -647,5 +716,221 @@
     "SUV": "SUV",
     "Battery electric": "纯电动",
     "Gasoline": "汽油"
+  },
+  "price": {
+    "onRequest": "价格请咨询",
+    "from": "起",
+    "sample": "示例",
+    "approximateNote": "此为近似换算，报价以美元为准（{usd}）。",
+    "usdNote": "参考出口价格，最终价格以报价单为准。",
+    "ratesBy": "汇率来源：Exchange Rate API",
+    "currency": "货币",
+    "changeCurrency": "切换货币（当前：{currency}）",
+    "names": {
+      "USD": "美元",
+      "EUR": "欧元",
+      "CNY": "人民币",
+      "AED": "阿联酋迪拉姆",
+      "SAR": "沙特里亚尔",
+      "RUB": "俄罗斯卢布",
+      "KZT": "哈萨克斯坦坚戈",
+      "GBP": "英镑"
+    }
+  },
+  "dock": {
+    "call": "致电",
+    "email": "邮件",
+    "whatsapp": "通过 WhatsApp 与我们沟通",
+    "whatsappTip": "与出口团队在线沟通",
+    "wechat": "微信",
+    "wechatQr": "微信二维码",
+    "close": "关闭",
+    "backToTop": "返回顶部"
+  },
+  "lease": {
+    "metaTitle": "租赁与融资",
+    "metaDescription": "为海外经销商、进口商和车队买家提供车辆租赁与融资：在付清全款前从中国锁定车辆，条款双方约定。",
+    "eyebrow": "租赁与融资",
+    "title": "现在锁定车辆，按适合您业务的条款付款。",
+    "lead": "依托我们的流动资金，可在您付清全款前为订单锁定车辆。所有条款在采购前与每位客户书面约定。",
+    "cta": "咨询融资方案",
+    "browse": "浏览车型",
+    "stepsEyebrow": "合作流程",
+    "stepsTitle": "从需求到交付，只需四步",
+    "stepsLead": "融资、采购和出口由同一个团队负责，只需一份合同、一个联系人。",
+    "steps": {
+      "request": {
+        "title": "告诉我们您的需求",
+        "body": "车型、数量、目的地以及您期望的付款结构。"
+      },
+      "proposal": {
+        "title": "获取方案",
+        "body": "我们为您的订单提出融资结构，并说明需要您提供的资料。"
+      },
+      "agreement": {
+        "title": "确认并签约",
+        "body": "定金、付款计划和条件在采购前以书面协议约定。"
+      },
+      "delivery": {
+        "title": "我们采购、整备并发运",
+        "body": "我们以自有资金锁定车辆，完成出口整备并发运给您。"
+      }
+    },
+    "benefitsEyebrow": "为什么选择我们的融资",
+    "benefitsTitle": "为需要快速行动的进口商而设",
+    "benefitsLead": "热门车型的价格和供货变化很快。融资让您在市场变化时锁定车辆，而无需一次性占用全部资金。",
+    "benefits": {
+      "secure": {
+        "title": "快速锁定车辆",
+        "body": "条款一经确认即可采购，赶在库存或价格变化之前。"
+      },
+      "cashflow": {
+        "title": "保护现金流",
+        "body": "分期付款，无需预先支付整批货款。"
+      },
+      "scale": {
+        "title": "规模化采购",
+        "body": "可为单批订单或更大规模的多批发运提供融资。"
+      },
+      "single": {
+        "title": "一份合同",
+        "body": "融资、采购和出口服务由同一家公司提供。"
+      }
+    },
+    "faqEyebrow": "常见问题",
+    "faqTitle": "租赁与融资常见问题",
+    "faq": {
+      "who": {
+        "q": "谁可以申请？",
+        "a": "采购出口车辆的经销商、进口商和车队运营商。请介绍您的公司和订单，我们的团队会说明在您的市场可行的方案。"
+      },
+      "terms": {
+        "q": "条款是怎样的？",
+        "a": "定金、期限和费用取决于订单、车辆以及您的公司情况。所有条款在采购前与每位客户书面约定。"
+      },
+      "documents": {
+        "q": "需要哪些资料？",
+        "a": "通常包括公司注册文件、决策人的联系方式以及订单详情。我们的团队会告诉您具体需要哪些资料。"
+      },
+      "ownership": {
+        "q": "车辆何时归我所有？",
+        "a": "这取决于约定的结构，并在订单确认前写入合同。"
+      },
+      "used": {
+        "q": "可以只为部分订单融资吗？",
+        "a": "可以就整笔订单或部分订单商谈融资，例如大批发运中的某一批。"
+      }
+    },
+    "ctaTitle": "计划大批量采购？",
+    "ctaBody": "告诉我们车型、数量和时间安排，我们会为您提供融资方案。"
+  },
+  "bid": {
+    "metaTitle": "车辆竞拍",
+    "metaDescription": "中国出口新车及二手车密封竞拍。无需注册账户，在截止前在线提交出价。",
+    "eyebrow": "竞拍",
+    "title": "竞拍可直接出口的车辆。",
+    "lead": "对我们在中国堆场的新车和二手车进行密封竞价。在截止前提交您的最高出价——无需注册账户。",
+    "openCount": "{count, plural, =0 {目前没有开放的竞拍} other {# 个竞拍正在进行}}",
+    "lotsEyebrow": "进行中的竞拍",
+    "lotsTitle": "正在接受出价的车辆",
+    "lotsLead": "每个竞拍的倒计时实时更新。出价以美元计。",
+    "emptyTitle": "目前没有开放的竞拍",
+    "emptyBody": "我们会定期上新竞拍车辆。告诉我们您在找的车型，有匹配的竞拍开放时我们会通知您。",
+    "notify": "通知我",
+    "howEyebrow": "竞拍流程",
+    "howTitle": "密封出价，由我们的团队确认",
+    "stepLabel": "第 {number} 步",
+    "steps": {
+      "browse": {
+        "title": "浏览车辆",
+        "body": "查看照片、车况和所在地。可安排到我们的堆场验车。"
+      },
+      "bid": {
+        "title": "提交密封出价",
+        "body": "在截止前以美元输入您的出价，其他竞拍者无法看到。"
+      },
+      "confirm": {
+        "title": "确认成交",
+        "body": "截止后，我们的团队审核所有出价，并联系最高出价者确认成交。"
+      },
+      "ship": {
+        "title": "付款与发运",
+        "body": "约定付款后，我们整备车辆并通过我们的出口服务发运。"
+      }
+    },
+    "rules": "出价是一项报价，并非购买。只有在 GSAUTO 书面确认后成交方为最终有效；届时与中标者约定付款条款、定金和交付安排。",
+    "lot": "编号 {id}",
+    "sample": "示例",
+    "condition": {
+      "new": "新车",
+      "used": "二手车"
+    },
+    "mileage": "{km} 公里",
+    "startingBid": "起拍价",
+    "placeBid": "出价",
+    "closesIn": "距截止",
+    "closesOn": "截止时间 {date}（中国时间）",
+    "closed": "已截止",
+    "timeLeft": "{days}天 {hours}时 {minutes}分"
+  },
+  "mall": {
+    "metaTitle": "配件与用品",
+    "metaDescription": "中国品牌汽车配件、电动车充电设备和汽车用品，在中国采购，可随车发运或单独发运。",
+    "eyebrow": "商城",
+    "title": "中国汽车的配件与用品。",
+    "lead": "来自中国供应商的充电设备、保养配件和汽车用品——可随车发运，也可单独发运。",
+    "sample": "示例",
+    "fits": "适用：{models}",
+    "moq": "起订量 {count}",
+    "productCount": "{count, plural, =0 {按需采购} other {# 件商品}}",
+    "allProducts": "全部商品",
+    "allLead": "单价以美元计，不含运费。大批量订单单独报价。",
+    "showAll": "显示全部商品",
+    "emptyTitle": "商品正在上架",
+    "emptyBody": "告诉我们您需要的零件号或车型，我们的团队会为您采购。",
+    "requestPart": "咨询配件",
+    "categories": {
+      "ev-charging": {
+        "title": "电动车充电",
+        "body": "壁挂充电桩、便携充电器和转换接头。"
+      },
+      "tyres-wheels": {
+        "title": "轮胎与轮毂",
+        "body": "适配我们出口车型的轮胎和轮毂。"
+      },
+      "maintenance": {
+        "title": "保养配件",
+        "body": "滤清器、制动配件及其他保养件。"
+      },
+      "body-lighting": {
+        "title": "车身与灯具",
+        "body": "车灯、后视镜和车身部件。"
+      },
+      "interior": {
+        "title": "内饰用品",
+        "body": "脚垫、座套及内饰配件。"
+      },
+      "electronics": {
+        "title": "电子产品",
+        "body": "行车记录仪、显示屏及电子配件。"
+      }
+    },
+    "points": {
+      "sourcing": {
+        "label": "采购",
+        "title": "为您进口的车型配套配件",
+        "body": "告诉我们您销售的车型，我们从中国供应商处采购匹配的配件。"
+      },
+      "wholesale": {
+        "label": "批发",
+        "title": "面向经销商的价格",
+        "body": "按单价设起订量；大批量订单单独报价。"
+      },
+      "shipping": {
+        "label": "运输",
+        "title": "随车发运",
+        "body": "配件可与车辆同批发运，节省运费。"
+      }
+    }
   }
 }

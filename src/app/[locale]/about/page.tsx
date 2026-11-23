@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { PageHero } from "@/components/ui/PageHero";
 import { ButtonLink } from "@/components/ui/Button";
 import type { Locale } from "@/i18n/locales";
 import { company } from "@/content/company";
@@ -14,15 +15,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
 export default async function AboutPage({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
+  const nav = await getTranslations({ locale, namespace: "nav" });
   return (
     <div className="bg-porcelain-100">
-      <header className="border-b border-porcelain-300 bg-white py-16 lg:py-20">
-        <div className="container-site max-w-5xl">
-          <p className="label-mono text-signal-600">{t("eyebrow")}</p>
-          <h1 className="mt-5 text-display-xl font-semibold">{t("title")}</h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-steel-500">{t("lead")}</p>
-        </div>
-      </header>
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/vehicles/byd-han-ev/3.jpg" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("about") }]} />
       <section className="container-site grid gap-12 py-section lg:grid-cols-[1fr_1fr]">
         <div>
           <h2 className="text-display-md font-semibold">{t("profileTitle")}</h2>

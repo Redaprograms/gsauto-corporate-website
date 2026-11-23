@@ -26,7 +26,11 @@
     "changeLanguage": "Change language",
     "currentLanguage": "Current language: {language}",
     "translationDraft": "Draft translation",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "lease": "Lease",
+    "bid": "Bid",
+    "mall": "Mall",
+    "currency": "Currency"
   },
   "topbar": {
     "hours": "Mon–Sat, 9:00–18:00 (UTC+8)",
@@ -70,7 +74,12 @@
       "searchButton": "Search",
       "typeLabel": "Body type",
       "anyType": "All body types",
-      "imageCredit": "Image: {author}, {license}"
+      "imageCredit": "Image: {author}, {license}",
+      "popular": "Popular:",
+      "chips": {
+        "bev": "Electric",
+        "phev": "Plug-in hybrid"
+      }
     },
     "facts": {
       "label": "Company facts",
@@ -78,13 +87,14 @@
       "yard": "m² vehicle yard in Guangzhou¹",
       "branches": "branch locations across China¹",
       "chain": "export services under one contract",
-      "footnote": "¹ As stated by the company. Figures are reviewed periodically."
+      "footnote": "¹ As stated by the company. Figures are reviewed periodically.",
+      "countries": "destination countries served¹"
     },
     "categories": {
       "eyebrow": "Catalog",
       "title": "Browse by body type",
       "lead": "From compact city EVs to seven-seat MPVs and working pickups — every listing comes with export support from our Guangzhou team.",
-      "count": "{count, plural, =0 {No models yet} one {# model} other {# models}}"
+      "count": "{count, plural, =0 {On request} one {# model online} other {# models online}}"
     },
     "featured": {
       "eyebrow": "Selected models",
@@ -97,7 +107,8 @@
       "title": "Brands we source",
       "lead": "We source from Chinese manufacturers and from joint-venture and international brands built or sold in China, including commercial vehicles.",
       "inCatalog": "{count, plural, one {# model online} other {# models online}}",
-      "onRequest": "On request"
+      "onRequest": "On request",
+      "more": "More brands on request"
     },
     "intro": {
       "eyebrow": "Who we are",
@@ -133,6 +144,37 @@
       "lead": "Our export team is available Monday to Saturday, 9:00–18:00 China time, by email, phone and WhatsApp.",
       "primary": "Request a quote",
       "secondary": "WhatsApp us"
+    },
+    "ways": {
+      "eyebrow": "Ways to buy",
+      "title": "Four ways to buy from China. One partner for all of them.",
+      "lead": "Buy outright, spread the cost, bid at auction or add parts to your shipment — every option comes with our full export service.",
+      "cars": {
+        "title": "Buy vehicles",
+        "body": "New-energy and conventional vehicles from Chinese manufacturers and dealer groups.",
+        "cta": "Browse the catalog"
+      },
+      "lease": {
+        "title": "Lease & finance",
+        "body": "Secure vehicles before full payment, on terms agreed for your business.",
+        "cta": "How financing works"
+      },
+      "bid": {
+        "title": "Bid at auction",
+        "body": "Sealed-bid auctions on new and used vehicles at our yards.",
+        "cta": "See open lots"
+      },
+      "mall": {
+        "title": "Parts & accessories",
+        "body": "Chargers, maintenance parts and accessories, shipped with your vehicles.",
+        "cta": "Visit the mall"
+      }
+    },
+    "auctions": {
+      "eyebrow": "Auctions",
+      "title": "Lots closing soon",
+      "lead": "Submit a sealed bid before the lot closes. No account needed — our team confirms every sale.",
+      "cta": "All auction lots"
     }
   },
   "bodyTypes": {
@@ -206,7 +248,9 @@
       "name-asc": "Name (A–Z)",
       "name-desc": "Name (Z–A)",
       "brand": "Brand",
-      "newest": "Newest model year"
+      "newest": "Newest model year",
+      "price-asc": "Price: low to high",
+      "price-desc": "Price: high to low"
     },
     "results": "{count, plural, =0 {No vehicles} one {# vehicle} other {# vehicles}}",
     "showing": "Showing {from}–{to} of {total}",
@@ -220,7 +264,12 @@
     "page": "Page {page}",
     "notListedTitle": "Looking for a model that isn't listed?",
     "notListedBody": "Our catalog shows a selection. We source many more models from Chinese manufacturers and dealer groups — including commercial vehicles.",
-    "notListedCta": "Request a model"
+    "notListedCta": "Request a model",
+    "price": "Price (USD)",
+    "priceMin": "Min",
+    "priceMax": "Max",
+    "any": "Any",
+    "priceNote": "Export prices in US dollars. Vehicles priced on request are hidden while a price range is set."
   },
   "vehicle": {
     "overview": "Overview",
@@ -248,7 +297,20 @@
     "relatedLead": "Similar models from our catalog",
     "backToCatalog": "Back to catalog",
     "includedServices": "Export services available for this vehicle",
-    "includedServicesList": "Sourcing, financing, pre-shipment preparation, customs declaration, tax rebate handling and international shipping."
+    "includedServicesList": "Sourcing, financing, pre-shipment preparation, customs declaration, tax rebate handling and international shipping.",
+    "priceTitle": "Export price",
+    "requestQuote": "Request a quote",
+    "whatsappCta": "Ask on WhatsApp",
+    "metaDescription": "Export the {vehicle} from China with GSAUTO: sourcing, preparation, customs and shipping.",
+    "servicesCta": "All export services",
+    "servicesList": {
+      "sourcing": "Sourcing from manufacturers and dealer groups",
+      "financing": "Financing and advance purchasing",
+      "preparation": "Pre-shipment preparation and registration",
+      "customs": "Export customs declaration",
+      "taxRebate": "Export tax rebate handling",
+      "shipping": "Ro-ro, container and overland shipping"
+    }
   },
   "services": {
     "metaTitle": "Export & supply-chain services",
@@ -522,7 +584,10 @@
       "vehicle": "Vehicle purchase",
       "services": "Export services only",
       "partnership": "Dealer / partnership",
-      "other": "Other"
+      "other": "Other",
+      "lease": "Lease / financing",
+      "bid": "Auction bid",
+      "parts": "Parts & accessories"
     },
     "message": "Message",
     "messagePlaceholder": "Models, specifications, colours, delivery terms, timeline…",
@@ -541,7 +606,8 @@
       "quantity": "Enter a number between 1 and 10,000.",
       "consent": "Please accept the privacy notice to continue.",
       "contactMethod": "Enter an email address or a phone number.",
-      "summary": "Please correct the highlighted fields."
+      "summary": "Please correct the highlighted fields.",
+      "bidAmount": "Enter your bid in US dollars."
     },
     "success": {
       "title": "Thank you — your inquiry has been sent.",
@@ -555,7 +621,9 @@
       "invalid": "Some fields need attention. Please check the form and try again.",
       "generic": "Your inquiry could not be sent. Please try again, or contact us directly by email or WhatsApp."
     },
-    "interestedIn": "I am interested in {vehicle}."
+    "interestedIn": "I am interested in {vehicle}.",
+    "bidAmount": "Your bid (USD)",
+    "bidMessage": "I would like to bid on lot {lot} ({vehicle})."
   },
   "footer": {
     "tagline": "Full-chain automobile export services from Guangzhou, China.",
@@ -567,7 +635,8 @@
     "imageCredits": "Image credits",
     "sitemap": "Sitemap",
     "rights": "© {year} {company}. All rights reserved.",
-    "bodyTypes": "Body types"
+    "bodyTypes": "Body types",
+    "buy": "Buy"
   },
   "privacy": {
     "metaTitle": "Privacy notice",
@@ -647,5 +716,221 @@
     "SUV": "SUV",
     "Battery electric": "Battery electric",
     "Gasoline": "Gasoline"
+  },
+  "price": {
+    "onRequest": "Price on request",
+    "from": "From",
+    "sample": "Sample",
+    "approximateNote": "Approximate conversion. Quotes are issued in US dollars ({usd}).",
+    "usdNote": "Indicative export price. The final price is confirmed in your quotation.",
+    "ratesBy": "Rates by Exchange Rate API",
+    "currency": "Currency",
+    "changeCurrency": "Change currency (current: {currency})",
+    "names": {
+      "USD": "US dollar",
+      "EUR": "Euro",
+      "CNY": "Chinese yuan",
+      "AED": "UAE dirham",
+      "SAR": "Saudi riyal",
+      "RUB": "Russian rouble",
+      "KZT": "Kazakh tenge",
+      "GBP": "British pound"
+    }
+  },
+  "dock": {
+    "call": "Call",
+    "email": "Email",
+    "whatsapp": "Chat with us on WhatsApp",
+    "whatsappTip": "Chat with our export team",
+    "wechat": "WeChat",
+    "wechatQr": "WeChat QR code",
+    "close": "Close",
+    "backToTop": "Back to top"
+  },
+  "lease": {
+    "metaTitle": "Leasing & financing",
+    "metaDescription": "Vehicle leasing and financing for overseas dealers, importers and fleet buyers: secure vehicles from China before full payment, on agreed terms.",
+    "eyebrow": "Lease & finance",
+    "title": "Secure the vehicles now. Pay on terms that fit your business.",
+    "lead": "With our working capital behind your order, vehicles can be secured before your full payment is made. Terms are agreed with each customer, in writing, before anything is bought.",
+    "cta": "Ask about financing",
+    "browse": "Browse vehicles",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "From request to delivery in four steps",
+    "stepsLead": "One team handles the financing, the purchase and the export, so there is a single contract and a single point of contact.",
+    "steps": {
+      "request": {
+        "title": "Tell us what you need",
+        "body": "Models, quantities, destination and the payment structure you are looking for."
+      },
+      "proposal": {
+        "title": "Receive a proposal",
+        "body": "We propose a financing structure for your order and explain what we need from you."
+      },
+      "agreement": {
+        "title": "Agree and sign",
+        "body": "Deposit, schedule and conditions are set out in a written agreement before any purchase."
+      },
+      "delivery": {
+        "title": "We buy, prepare and ship",
+        "body": "We secure the vehicles with our capital, prepare them for export and ship them to you."
+      }
+    },
+    "benefitsEyebrow": "Why finance with us",
+    "benefitsTitle": "Built for importers who need to move fast",
+    "benefitsLead": "Prices and availability of popular models change quickly. Financing lets you lock in vehicles when the market moves, without tying up all of your capital at once.",
+    "benefits": {
+      "secure": {
+        "title": "Lock in vehicles quickly",
+        "body": "We can buy as soon as the terms are agreed, before stock or prices change."
+      },
+      "cashflow": {
+        "title": "Protect your cash flow",
+        "body": "Spread payments instead of paying for a whole shipment up front."
+      },
+      "scale": {
+        "title": "Order at scale",
+        "body": "Finance a single batch or a larger programme of shipments."
+      },
+      "single": {
+        "title": "One contract",
+        "body": "Financing, purchasing and export services from the same company."
+      }
+    },
+    "faqEyebrow": "Questions",
+    "faqTitle": "Leasing & financing FAQ",
+    "faq": {
+      "who": {
+        "q": "Who can apply?",
+        "a": "Dealers, importers and fleet operators buying vehicles for export. Tell us about your company and your order, and our team will explain what is possible for your market."
+      },
+      "terms": {
+        "q": "What are the terms?",
+        "a": "Deposit, duration and cost depend on the order, the vehicles and your company. Terms are agreed in writing with each customer before any purchase."
+      },
+      "documents": {
+        "q": "Which documents do you need?",
+        "a": "Usually your company registration documents, the contact details of the decision-maker and the details of the order. Our team will tell you exactly what your case requires."
+      },
+      "ownership": {
+        "q": "When does the vehicle become mine?",
+        "a": "That depends on the agreed structure and is set out in the contract before the order is confirmed."
+      },
+      "used": {
+        "q": "Can I finance part of an order?",
+        "a": "Financing can be discussed for a whole order or for part of one, such as a single batch of a larger shipment."
+      }
+    },
+    "ctaTitle": "Planning a larger order?",
+    "ctaBody": "Tell us the models, quantities and timing. We will come back with a financing proposal."
+  },
+  "bid": {
+    "metaTitle": "Vehicle auctions",
+    "metaDescription": "Sealed-bid auctions on new and used vehicles for export from China. Submit your offer online before the lot closes, with no account needed.",
+    "eyebrow": "Auctions",
+    "title": "Bid on export-ready vehicles.",
+    "lead": "Sealed-bid auctions on new and used vehicles at our yards in China. Send your best offer before the lot closes — no account needed.",
+    "openCount": "{count, plural, =0 {No lots open right now} one {# lot open for bids} other {# lots open for bids}}",
+    "lotsEyebrow": "Open lots",
+    "lotsTitle": "Lots open for bids",
+    "lotsLead": "The countdown on each lot updates live. Bids are in US dollars.",
+    "emptyTitle": "No lots are open right now",
+    "emptyBody": "New lots are added regularly. Tell us which vehicles you are looking for and we will let you know when matching lots open.",
+    "notify": "Notify me",
+    "howEyebrow": "How it works",
+    "howTitle": "Sealed bids, confirmed by our team",
+    "stepLabel": "Step {number}",
+    "steps": {
+      "browse": {
+        "title": "Browse lots",
+        "body": "Check the photos, condition and location. Inspection at our yard can be arranged."
+      },
+      "bid": {
+        "title": "Send a sealed bid",
+        "body": "Enter your offer in US dollars before the lot closes. Other bidders cannot see it."
+      },
+      "confirm": {
+        "title": "Confirmation",
+        "body": "After closing, our team reviews the bids and contacts the winning bidder to confirm the sale."
+      },
+      "ship": {
+        "title": "Payment & shipping",
+        "body": "Once payment is agreed, we prepare the vehicles and ship them with our export services."
+      }
+    },
+    "rules": "A bid is an offer, not a purchase. A sale is final only once GSAUTO confirms it in writing; payment terms, deposits and delivery are agreed with the winning bidder at that point.",
+    "lot": "Lot {id}",
+    "sample": "Sample",
+    "condition": {
+      "new": "New",
+      "used": "Used"
+    },
+    "mileage": "{km} km",
+    "startingBid": "Starting bid",
+    "placeBid": "Place a bid",
+    "closesIn": "Closes in",
+    "closesOn": "Closes {date} (China time)",
+    "closed": "Closed",
+    "timeLeft": "{days}d {hours}h {minutes}m"
+  },
+  "mall": {
+    "metaTitle": "Parts & accessories",
+    "metaDescription": "Parts, EV chargers and accessories for Chinese vehicles, sourced in China and shipped with your vehicles or on their own.",
+    "eyebrow": "Mall",
+    "title": "Parts and accessories for Chinese vehicles.",
+    "lead": "Chargers, maintenance parts and accessories from Chinese suppliers — shipped with your vehicles or on their own.",
+    "sample": "Sample",
+    "fits": "Fits: {models}",
+    "moq": "MOQ {count}",
+    "productCount": "{count, plural, =0 {On request} one {# product} other {# products}}",
+    "allProducts": "All products",
+    "allLead": "Unit prices in US dollars, excluding shipping. Larger quantities are quoted individually.",
+    "showAll": "Show all products",
+    "emptyTitle": "Products are being added",
+    "emptyBody": "Tell us the part numbers or models you need and our team will source them for you.",
+    "requestPart": "Request a part",
+    "categories": {
+      "ev-charging": {
+        "title": "EV charging",
+        "body": "Wall boxes, portable chargers and adapters."
+      },
+      "tyres-wheels": {
+        "title": "Tyres & wheels",
+        "body": "Tyres and wheels for the models we export."
+      },
+      "maintenance": {
+        "title": "Maintenance parts",
+        "body": "Filters, brake parts and other service items."
+      },
+      "body-lighting": {
+        "title": "Body & lighting",
+        "body": "Lamps, mirrors and body parts."
+      },
+      "interior": {
+        "title": "Interior",
+        "body": "Mats, covers and interior accessories."
+      },
+      "electronics": {
+        "title": "Electronics",
+        "body": "Cameras, screens and electronic accessories."
+      }
+    },
+    "points": {
+      "sourcing": {
+        "label": "Sourcing",
+        "title": "Parts for the models you import",
+        "body": "Tell us the vehicles you sell and we source matching parts from Chinese suppliers."
+      },
+      "wholesale": {
+        "label": "Wholesale",
+        "title": "Priced for resellers",
+        "body": "Unit prices with a minimum order quantity; larger orders are quoted individually."
+      },
+      "shipping": {
+        "label": "Shipping",
+        "title": "Ship with your vehicles",
+        "body": "Parts can travel in the same shipment as your vehicles to save on freight."
+      }
+    }
   }
 }

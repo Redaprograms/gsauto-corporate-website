@@ -9,6 +9,7 @@ import { company } from "@/content/company";
 import { Link, usePathname } from "@/i18n/navigation";
 import { whatsappLink } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
+import { CurrencySwitcher } from "@/components/currency/CurrencySwitcher";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { NAV_ITEMS } from "./nav-items";
 
@@ -70,7 +71,7 @@ export function MobileMenu() {
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={t("openMenu")}
-        className="-me-2 flex h-11 items-center gap-3 px-2 text-white lg:hidden"
+        className="-me-2 flex h-11 items-center gap-3 px-2 text-white xl:hidden"
       >
         <span className="label-mono">{t("menu")}</span>
         <span aria-hidden="true" className="flex w-5 flex-col gap-[5px]">
@@ -89,7 +90,7 @@ export function MobileMenu() {
         role="dialog"
         aria-modal="true"
         aria-label={t("menu")}
-        className="fixed inset-0 z-[60] overflow-y-auto bg-ink-950 text-white lg:hidden"
+        className="fixed inset-0 z-[60] overflow-y-auto bg-ink-950 text-white xl:hidden"
       >
         <div className="container-site flex min-h-full flex-col pt-[max(env(safe-area-inset-top),0.75rem)] pb-[max(env(safe-area-inset-bottom),1.5rem)]">
           <div className="flex h-16 items-center justify-between">
@@ -117,7 +118,7 @@ export function MobileMenu() {
                       aria-current={active ? "page" : undefined}
                       onClick={() => setOpen(false)}
                       className={cn(
-                        "font-semi-expanded flex items-baseline justify-between py-4 text-[1.75rem] font-semibold tracking-[-0.02em]",
+                        "font-semi-expanded flex items-baseline justify-between py-3.5 text-[1.5rem] font-semibold tracking-[-0.02em]",
                         active ? "text-white" : "text-steel-200",
                       )}
                     >
@@ -141,6 +142,11 @@ export function MobileMenu() {
           <div className="mt-10">
             <p className="label-mono mb-3 text-steel-400">{t("language")}</p>
             <LanguageSwitcher variant="menu" />
+          </div>
+
+          <div className="mt-8">
+            <p className="label-mono mb-3 text-steel-400">{t("currency")}</p>
+            <CurrencySwitcher variant="menu" />
           </div>
 
           <ul className="mt-auto space-y-3 pt-10 text-steel-200">

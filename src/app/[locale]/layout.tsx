@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { archivo, plexArabic, plexMono, plexSans } from "@/app/fonts";
-import { BackToTop } from "@/components/layout/BackToTop";
 import { ContactDock } from "@/components/layout/ContactDock";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
@@ -68,7 +67,6 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           </main>
           <Footer />
           <ContactDock />
-          <BackToTop />
         </NextIntlClientProvider>
         <JsonLd data={[organizationJsonLd(), websiteJsonLd(locale as Locale)]} />
       </body>
@@ -77,7 +75,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
 }
 
 /** Only ship the namespaces client components need (keeps the HTML payload small). */
-const CLIENT_NAMESPACES = ["nav", "common", "topbar", "form", "catalog", "vehicle", "bodyTypes", "powertrains"] as const;
+const CLIENT_NAMESPACES = ["nav", "common", "topbar", "form", "catalog", "vehicle", "bodyTypes", "powertrains", "price", "bid", "dock"] as const;
 function pickClientMessages(messages: Record<string, unknown>) {
   return Object.fromEntries(CLIENT_NAMESPACES.filter((ns) => ns in messages).map((ns) => [ns, messages[ns]]));
 }

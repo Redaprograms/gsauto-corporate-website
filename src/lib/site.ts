@@ -9,6 +9,14 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://auto.gs.cn"
  */
 export const isIndexable = process.env.SITE_INDEXABLE === "true";
 
+/**
+ * Show clearly labelled sample prices, auction lots and parts (from
+ * `src/data/samples/`) so the design can be reviewed before real data
+ * arrives. Opt-in with SHOW_SAMPLE_DATA=true, and never on the indexable
+ * production site.
+ */
+export const showSampleData = process.env.SHOW_SAMPLE_DATA === "true" && !isIndexable;
+
 /** Path for an explicitly prefixed locale. */
 export function localizedPath(locale: Locale, path: string): string {
   const clean = path === "/" ? "" : path.startsWith("/") ? path : `/${path}`;

@@ -6,7 +6,7 @@
  */
 import { BODY_TYPES, POWERTRAINS, type BodyType, type Powertrain, type Vehicle } from "../types/vehicle.ts";
 
-export const SORT_KEYS = ["featured", "name-asc", "name-desc", "brand", "newest"] as const;
+export const SORT_KEYS = ["featured", "price-asc", "price-desc", "name-asc", "name-desc", "brand", "newest"] as const;
 export type SortKey = (typeof SORT_KEYS)[number];
 
 export const PAGE_SIZE = 12;
@@ -16,11 +16,14 @@ export interface CatalogQuery {
   type: BodyType[];
   brand: string[]; // brand slugs, lowercase
   power: Powertrain[];
+  /** Price range in whole USD; null = no bound. */
+  min: number | null;
+  max: number | null;
   sort: SortKey;
   page: number;
 }
 
-export const EMPTY_QUERY: CatalogQuery = { q: "", type: [], brand: [], power: [], sort: "featured", page: 1 };
+export const EMPTY_QUERY: CatalogQuery = { q: "", type: [], brand: [], power: [], min: null, max: null, sort: "featured", page: 1 };
 
 type RawParams = Record<string, string | string[] | undefined>;
 
@@ -54,7 +57,10 @@ export function parseCatalogQuery(params: RawParams): CatalogQuery {
   const pageNum = Number.parseInt(first(params.page), 10);
   const page = Number.isFinite(pageNum) && pageNum > 0 ? Math.min(pageNum, 1000) : 1;
   const q = first(params.q).trim().slice(0, 80);
-  return { q, type, brand, power, sort, page };
+  let min = amount(first(params.min));
+  let max = amount(first(params.max));
+  if (min != null && max != null && min > max) [min, max] = [max, min];
+  return { q, type, brand, power, min, max, sort, page };
 }
 
 /** Serialize a query back to a search string (without "?"). Defaults are omitted. */
@@ -64,13 +70,15 @@ export function toSearchString(query: Partial<CatalogQuery>): string {
   if (query.type?.length) sp.set("type", query.type.join(","));
   if (query.brand?.length) sp.set("brand", query.brand.join(","));
   if (query.power?.length) sp.set("power", query.power.join(","));
+  if (query.min != null) sp.set("min", String(query.min));
+  if (query.max != null) sp.set("max", String(query.max));
   if (query.sort && query.sort !== "featured") sp.set("sort", query.sort);
   if (query.page && query.page > 1) sp.set("page", String(query.page));
   return sp.toString();
 }
 
 export function hasActiveFilters(q: CatalogQuery): boolean {
-  return Boolean(q.q || q.type.length || q.brand.length || q.power.length);
+  return Boolean(q.q || q.type.length || q.brand.length || q.power.length || q.min != null || q.max != null);
 }
 
 /** Lowercase alphanumeric "fingerprint" so "song plus dmi" matches "Song PLUS DM-i". */
@@ -97,6 +105,7 @@ export function filterVehicles(vehicles: Vehicle[], q: CatalogQuery): Vehicle[] 
       (q.type.length === 0 || q.type.includes(v.bodyType)) &&
       (q.brand.length === 0 || q.brand.includes(brandKey(v.brand))) &&
       (q.power.length === 0 || (v.powertrain != null && q.power.includes(v.powertrain))) &&
+      inPriceRange(v, q.min, q.max) &&
       matchesSearch(v, q.q),
   );
 }
@@ -110,6 +119,10 @@ const byName = (a: Vehicle, b: Vehicle) =>
 export function sortVehicles(vehicles: Vehicle[], sort: SortKey): Vehicle[] {
   const list = [...vehicles];
   switch (sort) {
+    case "price-asc":
+      return list.sort((a, b) => byPrice(a, b, 1) || byName(a, b));
+    case "price-desc":
+      return list.sort((a, b) => byPrice(a, b, -1) || byName(a, b));
     case "name-asc":
       return list.sort(byName);
     case "name-desc":
@@ -163,6 +176,29 @@ export function facetCounts(vehicles: Vehicle[], q: CatalogQuery) {
     if (v.powertrain) power[v.powertrain] = (power[v.powertrain] ?? 0) + 1;
   for (const v of filterVehicles(vehicles, { ...q, brand: [] })) brand[brandKey(v.brand)] = (brand[brandKey(v.brand)] ?? 0) + 1;
   return { type, power, brand };
+}
+
+/** Vehicles without a price only match when no price bound is set. */
+function inPriceRange(v: Vehicle, min: number | null, max: number | null): boolean {
+  if (min == null && max == null) return true;
+  const price = v.price?.amount;
+  if (price == null) return false;
+  return (min == null || price >= min) && (max == null || price <= max);
+}
+
+/** Priced vehicles first (in the given direction), then "price on request". */
+function byPrice(a: Vehicle, b: Vehicle, direction: 1 | -1): number {
+  const pa = a.price?.amount;
+  const pb = b.price?.amount;
+  if (pa == null && pb == null) return 0;
+  if (pa == null) return 1;
+  if (pb == null) return -1;
+  return (pa - pb) * direction;
+}
+
+function amount(raw: string): number | null {
+  const n = Number.parseInt(raw.replace(/[^\d]/g, ""), 10);
+  return Number.isFinite(n) && n > 0 ? Math.min(n, 10_000_000) : null;
 }
 
 function unique<T>(arr: T[]): T[] {

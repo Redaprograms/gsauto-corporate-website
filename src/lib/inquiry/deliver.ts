@@ -62,9 +62,10 @@ export async function deliverInquiry(envelope: Envelope): Promise<DeliveryResult
 // ---------------------------------------------------------------------------
 
 function subject({ reference, inquiry }: Envelope): string {
+  const kind = inquiry.inquiryType === "bid" ? " BID" : inquiry.inquiryType === "lease" ? " LEASE" : inquiry.inquiryType === "parts" ? " PARTS" : "";
   const what = inquiry.vehicle ? ` — ${inquiry.vehicle}` : "";
   const where = inquiry.country ? ` (${inquiry.country})` : "";
-  return `[GSAUTO inquiry ${reference}] ${inquiry.name}${where}${what}`;
+  return `[GSAUTO${kind} inquiry ${reference}] ${inquiry.name}${where}${what}`;
 }
 
 function rows({ inquiry, reference, receivedAt }: Envelope): [string, string][] {
@@ -80,6 +81,9 @@ function rows({ inquiry, reference, receivedAt }: Envelope): [string, string][] 
     ["Vehicle", inquiry.vehicle],
     ["Vehicle page", inquiry.vehicleSlug ? `/vehicles/${inquiry.vehicleSlug}` : undefined],
     ["Quantity", inquiry.quantity],
+    ["Auction lot", inquiry.lotId],
+    ["Bid (USD)", inquiry.bidAmount != null ? inquiry.bidAmount.toLocaleString("en-US") : undefined],
+    ["Product SKU", inquiry.productSku],
     ["Site language", inquiry.locale],
     ["Submitted from", inquiry.pageUrl],
   ];

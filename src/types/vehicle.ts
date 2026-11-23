@@ -104,6 +104,32 @@ export interface VehicleImage {
   credit?: ImageCredit;
 }
 
+/**
+ * Incoterm the price refers to.
+ * - `FOB` free on board at the Chinese port of loading
+ * - `CIF` cost, insurance and freight to the destination port
+ * - `EXW` ex works (collected from our yard)
+ */
+export const PRICE_BASES = ["FOB", "CIF", "EXW"] as const;
+export type PriceBasis = (typeof PRICE_BASES)[number];
+
+/**
+ * Export price. Always stored in US dollars; the currency switcher shows an
+ * approximate conversion. Only publish prices confirmed by the sales team.
+ */
+export interface VehiclePrice {
+  /** Whole US dollars. */
+  amount: number;
+  currency: "USD";
+  basis: PriceBasis;
+  /** Show as "From …" (price of the entry trim). */
+  from?: boolean;
+  /** ISO date the price was confirmed. */
+  updatedAt: string;
+  /** Preview-only placeholder (see src/data/samples). Never shown in production. */
+  sample?: boolean;
+}
+
 export interface VehicleSource {
   /** Where the data was migrated from. */
   origin: "legacy-website" | "company" | "cms";
@@ -147,6 +173,8 @@ export interface Vehicle {
   images: VehicleImage[];
 
   availability: Availability;
+  /** Export price; leave out (or null) to show "Price on request". */
+  price?: VehiclePrice | null;
   featured?: boolean;
   /** Display order for "featured" listings (lower first). */
   featuredRank?: number;

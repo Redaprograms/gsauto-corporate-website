@@ -6,9 +6,16 @@
  * database later, re-implement these functions (they can become async) and the
  * pages keep working unchanged.
  */
-import { vehicles as allVehicles } from "@/data/vehicles";
+import { samplePrices } from "@/data/samples";
+import { vehicles } from "@/data/vehicles";
 import { brandKey } from "@/lib/catalog";
+import { showSampleData } from "@/lib/site";
 import type { BodyType, Vehicle } from "@/types/vehicle";
+
+// Preview deployments may fill missing prices with labelled sample prices.
+const allVehicles: Vehicle[] = showSampleData
+  ? vehicles.map((v) => (v.price || !samplePrices[v.slug] ? v : { ...v, price: samplePrices[v.slug] }))
+  : vehicles;
 
 export function getAllVehicles(): Vehicle[] {
   return allVehicles;

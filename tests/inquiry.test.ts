@@ -52,3 +52,13 @@ test("field errors use translation codes", () => {
 test("references are dated and unambiguous", () => {
   assert.match(createReference(new Date("2026-11-23T08:00:00Z")), /^GS-20261123-[A-HJ-NP-Z2-9]{4}$/);
 });
+
+test("a bid needs a lot number and an amount", () => {
+  const bid = { ...formPayload, inquiryType: "bid", lotId: "L-2026-014" };
+  const missing = validateInquiry(bid);
+  assert.equal(missing.ok, false);
+  if (!missing.ok) assert.equal(missing.errors.bidAmount, "bidAmount");
+  const ok = validateInquiry({ ...bid, bidAmount: "18500" });
+  assert.equal(ok.ok, true);
+  if (ok.ok) assert.equal(ok.data.bidAmount, 18500);
+});

@@ -35,6 +35,13 @@ Vehicle records are maintained in `src/data/vehicles/index.ts`. Each vehicle sho
 
 Add model photography under `public/images/vehicles/<slug>/` and reference those public paths in the vehicle record.
 
+## Prices, auctions and parts
+
+- **Vehicle prices**: add `price: { amount, currency: "USD", basis: "FOB", updatedAt }` to a vehicle in `src/data/vehicles/index.ts`. Without a price the site shows "Price on request". Prices are stored in US dollars; the currency switcher shows approximate conversions using daily rates from `/api/rates` (ExchangeRate-API, refreshed every 12 hours, no key needed).
+- **Auction lots (Bid)**: add lots to `src/data/auctions/index.ts`. Lots appear between `opensAt` and `closesAt`; bids arrive as inquiries for the team to confirm (buyers have no accounts).
+- **Parts & accessories (Mall)**: edit categories and products in `src/data/mall/index.ts`.
+- **Sample data**: `SHOW_SAMPLE_DATA=true` fills the site with clearly labelled sample prices, lots and parts from `src/data/samples/` for design review. It is ignored when `SITE_INDEXABLE=true` and must never be enabled on the live site.
+
 ## Updating translations
 
 English is the source locale. Draft translations for Simplified Chinese, French, Arabic and Russian are in `messages/`. Native-speaker review is required before launch.

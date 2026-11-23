@@ -4,7 +4,7 @@ import { localizedPath, siteUrl } from "@/lib/site";
 import { getAllVehicles } from "@/lib/vehicles";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["/", "/vehicles", "/services", "/global", "/about", "/news", "/contact"];
+  const routes = ["/", "/vehicles", "/lease", "/bid", "/mall", "/services", "/global", "/about", "/news", "/contact"];
   const entries: MetadataRoute.Sitemap = [];
   for (const locale of routing.locales) {
     for (const route of routes) {
