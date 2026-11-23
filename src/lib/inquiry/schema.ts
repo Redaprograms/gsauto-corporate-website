@@ -4,6 +4,7 @@
  * `form.errors.*`, so the same rules produce localized messages.
  */
 import { z } from "zod";
+import { locales } from "../../i18n/locales.ts";
 
 export const INQUIRY_TYPES = ["vehicle", "services", "partnership", "other"] as const;
 export type InquiryType = (typeof INQUIRY_TYPES)[number];
@@ -37,7 +38,7 @@ export const inquirySchema = z
     inquiryType: z.enum(INQUIRY_TYPES).default("vehicle"),
     message: text(4000).min(10, "tooShort"),
     consent: z.literal(true, { error: "consent" }),
-    locale: z.enum(["en", "zh", "fr", "ar"]).default("en"),
+    locale: z.enum(locales).default("en"),
     pageUrl: z.string().trim().max(500).optional(),
     /** Honeypot — real users never see or fill this field. */
     website: z.string().max(0).optional(),

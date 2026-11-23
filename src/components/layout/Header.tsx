@@ -66,7 +66,7 @@ export async function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <ButtonLink href="/contact" size="sm" className="hidden sm:inline-flex">
+          <ButtonLink href="/contact" size="sm" className="hidden whitespace-nowrap sm:inline-flex">
             {t("requestQuote")}
           </ButtonLink>
           <div className="lg:hidden">

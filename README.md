@@ -37,7 +37,9 @@ Add model photography under `public/images/vehicles/<slug>/` and reference those
 
 ## Updating translations
 
-English is the source locale. Draft copies for Simplified Chinese, French and Arabic are in `messages/`. Native-speaker review is required before launch.
+English is the source locale. Draft translations for Simplified Chinese, French, Arabic and Russian are in `messages/`. Native-speaker review is required before launch.
+
+Locales are registered in `src/i18n/locales.ts`. `npm run i18n:check` verifies that every language has every key, valid ICU syntax (including plural forms) and the same `{placeholders}` as English. Vehicle descriptions are translated in each vehicle's `translations` field in `src/data/vehicles/index.ts`.
 
 ## Inquiry delivery
 

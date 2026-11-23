@@ -2,638 +2,650 @@
   "meta": {
     "siteName": "GSAUTO",
     "titleTemplate": "%s · GSAUTO",
-    "defaultTitle": "GSAUTO — Vehicle Sourcing & Export from China",
-    "defaultDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. sources new-energy and conventional vehicles from Chinese manufacturers and handles the full export chain — financing, preparation, customs and international shipping.",
-    "ogAlt": "GSAUTO — vehicle sourcing and export from Guangzhou, China"
+    "defaultTitle": "GSAUTO — 中国汽车采购与出口",
+    "defaultDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. 从中国汽车制造商采购新能源及传统燃油车辆，并提供完整的出口链条服务——融资、整备、报关及国际运输。",
+    "ogAlt": "GSAUTO — 来自中国广州的汽车采购与出口服务"
   },
   "nav": {
-    "home": "Home",
-    "vehicles": "Vehicles",
-    "services": "Services",
-    "global": "Global",
-    "about": "About",
-    "news": "News",
-    "contact": "Contact",
-    "requestQuote": "Request a quote",
-    "menu": "Menu",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "primary": "Primary",
-    "footer": "Footer",
-    "skipToContent": "Skip to main content",
-    "breadcrumb": "Breadcrumb",
-    "language": "Language",
-    "changeLanguage": "Change language",
-    "currentLanguage": "Current language: {language}",
-    "translationDraft": "Draft translation",
-    "backToTop": "Back to top"
+    "home": "首页",
+    "vehicles": "车型",
+    "services": "服务",
+    "global": "全球业务",
+    "about": "关于我们",
+    "news": "新闻",
+    "contact": "联系我们",
+    "requestQuote": "获取报价",
+    "menu": "菜单",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "primary": "主导航",
+    "footer": "页脚",
+    "skipToContent": "跳至主要内容",
+    "breadcrumb": "面包屑导航",
+    "language": "语言",
+    "changeLanguage": "切换语言",
+    "currentLanguage": "当前语言：{language}",
+    "translationDraft": "翻译草稿",
+    "backToTop": "返回顶部"
   },
   "topbar": {
-    "hours": "Mon–Sat, 9:00–18:00 (UTC+8)",
+    "hours": "周一至周六 9:00–18:00（UTC+8）",
     "whatsapp": "WhatsApp",
-    "phone": "Phone",
-    "email": "Email"
+    "phone": "电话",
+    "email": "邮箱"
   },
   "common": {
-    "viewAll": "View all",
-    "viewDetails": "View details",
-    "learnMore": "Learn more",
-    "readMore": "Read more",
-    "readArticle": "Read article",
-    "inquire": "Send inquiry",
-    "inquireAbout": "Inquire about {vehicle}",
+    "viewAll": "查看全部",
+    "viewDetails": "查看详情",
+    "learnMore": "了解更多",
+    "readMore": "阅读更多",
+    "readArticle": "阅读文章",
+    "inquire": "发送询价",
+    "inquireAbout": "咨询 {vehicle}",
     "whatsapp": "WhatsApp",
-    "chatOnWhatsapp": "Chat on WhatsApp",
-    "call": "Call",
-    "email": "Email",
-    "back": "Back",
-    "previous": "Previous",
-    "next": "Next",
-    "representativeImage": "Representative image",
-    "representativeImageNote": "Representative photo of this model. Exact specification, trim and colour depend on the vehicle supplied.",
-    "photoCredit": "Photo: {author} · {license}",
-    "imageCredits": "Image credits",
-    "noImage": "Photography coming soon",
-    "pendingApproval": "Pending company approval",
-    "opensInNewTab": "opens in a new tab",
-    "required": "required"
+    "chatOnWhatsapp": "通过 WhatsApp 沟通",
+    "call": "致电",
+    "email": "邮件",
+    "back": "返回",
+    "previous": "上一页",
+    "next": "下一页",
+    "representativeImage": "示意图片",
+    "representativeImageNote": "本车型示意图片。具体配置、版本和颜色以实际供应车辆为准。",
+    "photoCredit": "图片：{author} · {license}",
+    "imageCredits": "图片版权",
+    "noImage": "图片即将上线",
+    "pendingApproval": "待公司审核",
+    "opensInNewTab": "在新标签页中打开",
+    "required": "必填"
   },
   "home": {
     "hero": {
-      "eyebrow": "Guangzhou · Automobile export supply chain",
-      "title": "Chinese vehicles, exported with one accountable partner.",
-      "lead": "GSAUTO sources new-energy and conventional vehicles from Chinese manufacturers and dealer groups, then manages the full export chain — financing, preparation, customs and shipping — for overseas dealers, importers and fleet buyers.",
-      "primaryCta": "Explore vehicles",
-      "secondaryCta": "Talk to our export team",
-      "searchLabel": "Search the vehicle catalog",
-      "searchPlaceholder": "Brand or model, e.g. BYD, Sienna, ZEEKR",
-      "searchButton": "Search",
-      "typeLabel": "Body type",
-      "anyType": "All body types",
-      "imageCredit": "Image: {author}, {license}"
+      "eyebrow": "广州 · 汽车出口供应链",
+      "title": "中国汽车出口，一个可靠的合作伙伴全程负责。",
+      "lead": "GSAUTO 从中国汽车制造商和经销商集团采购新能源及传统燃油车辆，并为海外经销商、进口商和车队买家管理完整的出口链条——融资、整备、报关和运输。",
+      "primaryCta": "浏览车型",
+      "secondaryCta": "联系出口团队",
+      "searchLabel": "搜索车型目录",
+      "searchPlaceholder": "品牌或车型，例如 BYD、Sienna、ZEEKR",
+      "searchButton": "搜索",
+      "typeLabel": "车身类型",
+      "anyType": "全部车身类型",
+      "imageCredit": "图片：{author}，{license}"
     },
     "facts": {
-      "label": "Company facts",
-      "monthly": "vehicles exported per month on average¹",
-      "yard": "m² vehicle yard in Guangzhou¹",
-      "branches": "branch locations across China¹",
-      "chain": "export services under one contract",
-      "footnote": "¹ As stated by the company. Figures are reviewed periodically."
+      "label": "公司概况",
+      "monthly": "辆，月均出口量¹",
+      "yard": "平方米，广州车辆堆场¹",
+      "branches": "个，全国分支机构¹",
+      "chain": "项出口服务，一份合同全覆盖",
+      "footnote": "¹ 数据由公司提供，并定期更新。"
     },
     "categories": {
-      "eyebrow": "Catalog",
-      "title": "Browse by body type",
-      "lead": "From compact city EVs to seven-seat MPVs and working pickups — every listing comes with export support from our Guangzhou team.",
-      "count": "{count, plural, =0 {No models yet} one {# model} other {# models}}"
+      "eyebrow": "车型目录",
+      "title": "按车身类型浏览",
+      "lead": "从紧凑型城市电动车到七座 MPV 和工作皮卡——每款车型都由我们的广州团队提供出口支持。",
+      "count": "{count, plural, =0 {暂无车型} other {# 款车型}}"
     },
     "featured": {
-      "eyebrow": "Selected models",
-      "title": "Models international buyers ask for",
-      "lead": "A selection from our current catalog. Availability, trims and export documentation are confirmed per order.",
-      "cta": "View the full catalog"
+      "eyebrow": "精选车型",
+      "title": "海外买家关注的车型",
+      "lead": "精选自我们当前的车型目录。供货情况、配置版本和出口单证按订单逐一确认。",
+      "cta": "查看完整目录"
     },
     "brands": {
-      "eyebrow": "Brands",
-      "title": "Brands we source",
-      "lead": "We source from Chinese manufacturers and from joint-venture and international brands built or sold in China, including commercial vehicles.",
-      "inCatalog": "{count, plural, one {# model online} other {# models online}}",
-      "onRequest": "On request"
+      "eyebrow": "品牌",
+      "title": "我们采购的品牌",
+      "lead": "我们的车源来自中国汽车制造商，以及在中国生产或销售的合资品牌和国际品牌，包括商用车。",
+      "inCatalog": "{count, plural, other {在线 # 款车型}}",
+      "onRequest": "按需采购"
     },
     "intro": {
-      "eyebrow": "Who we are",
-      "title": "A full-chain service provider for automobile export trade.",
-      "body1": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. holds automobile export qualifications and provides end-to-end services to automobile export traders. We also act as a vehicle supplier, finding quality vehicle sources for overseas direct customers.",
-      "body2": "Our business covers export, inquiry, financing, procurement, licence-plate certification, warehousing, customs declaration, multimodal transport and tax refunds — handled by one team, so you only need to make a request.",
-      "philosophyLabel": "Our philosophy",
-      "philosophy": "Service first. Efficiency first.",
-      "cta": "About the company"
+      "eyebrow": "关于我们",
+      "title": "汽车出口贸易全链条服务商。",
+      "body1": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. 具备汽车出口资质，为汽车出口贸易商提供端到端服务。我们同时也是车辆供应商，为海外直接客户寻找优质车源。",
+      "body2": "我们的业务涵盖出口、询价、融资、采购、上牌认证、仓储、报关、多式联运和退税——由一个团队统一办理，您只需提出需求。",
+      "philosophyLabel": "经营理念",
+      "philosophy": "服务第一，效率第一。",
+      "cta": "了解公司"
     },
     "chain": {
-      "eyebrow": "Export services",
-      "title": "One chain. Four stages. Every step handled.",
-      "lead": "Instead of coordinating separate suppliers for sourcing, paperwork and freight, buyers work with a single GSAUTO contact from factory gate to destination port.",
-      "cta": "See all services"
+      "eyebrow": "出口服务",
+      "title": "一条链路，四个阶段，每一步都有人负责。",
+      "lead": "买家无需分别协调采购、单证和货运供应商，从工厂到目的港只需对接一位 GSAUTO 联系人。",
+      "cta": "查看全部服务"
     },
     "global": {
-      "eyebrow": "Global business",
-      "title": "From Guangzhou to markets around the world.",
-      "lead": "We have supplied vehicles to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land, and we welcome inquiries from other regions.",
-      "cta": "Our global reach",
-      "origin": "Origin",
-      "destinations": "Destinations served include"
+      "eyebrow": "全球业务",
+      "title": "从广州出发，通达世界各地市场。",
+      "lead": "我们已通过海运和陆运向中东、非洲、中亚、欧洲和拉丁美洲的客户供应车辆，也欢迎其他地区的询价。",
+      "cta": "我们的全球网络",
+      "origin": "始发地",
+      "destinations": "已服务的目的地包括"
     },
     "news": {
-      "eyebrow": "News & insights",
-      "title": "From the Chinese auto export market",
-      "cta": "All news"
+      "eyebrow": "新闻与洞察",
+      "title": "来自中国汽车出口市场",
+      "cta": "全部新闻"
     },
     "cta": {
-      "eyebrow": "Start an inquiry",
-      "title": "Tell us the models, quantities and destination. We'll handle the rest.",
-      "lead": "Our export team is available Monday to Saturday, 9:00–18:00 China time, by email, phone and WhatsApp.",
-      "primary": "Request a quote",
-      "secondary": "WhatsApp us"
+      "eyebrow": "开始询价",
+      "title": "告诉我们车型、数量和目的地，其余的交给我们。",
+      "lead": "我们的出口团队周一至周六 9:00–18:00（中国时间）通过邮件、电话和 WhatsApp 为您服务。",
+      "primary": "获取报价",
+      "secondary": "WhatsApp 联系"
     }
   },
   "bodyTypes": {
-    "sedan": "Sedan",
+    "sedan": "轿车",
     "suv": "SUV",
     "mpv": "MPV",
-    "van": "Van",
-    "pickup": "Pickup",
-    "hatchback": "Hatchback",
-    "sports": "Sports"
+    "van": "厢式车",
+    "pickup": "皮卡",
+    "hatchback": "两厢车",
+    "sports": "跑车"
   },
   "bodyTypesPlural": {
-    "sedan": "Sedans",
-    "suv": "SUVs",
-    "mpv": "MPVs",
-    "van": "Vans",
-    "pickup": "Pickups",
-    "hatchback": "Hatchbacks",
-    "sports": "Sports cars"
+    "sedan": "轿车",
+    "suv": "SUV",
+    "mpv": "MPV",
+    "van": "厢式车",
+    "pickup": "皮卡",
+    "hatchback": "两厢车",
+    "sports": "跑车"
   },
   "powertrains": {
-    "bev": "Electric",
-    "phev": "Plug-in hybrid",
-    "erev": "Extended-range electric",
-    "hev": "Hybrid",
-    "gasoline": "Gasoline",
-    "diesel": "Diesel"
+    "bev": "纯电动",
+    "phev": "插电式混合动力",
+    "erev": "增程式电动",
+    "hev": "油电混合动力",
+    "gasoline": "汽油",
+    "diesel": "柴油"
   },
   "availability": {
-    "on-request": "Availability on request",
-    "in-stock": "In stock",
-    "pre-order": "Pre-order",
-    "unavailable": "Currently unavailable"
+    "on-request": "供货情况请咨询",
+    "in-stock": "现货",
+    "pre-order": "预订",
+    "unavailable": "暂不可供"
   },
   "specKeys": {
-    "dimensions": "Dimensions",
-    "wheelbase": "Wheelbase",
-    "seats": "Seats",
-    "range": "Range",
-    "battery": "Battery",
-    "power": "Power",
-    "torque": "Torque",
-    "acceleration": "0–100 km/h",
-    "topSpeed": "Top speed",
-    "engine": "Engine",
-    "transmission": "Transmission",
-    "drive": "Drive",
-    "fuelConsumption": "Fuel consumption",
-    "charging": "Charging",
-    "curbWeight": "Curb weight"
+    "dimensions": "尺寸",
+    "wheelbase": "轴距",
+    "seats": "座位数",
+    "range": "续航里程",
+    "battery": "电池",
+    "power": "功率",
+    "torque": "扭矩",
+    "acceleration": "0–100 km/h 加速",
+    "topSpeed": "最高车速",
+    "engine": "发动机",
+    "transmission": "变速箱",
+    "drive": "驱动方式",
+    "fuelConsumption": "油耗",
+    "charging": "充电",
+    "curbWeight": "整备质量"
   },
   "catalog": {
-    "metaTitle": "Vehicle catalog",
-    "metaDescription": "Browse new-energy and conventional vehicles available for export from China: sedans, SUVs, MPVs, vans and pickups from BYD, Toyota, AITO, ZEEKR, XPeng and more.",
-    "eyebrow": "Vehicle catalog",
-    "title": "Vehicles for export",
-    "lead": "Search and filter our current catalog. Prices depend on specification, quantity, destination and shipping terms, so every quote is prepared individually.",
-    "searchLabel": "Search",
-    "searchPlaceholder": "Search brand or model",
-    "filters": "Filters",
-    "showFilters": "Show filters",
-    "hideFilters": "Hide filters",
-    "bodyType": "Body type",
-    "brand": "Brand",
-    "powertrain": "Powertrain",
-    "all": "All",
-    "allBrands": "All brands",
-    "sort": "Sort by",
+    "metaTitle": "车型目录",
+    "metaDescription": "浏览可从中国出口的新能源及传统燃油车辆：BYD、Toyota、AITO、ZEEKR、XPeng 等品牌的轿车、SUV、MPV、厢式车和皮卡。",
+    "eyebrow": "车型目录",
+    "title": "出口车型",
+    "lead": "搜索和筛选我们当前的车型目录。价格取决于配置、数量、目的地和运输条款，因此每份报价都单独制定。",
+    "searchLabel": "搜索",
+    "searchPlaceholder": "搜索品牌或车型",
+    "filters": "筛选",
+    "showFilters": "显示筛选",
+    "hideFilters": "隐藏筛选",
+    "bodyType": "车身类型",
+    "brand": "品牌",
+    "powertrain": "动力类型",
+    "all": "全部",
+    "allBrands": "全部品牌",
+    "sort": "排序方式",
     "sortOptions": {
-      "featured": "Featured",
-      "name-asc": "Name (A–Z)",
-      "name-desc": "Name (Z–A)",
-      "brand": "Brand",
-      "newest": "Newest model year"
+      "featured": "推荐",
+      "name-asc": "名称（A–Z）",
+      "name-desc": "名称（Z–A）",
+      "brand": "品牌",
+      "newest": "最新年款"
     },
-    "results": "{count, plural, =0 {No vehicles} one {# vehicle} other {# vehicles}}",
-    "showing": "Showing {from}–{to} of {total}",
-    "clearAll": "Clear all",
-    "removeFilter": "Remove filter: {filter}",
-    "apply": "Show results",
-    "emptyTitle": "No vehicles match these filters",
-    "emptyBody": "Try removing a filter — or tell us what you are looking for. We source many models that are not listed online.",
-    "emptyCta": "Request a model",
-    "pagination": "Pagination",
-    "page": "Page {page}",
-    "notListedTitle": "Looking for a model that isn't listed?",
-    "notListedBody": "Our catalog shows a selection. We source many more models from Chinese manufacturers and dealer groups — including commercial vehicles.",
-    "notListedCta": "Request a model"
+    "results": "{count, plural, =0 {无车型} other {# 款车型}}",
+    "showing": "显示第 {from}–{to} 款，共 {total} 款",
+    "clearAll": "全部清除",
+    "removeFilter": "移除筛选：{filter}",
+    "apply": "显示结果",
+    "emptyTitle": "没有符合筛选条件的车型",
+    "emptyBody": "请尝试移除筛选条件，或告诉我们您在找什么。我们还能采购许多未在线展示的车型。",
+    "emptyCta": "咨询车型",
+    "pagination": "分页",
+    "page": "第 {page} 页",
+    "notListedTitle": "没有找到您要的车型？",
+    "notListedBody": "目录中仅展示部分车型。我们还能从中国制造商和经销商集团采购更多车型，包括商用车。",
+    "notListedCta": "咨询车型"
   },
   "vehicle": {
-    "overview": "Overview",
-    "keySpecs": "Key specifications",
-    "fullSpecs": "Full specifications",
-    "expandAll": "Expand all",
-    "specsSource": "Specifications are provided for reference and may vary by model year, trim and market. Final specifications are confirmed in the pro-forma invoice.",
-    "noSpecs": "Detailed specifications for this model are available on request.",
-    "bodyType": "Body type",
-    "powertrain": "Powertrain",
-    "modelYear": "Model year",
-    "launch": "Launch",
-    "seats": "Seats",
-    "availability": "Availability",
-    "reference": "Reference",
-    "gallery": "Image gallery",
-    "galleryImage": "Image {index} of {total}",
-    "showImage": "Show image {index}",
-    "previousImage": "Previous image",
-    "nextImage": "Next image",
-    "inquiryTitle": "Interested in this model?",
-    "inquiryBody": "Send us your destination country, quantity and preferred specification. We will confirm availability, export documentation and shipping options.",
-    "whatsappMessage": "Hello GSAUTO, I'm interested in the {vehicle} (ref. {ref}). {url}",
-    "related": "Related vehicles",
-    "relatedLead": "Similar models from our catalog",
-    "backToCatalog": "Back to catalog",
-    "includedServices": "Export services available for this vehicle",
-    "includedServicesList": "Sourcing, financing, pre-shipment preparation, customs declaration, tax rebate handling and international shipping."
+    "overview": "概览",
+    "keySpecs": "主要参数",
+    "fullSpecs": "完整参数",
+    "expandAll": "全部展开",
+    "specsSource": "参数仅供参考，可能因年款、配置和市场而异。最终参数以形式发票为准。",
+    "noSpecs": "该车型的详细参数可应要求提供。",
+    "bodyType": "车身类型",
+    "powertrain": "动力类型",
+    "modelYear": "年款",
+    "launch": "上市时间",
+    "seats": "座位数",
+    "availability": "供货情况",
+    "reference": "参考编号",
+    "gallery": "图片集",
+    "galleryImage": "第 {index} 张，共 {total} 张",
+    "showImage": "显示第 {index} 张图片",
+    "previousImage": "上一张",
+    "nextImage": "下一张",
+    "inquiryTitle": "对这款车型感兴趣？",
+    "inquiryBody": "请告诉我们目的地国家、数量和所需配置。我们将确认供货情况、出口单证和运输方案。",
+    "whatsappMessage": "您好 GSAUTO，我对 {vehicle}（编号 {ref}）感兴趣。{url}",
+    "related": "相关车型",
+    "relatedLead": "目录中的相似车型",
+    "backToCatalog": "返回目录",
+    "includedServices": "该车型可提供的出口服务",
+    "includedServicesList": "采购、融资、出运前整备、报关、退税办理和国际运输。"
   },
   "services": {
-    "metaTitle": "Export & supply-chain services",
-    "metaDescription": "Vehicle sourcing, advance purchasing, registration and preparation, warehousing, customs declaration, tax rebates, international shipping, customs clearance, transshipment and overseas warehousing.",
-    "eyebrow": "Services",
-    "title": "The full automobile export chain, managed end to end.",
-    "lead": "Exporting vehicles from China involves manufacturers, dealers, registration offices, warehouses, customs, freight forwarders and carriers. We coordinate all of them — so you deal with one partner and one set of documents.",
-    "stageLabel": "Stage {number}",
+    "metaTitle": "出口与供应链服务",
+    "metaDescription": "车辆采购、垫资采购、上牌与整备、仓储、报关、退税、国际运输、清关、中转和海外仓储。",
+    "eyebrow": "服务",
+    "title": "汽车出口全链条，端到端管理。",
+    "lead": "从中国出口车辆涉及制造商、经销商、车管所、仓库、海关、货代和承运商。我们统一协调所有环节——您只需对接一个合作伙伴、一套单证。",
+    "stageLabel": "第 {number} 阶段",
     "stages": {
       "source": {
-        "title": "Source",
-        "summary": "Find the right vehicles and fund the purchase."
+        "title": "采购",
+        "summary": "找到合适的车辆，并为采购提供资金。"
       },
       "prepare": {
-        "title": "Prepare",
-        "summary": "Get vehicles ready and documented for export."
+        "title": "整备",
+        "summary": "完成车辆出口前的整备和单证准备。"
       },
       "export": {
-        "title": "Export",
-        "summary": "Move vehicles to the port or border and clear export formalities."
+        "title": "出口",
+        "summary": "将车辆运至港口或边境，并办理出口手续。"
       },
       "deliver": {
-        "title": "Deliver",
-        "summary": "Ship internationally and hand over at destination."
+        "title": "交付",
+        "summary": "国际运输，并在目的地完成交接。"
       }
     },
     "items": {
       "sourcing": {
-        "title": "Vehicle sourcing",
-        "body": "Procurement from Chinese manufacturers and dealer groups, covering new-energy and conventional vehicles, by model, specification and quantity."
+        "title": "车辆采购",
+        "body": "从中国汽车制造商和经销商集团采购新能源及传统燃油车辆，按车型、配置和数量下单。"
       },
       "financing": {
-        "title": "Financing & advance purchasing",
-        "body": "Advance-capital procurement, so vehicles can be secured before your full payment is completed. Terms are agreed per order."
+        "title": "融资与垫资采购",
+        "body": "垫资采购，可在您付清全款前锁定车辆。具体条款按订单约定。"
       },
       "transfer": {
-        "title": "Registration & pre-shipment transfer",
-        "body": "Licence-plate certification and pre-shipment ownership transfer through our own plate service stations, where the export route requires it."
+        "title": "上牌与出运前过户",
+        "body": "在出口路线需要时，通过我们自有的上牌服务站办理上牌认证和出运前过户。"
       },
       "deregistration": {
-        "title": "Deregistration for export",
-        "body": "Handling of domestic deregistration formalities for vehicles that must be deregistered before they can be exported."
+        "title": "出口注销",
+        "body": "为出口前必须注销登记的车辆办理国内注销手续。"
       },
       "warehousing": {
-        "title": "Warehousing",
-        "body": "Secure storage at our vehicle yard in Guangzhou while vehicles are consolidated, inspected and documented."
+        "title": "仓储",
+        "body": "车辆集货、检验和办理单证期间，在我们的广州车辆堆场安全存放。"
       },
       "domestic-logistics": {
-        "title": "Domestic logistics",
-        "body": "Transport from the dealer or factory to the port of loading or the land border crossing."
+        "title": "国内物流",
+        "body": "从经销商或工厂运至装运港或陆路口岸。"
       },
       "customs-declaration": {
-        "title": "Customs declaration",
-        "body": "Preparation and filing of export customs declarations and supporting documents."
+        "title": "报关",
+        "body": "准备并提交出口报关单及随附单证。"
       },
       "tax-rebate": {
-        "title": "Export tax rebate",
-        "body": "Assistance with export tax rebate procedures, coordinated with the declaration paperwork."
+        "title": "出口退税",
+        "body": "协助办理出口退税手续，与报关单证同步协调。"
       },
       "shipping": {
-        "title": "International shipping",
-        "body": "Ro-ro, container and multimodal (sea, rail and road) transport, quoted per model, volume and destination."
+        "title": "国际运输",
+        "body": "滚装船、集装箱及多式联运（海运、铁路和公路），按车型、数量和目的地报价。"
       },
       "clearance": {
-        "title": "Customs clearance",
-        "body": "Coordination of import clearance at destination together with your local broker. Duties and import taxes are payable by the buyer."
+        "title": "清关",
+        "body": "与您当地的报关行协同办理目的地进口清关。关税和进口税由买方承担。"
       },
       "transshipment": {
-        "title": "Transshipment",
-        "body": "Routing through transshipment hubs where there is no direct service to your destination."
+        "title": "中转",
+        "body": "目的地无直达航线时，经中转枢纽转运。"
       },
       "overseas-warehousing": {
-        "title": "Overseas warehousing",
-        "body": "Storage options near the destination market to support staged deliveries."
+        "title": "海外仓储",
+        "body": "在目的市场附近提供仓储方案，支持分批交付。"
       }
     },
-    "businessTitle": "Our lines of business",
+    "businessTitle": "我们的业务范围",
     "business": {
-      "trade": "Automobile import and export trade",
-      "logistics": "General cargo international logistics",
-      "capital": "Advance capital procurement",
-      "warehousing": "Warehousing"
+      "trade": "汽车进出口贸易",
+      "logistics": "普通货物国际物流",
+      "capital": "垫资采购",
+      "warehousing": "仓储"
     },
-    "shippingTitle": "Shipping, payment and customs",
+    "shippingTitle": "运输、付款与海关",
     "shipping": {
-      "leadTimeTitle": "Delivery time",
-      "leadTime": "Delivery time depends on whether the model is in stock or must be ordered from the manufacturer. Our team confirms the timeline for each order.",
-      "costTitle": "Shipping cost",
-      "cost": "Freight is calculated from the actual models, volume and destination. Ask our team for a quotation.",
-      "dutiesTitle": "Duties and import taxes",
-      "duties": "Buyers may be required to pay customs duties and import charges in their country. Please check your local regulations before ordering; our staff can help with questions.",
-      "paymentTitle": "Payment terms",
-      "payment": "Flexible payment methods are available. Terms are agreed with each customer before the order is confirmed."
+      "leadTimeTitle": "交付时间",
+      "leadTime": "交付时间取决于车型是现货还是需向厂家订购。我们的团队会为每笔订单确认时间安排。",
+      "costTitle": "运费",
+      "cost": "运费根据实际车型、数量和目的地计算。请向我们的团队索取报价。",
+      "dutiesTitle": "关税和进口税",
+      "duties": "买家可能需要在本国缴纳关税和进口费用。下单前请了解当地法规；如有疑问，我们的工作人员可以协助。",
+      "paymentTitle": "付款条款",
+      "payment": "提供灵活的付款方式。条款在订单确认前与每位客户商定。"
     },
-    "ctaTitle": "Need only part of the chain?",
-    "ctaBody": "Every service is available on its own — for example, shipping and customs for vehicles you have already purchased.",
-    "ctaButton": "Discuss your requirements"
+    "ctaTitle": "只需要部分环节？",
+    "ctaBody": "每项服务均可单独提供——例如，为您已购买的车辆办理运输和报关。",
+    "ctaButton": "沟通您的需求"
   },
   "about": {
-    "metaTitle": "About us",
-    "metaDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. — a full-chain service provider for automobile export trade, based in Baiyun District, Guangzhou.",
-    "eyebrow": "About GSAUTO",
-    "title": "Built around one idea: make vehicle export simple for the buyer.",
-    "lead": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. is a service provider with automobile export qualifications, offering the full chain of services to automobile export traders and sourcing quality vehicles for overseas direct customers.",
-    "profileTitle": "Company profile",
-    "profile1": "Our business scope covers automobile export, inquiry, financing, procurement, licence-plate certification, warehousing, customs declaration, multimodal transportation and tax refunds.",
-    "profile2": "We maintain close relationships with domestic automobile manufacturers and dealer groups, giving us reliable procurement channels. With sufficient working capital, a large vehicle yard, our own licence-plate service stations and stable logistics partners, we can act on a request immediately.",
-    "figuresTitle": "In figures",
-    "figuresNote": "Figures as stated by the company.",
+    "metaTitle": "关于我们",
+    "metaDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd.——位于广州市白云区的汽车出口贸易全链条服务商。",
+    "eyebrow": "关于 GSAUTO",
+    "title": "我们只专注一件事：让买家的车辆出口更简单。",
+    "lead": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. 是一家具备汽车出口资质的服务商，为汽车出口贸易商提供全链条服务，并为海外直接客户采购优质车辆。",
+    "profileTitle": "公司简介",
+    "profile1": "我们的业务范围涵盖汽车出口、询价、融资、采购、上牌认证、仓储、报关、多式联运和退税。",
+    "profile2": "我们与国内汽车制造商和经销商集团保持着密切合作，拥有可靠的采购渠道。凭借充足的流动资金、大型车辆堆场、自有上牌服务站和稳定的物流合作伙伴，我们能够即时响应客户需求。",
+    "figuresTitle": "数据一览",
+    "figuresNote": "数据由公司提供。",
     "figures": {
-      "monthly": "vehicles exported per month on average, from major Chinese manufacturers",
-      "yard": "square metres of vehicle yard",
-      "stations": "licence-plate service stations",
-      "branches": "branch locations"
+      "monthly": "辆，月均出口量，车源来自中国主要汽车制造商",
+      "yard": "平方米车辆堆场",
+      "stations": "个上牌服务站",
+      "branches": "个分支机构"
     },
-    "philosophyTitle": "Business philosophy",
-    "philosophy": "Service first. Efficiency first.",
-    "visionTitle": "Vision",
-    "vision": "To be the largest full-chain automobile export service provider in Guangzhou.",
-    "missionTitle": "Mission",
+    "philosophyTitle": "经营理念",
+    "philosophy": "服务第一，效率第一。",
+    "visionTitle": "愿景",
+    "vision": "成为广州最大的汽车出口全链条服务商。",
+    "missionTitle": "使命",
     "mission": {
-      "1": "Build a professional, comprehensive service platform for the automotive supply chain.",
-      "2": "Quality service, flexible models of cooperation, rigorous monitoring.",
-      "3": "Do everything possible to serve customers and help businesses grow."
+      "1": "打造专业、全面的汽车供应链服务平台。",
+      "2": "优质服务，灵活合作，严格把控。",
+      "3": "竭尽所能服务客户，助力企业成长。"
     },
-    "strengthsTitle": "Why buyers work with us",
+    "strengthsTitle": "买家为什么选择我们",
     "strengths": {
       "channels": {
-        "title": "Procurement channels",
-        "body": "Relationships with domestic manufacturers and dealer groups give access to a broad range of brands and models."
+        "title": "采购渠道",
+        "body": "与国内制造商和经销商集团的合作关系，让我们能够覆盖广泛的品牌和车型。"
       },
       "capital": {
-        "title": "Working capital",
-        "body": "Advance-capital procurement lets us secure vehicles quickly when the market moves."
+        "title": "流动资金",
+        "body": "垫资采购让我们在市场变化时迅速锁定车辆。"
       },
       "infrastructure": {
-        "title": "Own infrastructure",
-        "body": "A large vehicle yard and our own licence-plate service stations keep preparation under our control."
+        "title": "自有设施",
+        "body": "大型车辆堆场和自有上牌服务站，让整备工作始终在我们的掌控之中。"
       },
       "network": {
-        "title": "Branch network",
-        "body": "Branches in Guangzhou, Foshan, Taiyuan, Khorgos and Kashi support both sea routes and overland routes to Central Asia."
+        "title": "分支网络",
+        "body": "广州、佛山、太原、霍尔果斯和喀什的分支机构，同时支持海运路线和通往中亚的陆运路线。"
       }
     },
-    "branchesTitle": "Branch locations",
-    "branchesLead": "Our branches provide low-cost, efficient export services suited to different customer needs.",
+    "branchesTitle": "分支机构",
+    "branchesLead": "我们的分支机构提供低成本、高效率的出口服务，满足不同客户的需求。",
     "branches": {
-      "guangzhou": "Guangzhou (Baiyun)",
-      "guangzhouNote": "Headquarters",
-      "foshan": "Foshan",
-      "foshanNote": "Guangdong Province",
-      "taiyuan": "Taiyuan",
-      "taiyuanNote": "Shanxi Province",
-      "khorgos": "Khorgos",
-      "khorgosNote": "Xinjiang · land gateway to Kazakhstan",
-      "kashi": "Kashi (Kashgar)",
-      "kashiNote": "Xinjiang · gateway to Central Asia"
+      "guangzhou": "广州（白云）",
+      "guangzhouNote": "总部",
+      "foshan": "佛山",
+      "foshanNote": "广东省",
+      "taiyuan": "太原",
+      "taiyuanNote": "山西省",
+      "khorgos": "霍尔果斯",
+      "khorgosNote": "新疆 · 通往哈萨克斯坦的陆路口岸",
+      "kashi": "喀什",
+      "kashiNote": "新疆 · 通往中亚的门户"
     },
-    "facilitiesTitle": "Facilities",
-    "facilitiesBody": "Official photography of our yard, plate service stations and offices will be added here once supplied by the company.",
-    "ctaTitle": "Visit us in Guangzhou",
-    "ctaBody": "Buyers are welcome to visit our office and vehicle yard. Please arrange your visit in advance.",
-    "ctaButton": "Arrange a visit"
+    "facilitiesTitle": "设施",
+    "facilitiesBody": "公司提供堆场、上牌服务站和办公室的官方照片后，将在此处展示。",
+    "ctaTitle": "欢迎到访广州",
+    "ctaBody": "欢迎买家参观我们的办公室和车辆堆场。请提前预约。",
+    "ctaButton": "预约参观"
   },
   "global": {
-    "metaTitle": "Global business",
-    "metaDescription": "GSAUTO exports vehicles from Guangzhou to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land.",
-    "eyebrow": "Global business",
-    "title": "Export routes from China to the world.",
-    "lead": "From our base in Guangzhou and our branches at China's western land gateways, we deliver vehicles by sea and over land. The countries below are destinations we have shipped to; we welcome inquiries from every region.",
-    "boardTitle": "Destinations served",
-    "boardNote": "List of destination countries as published by the company. Not an exhaustive list.",
+    "metaTitle": "全球业务",
+    "metaDescription": "GSAUTO 通过海运和陆运，将车辆从广州出口至中东、非洲、中亚、欧洲和拉丁美洲的客户。",
+    "eyebrow": "全球业务",
+    "title": "从中国通往世界的出口路线。",
+    "lead": "依托广州总部及位于中国西部陆路口岸的分支机构，我们通过海运和陆运交付车辆。以下国家是我们已发运过的目的地；我们欢迎来自所有地区的询价。",
+    "boardTitle": "已服务的目的地",
+    "boardNote": "目的地国家列表由公司公布，并非全部。",
     "regions": {
-      "middleEast": "Middle East",
-      "africa": "Africa",
-      "centralAsia": "Central Asia & Caucasus",
-      "europe": "Europe",
-      "latinAmerica": "Latin America"
+      "middleEast": "中东",
+      "africa": "非洲",
+      "centralAsia": "中亚与高加索",
+      "europe": "欧洲",
+      "latinAmerica": "拉丁美洲"
     },
     "countries": {
-      "JO": "Jordan",
-      "AE": "United Arab Emirates (Dubai)",
-      "SA": "Saudi Arabia",
-      "IL": "Israel",
-      "IR": "Iran",
-      "EG": "Egypt",
-      "DJ": "Djibouti",
-      "ET": "Ethiopia",
-      "KE": "Kenya",
-      "GH": "Ghana",
-      "GM": "The Gambia",
-      "KZ": "Kazakhstan",
-      "UZ": "Uzbekistan",
-      "TJ": "Tajikistan",
-      "AM": "Armenia",
-      "BY": "Belarus (Minsk)",
-      "MK": "North Macedonia",
-      "CO": "Colombia",
-      "CR": "Costa Rica"
+      "JO": "约旦",
+      "AE": "阿拉伯联合酋长国（迪拜）",
+      "SA": "沙特阿拉伯",
+      "IL": "以色列",
+      "IR": "伊朗",
+      "EG": "埃及",
+      "DJ": "吉布提",
+      "ET": "埃塞俄比亚",
+      "KE": "肯尼亚",
+      "GH": "加纳",
+      "GM": "冈比亚",
+      "KZ": "哈萨克斯坦",
+      "UZ": "乌兹别克斯坦",
+      "TJ": "塔吉克斯坦",
+      "AM": "亚美尼亚",
+      "BY": "白俄罗斯（明斯克）",
+      "MK": "北马其顿",
+      "CO": "哥伦比亚",
+      "CR": "哥斯达黎加"
     },
-    "routesTitle": "How vehicles travel",
+    "routesTitle": "车辆如何运输",
     "routes": {
       "sea": {
-        "title": "By sea",
-        "body": "Ro-ro and container shipping from South China ports, with transshipment where there is no direct service."
+        "title": "海运",
+        "body": "从华南港口通过滚装船和集装箱运输，无直达航线时经中转运输。"
       },
       "land": {
-        "title": "Over land",
-        "body": "Road and rail routes to Central Asia through western border gateways such as Khorgos, where we have a branch."
+        "title": "陆运",
+        "body": "经霍尔果斯等西部边境口岸，通过公路和铁路运往中亚；我们在霍尔果斯设有分支机构。"
       },
       "multimodal": {
-        "title": "Multimodal",
-        "body": "Combinations of sea, rail and road chosen for cost and transit time, quoted per shipment."
+        "title": "多式联运",
+        "body": "根据成本和运输时间组合海运、铁路和公路运输，按每批货物报价。"
       }
     },
-    "originLabel": "Origin",
-    "originCity": "Guangzhou, China",
-    "ctaTitle": "Shipping to a country not listed?",
-    "ctaBody": "Tell us the destination and we will check routes, documentation and import requirements.",
-    "ctaButton": "Ask about your market"
+    "originLabel": "始发地",
+    "originCity": "中国广州",
+    "ctaTitle": "目的地国家不在列表中？",
+    "ctaBody": "告诉我们目的地，我们将为您核实运输路线、单证和进口要求。",
+    "ctaButton": "咨询您的市场"
   },
   "news": {
-    "metaTitle": "News & insights",
-    "metaDescription": "Company news and Chinese automotive export market updates from GSAUTO.",
-    "eyebrow": "News & insights",
-    "title": "News & insights",
-    "lead": "Company updates and developments in the Chinese automobile export market.",
+    "metaTitle": "新闻与洞察",
+    "metaDescription": "GSAUTO 公司新闻及中国汽车出口市场动态。",
+    "eyebrow": "新闻与洞察",
+    "title": "新闻与洞察",
+    "lead": "公司动态及中国汽车出口市场发展。",
     "categories": {
-      "all": "All",
-      "company": "Company news",
-      "industry": "Industry news",
-      "guides": "Export guides"
+      "all": "全部",
+      "company": "公司新闻",
+      "industry": "行业新闻",
+      "guides": "出口指南"
     },
-    "byline": "By {author}",
-    "published": "Published",
-    "minutes": "{count} min read",
-    "empty": "No articles in this category yet.",
-    "backToNews": "All news",
-    "related": "More articles",
-    "share": "Share",
-    "pendingBanner": "Preview — this article is pending company approval and is hidden in production."
+    "byline": "作者：{author}",
+    "published": "发布日期",
+    "minutes": "阅读约需 {count} 分钟",
+    "empty": "该分类下暂无文章。",
+    "backToNews": "全部新闻",
+    "related": "更多文章",
+    "share": "分享",
+    "pendingBanner": "预览——本文正在等待公司审核，正式网站上不会显示。"
   },
   "contact": {
-    "metaTitle": "Contact",
-    "metaDescription": "Contact GSAUTO's export team in Guangzhou by WhatsApp, phone or email, or send an inquiry online.",
-    "eyebrow": "Contact",
-    "title": "Talk to our export team.",
-    "lead": "Tell us which vehicles you need, the quantity and the destination country, and our export team will get back to you.",
-    "detailsTitle": "Contact details",
-    "address": "Address",
-    "hours": "Business hours",
-    "hoursValue": "Monday – Saturday, 9:00 – 18:00",
-    "timezone": "China Standard Time (UTC+8)",
-    "whatsappNote": "Fastest for international buyers",
-    "visitTitle": "Visiting",
-    "visitBody": "Please arrange visits to our office and vehicle yard in advance.",
-    "formTitle": "Send an inquiry",
-    "formLead": "Fields marked * are required."
+    "metaTitle": "联系我们",
+    "metaDescription": "通过 WhatsApp、电话或邮件联系 GSAUTO 广州出口团队，或在线提交询价。",
+    "eyebrow": "联系我们",
+    "title": "与我们的出口团队沟通。",
+    "lead": "告诉我们您需要的车型、数量和目的地国家，我们的出口团队会尽快回复您。",
+    "detailsTitle": "联系方式",
+    "address": "地址",
+    "hours": "营业时间",
+    "hoursValue": "周一至周六 9:00–18:00",
+    "timezone": "中国标准时间（UTC+8）",
+    "whatsappNote": "海外买家最快捷的联系方式",
+    "visitTitle": "来访",
+    "visitBody": "参观我们的办公室和车辆堆场请提前预约。",
+    "formTitle": "提交询价",
+    "formLead": "标有 * 的为必填项。"
   },
   "form": {
-    "name": "Full name",
-    "company": "Company",
-    "email": "Email",
-    "phone": "Phone / WhatsApp",
-    "country": "Destination country",
-    "vehicle": "Vehicle of interest",
-    "vehiclePlaceholder": "e.g. BYD Song PLUS DM-i",
-    "quantity": "Quantity",
-    "inquiryType": "Inquiry type",
+    "name": "姓名",
+    "company": "公司",
+    "email": "邮箱",
+    "phone": "电话 / WhatsApp",
+    "country": "目的地国家",
+    "vehicle": "意向车型",
+    "vehiclePlaceholder": "例如 BYD Song PLUS DM-i",
+    "quantity": "数量",
+    "inquiryType": "询价类型",
     "types": {
-      "vehicle": "Vehicle purchase",
-      "services": "Export services only",
-      "partnership": "Dealer / partnership",
-      "other": "Other"
+      "vehicle": "购买车辆",
+      "services": "仅需出口服务",
+      "partnership": "经销商 / 合作",
+      "other": "其他"
     },
-    "message": "Message",
-    "messagePlaceholder": "Models, specifications, colours, delivery terms, timeline…",
-    "consent": "I agree that GSAUTO may use these details to respond to my inquiry, as described in the privacy notice.",
-    "privacyLink": "privacy notice",
-    "submit": "Send inquiry",
-    "submitting": "Sending…",
-    "selectedVehicle": "Selected vehicle",
-    "removeVehicle": "Remove",
-    "honeypot": "Leave this field empty",
+    "message": "留言",
+    "messagePlaceholder": "车型、配置、颜色、交货条款、时间安排……",
+    "consent": "我同意 GSAUTO 按照隐私声明所述，使用这些信息回复我的询价。",
+    "privacyLink": "隐私声明",
+    "submit": "发送询价",
+    "submitting": "发送中……",
+    "selectedVehicle": "已选车型",
+    "removeVehicle": "移除",
+    "honeypot": "请勿填写此栏",
     "errors": {
-      "required": "This field is required.",
-      "email": "Enter a valid email address.",
-      "tooLong": "Please shorten this entry.",
-      "tooShort": "Please add a little more detail.",
-      "quantity": "Enter a number between 1 and 10,000.",
-      "consent": "Please accept the privacy notice to continue.",
-      "contactMethod": "Enter an email address or a phone number.",
-      "summary": "Please correct the highlighted fields."
+      "required": "此项为必填项。",
+      "email": "请输入有效的邮箱地址。",
+      "tooLong": "内容过长，请精简。",
+      "tooShort": "请补充更多细节。",
+      "quantity": "请输入 1 至 10,000 之间的数字。",
+      "consent": "请同意隐私声明后继续。",
+      "contactMethod": "请填写邮箱地址或电话号码。",
+      "summary": "请更正标出的字段。"
     },
     "success": {
-      "title": "Thank you — your inquiry has been sent.",
-      "body": "Our export team will get back to you during business hours (Mon–Sat, 9:00–18:00 China time). Your reference is {reference}.",
-      "another": "Send another inquiry",
-      "label": "Inquiry sent"
+      "title": "谢谢，您的询价已发送。",
+      "body": "我们的出口团队将在工作时间（周一至周六 9:00–18:00，中国时间）回复您。您的参考编号是 {reference}。",
+      "another": "再次发送询价",
+      "label": "询价已发送"
     },
     "failure": {
-      "unavailable": "Online inquiries are temporarily unavailable. Please contact us directly by email or WhatsApp — we reply just as quickly.",
-      "rateLimited": "Too many submissions in a short time. Please wait a few minutes and try again, or contact us directly.",
-      "invalid": "Some fields need attention. Please check the form and try again.",
-      "generic": "Your inquiry could not be sent. Please try again, or contact us directly by email or WhatsApp."
+      "unavailable": "在线询价暂时无法使用。请直接通过邮件或 WhatsApp 联系我们——回复同样迅速。",
+      "rateLimited": "短时间内提交次数过多。请等待几分钟后重试，或直接联系我们。",
+      "invalid": "部分字段需要修改。请检查表单后重试。",
+      "generic": "您的询价未能发送。请重试，或直接通过邮件或 WhatsApp 联系我们。"
     },
-    "interestedIn": "I am interested in {vehicle}."
+    "interestedIn": "我对 {vehicle} 感兴趣。"
   },
   "footer": {
-    "tagline": "Full-chain automobile export services from Guangzhou, China.",
-    "explore": "Explore",
-    "company": "Company",
-    "contact": "Contact",
-    "legal": "Legal",
-    "privacy": "Privacy notice",
-    "imageCredits": "Image credits",
-    "sitemap": "Sitemap",
-    "rights": "© {year} {company}. All rights reserved.",
-    "bodyTypes": "Body types"
+    "tagline": "来自中国广州的汽车出口全链条服务。",
+    "explore": "浏览",
+    "company": "公司",
+    "contact": "联系方式",
+    "legal": "法律信息",
+    "privacy": "隐私声明",
+    "imageCredits": "图片版权",
+    "sitemap": "网站地图",
+    "rights": "© {year} {company}。保留所有权利。",
+    "bodyTypes": "车身类型"
   },
   "privacy": {
-    "metaTitle": "Privacy notice",
-    "metaDescription": "How GSAUTO handles personal information submitted through this website.",
-    "title": "Privacy notice",
-    "updated": "Last updated: {date}",
-    "draftNotice": "Draft — to be reviewed by the company's legal counsel before publication.",
+    "metaTitle": "隐私声明",
+    "metaDescription": "GSAUTO 如何处理通过本网站提交的个人信息。",
+    "title": "隐私声明",
+    "updated": "最后更新：{date}",
+    "draftNotice": "草稿——发布前需经公司法律顾问审核。",
     "sections": {
       "who": {
-        "title": "Who we are",
-        "body": "This website is operated by Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. (\"GSAUTO\", \"we\"), No. 111, Dayuan North Road, Baiyun District, Guangzhou, Guangdong, China."
+        "title": "我们是谁",
+        "body": "本网站由 Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd.（“GSAUTO”或“我们”）运营，地址：中国广东省广州市白云区大源北路111号。"
       },
       "what": {
-        "title": "What we collect",
-        "body": "When you send an inquiry we collect the details you enter: your name, company, email address, phone or WhatsApp number, destination country, the vehicles and quantities you ask about and your message. Our hosting provider also processes technical data such as IP addresses in server logs for security purposes."
+        "title": "我们收集哪些信息",
+        "body": "当您提交询价时，我们会收集您填写的信息：姓名、公司、邮箱地址、电话或 WhatsApp 号码、目的地国家、您咨询的车型和数量以及您的留言。出于安全目的，我们的托管服务商还会在服务器日志中处理 IP 地址等技术数据。"
       },
       "why": {
-        "title": "Why we use it",
-        "body": "We use your details only to answer your inquiry, prepare quotations and follow up on a potential order. We do not sell your information and do not use it for unrelated marketing without your consent."
+        "title": "我们为何使用这些信息",
+        "body": "我们仅将您的信息用于回复询价、准备报价和跟进潜在订单。我们不会出售您的信息，未经您同意也不会将其用于无关的营销活动。"
       },
       "where": {
-        "title": "Where it is processed",
-        "body": "Inquiries are delivered to our team by email and may be processed by our email and hosting providers, which can be located outside your country."
+        "title": "信息在何处处理",
+        "body": "询价通过电子邮件发送给我们的团队，并可能由我们的邮件和托管服务商处理，这些服务商可能位于您所在国家以外。"
       },
       "retention": {
-        "title": "How long we keep it",
-        "body": "We keep inquiry records for as long as needed to handle your request and any resulting business relationship, and as required by applicable law."
+        "title": "信息保存多久",
+        "body": "我们会在处理您的请求及由此产生的业务关系所需的期限内，并按照适用法律的要求，保存询价记录。"
       },
       "rights": {
-        "title": "Your choices",
-        "body": "You can ask us to access, correct or delete your information at any time by writing to {email}."
+        "title": "您的选择",
+        "body": "您可以随时发送邮件至 {email}，要求查阅、更正或删除您的信息。"
       },
       "cookies": {
-        "title": "Cookies",
-        "body": "This website does not use advertising or analytics cookies. It may store your language preference so the site opens in the language you chose."
+        "title": "Cookie",
+        "body": "本网站不使用广告或分析类 Cookie。网站可能会保存您的语言偏好，以便下次以您选择的语言打开。"
       }
     }
   },
   "credits": {
-    "metaTitle": "Image credits",
-    "metaDescription": "Attribution for photographs used on the GSAUTO website.",
-    "title": "Image credits",
-    "lead": "Until official GSAUTO photography is available, some pages use freely licensed photographs from Wikimedia Commons. We thank the photographers listed below.",
+    "metaTitle": "图片版权",
+    "metaDescription": "GSAUTO 网站所用照片的署名信息。",
+    "title": "图片版权",
+    "lead": "在 GSAUTO 官方照片提供之前，部分页面使用来自 Wikimedia Commons 的自由授权照片。感谢以下摄影师。",
     "columns": {
-      "image": "Image",
-      "author": "Author",
-      "license": "Licence",
-      "source": "Source"
+      "image": "图片",
+      "author": "作者",
+      "license": "授权协议",
+      "source": "来源"
     },
-    "viewSource": "View original",
+    "viewSource": "查看原图",
     "kind": {
-      "representative": "Representative photograph of this model",
-      "official": "Official GSAUTO photograph"
+      "representative": "本车型示意照片",
+      "official": "GSAUTO 官方照片"
     },
     "officialCredit": "GSAUTO",
-    "creditPending": "Licence details pending"
+    "creditPending": "授权信息待补充"
   },
   "notFound": {
-    "title": "Page not found",
-    "body": "The page you are looking for may have moved since we launched our new website.",
-    "home": "Go to the homepage",
-    "catalog": "Browse vehicles"
+    "title": "页面未找到",
+    "body": "自新网站上线以来，您要找的页面可能已经移动。",
+    "home": "返回首页",
+    "catalog": "浏览车型"
   },
   "error": {
-    "title": "Something went wrong",
-    "body": "Please try again. If the problem continues, contact us directly.",
-    "retry": "Try again"
+    "title": "出现错误",
+    "body": "请重试。如果问题仍然存在，请直接联系我们。",
+    "retry": "重试"
+  },
+  "specText": {
+    "Vehicle information": "车辆信息",
+    "Brand": "品牌",
+    "Model": "车型",
+    "Body type": "车身类型",
+    "Powertrain": "动力类型",
+    "Sedan": "轿车",
+    "Hatchback": "两厢车",
+    "SUV": "SUV",
+    "Battery electric": "纯电动",
+    "Gasoline": "汽油"
   }
 }

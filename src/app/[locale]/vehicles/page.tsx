@@ -44,7 +44,7 @@ export default async function CatalogPage({
           <label className="grid gap-2 text-sm font-medium">
             {t("bodyType")}
             <select name="type" defaultValue={query.type[0] ?? ""} className="h-11 border border-porcelain-300 px-3">
-              <option value="">All</option>
+              <option value="">{t("all")}</option>
               {["sedan","suv","mpv","van","pickup","hatchback","sports"].map((x) => <option key={x} value={x}>{base(x)}</option>)}
             </select>
           </label>

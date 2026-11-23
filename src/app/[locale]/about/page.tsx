@@ -3,6 +3,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import type { Locale } from "@/i18n/locales";
 import { company } from "@/content/company";
 import { pageMetadata } from "@/lib/seo";
+import { formatNumber } from "@/lib/utils";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
@@ -32,8 +33,8 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           <p className="label-mono text-steel-500">{t("figuresTitle")}</p>
           <div className="mt-6 grid grid-cols-2 gap-px bg-porcelain-300">
             {[
-              [company.figures.monthlyExportVolume, t("figures.monthly")],
-              [company.figures.parkingAreaSqm.toLocaleString(), t("figures.yard")],
+              [formatNumber(locale, company.figures.monthlyExportVolume), t("figures.monthly")],
+              [formatNumber(locale, company.figures.parkingAreaSqm), t("figures.yard")],
               [company.figures.plateServiceStations, t("figures.stations")],
               [company.figures.branchCount, t("figures.branches")],
             ].map(([value, label]) => (

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import { archivo, plexArabic, plexMono } from "@/app/fonts";
+import { archivo, plexArabic, plexMono, plexSans } from "@/app/fonts";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { ContactDock } from "@/components/layout/ContactDock";
 import { Footer } from "@/components/layout/Footer";
@@ -52,7 +52,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html
       lang={meta.hreflang}
       dir={meta.dir}
-      className={cn(archivo.variable, plexMono.variable, locale === "ar" && plexArabic.variable)}
+      className={cn(archivo.variable, plexMono.variable, locale === "ar" && plexArabic.variable, locale === "ru" && plexSans.variable)}
     >
       <body className="flex min-h-dvh flex-col">
         <a

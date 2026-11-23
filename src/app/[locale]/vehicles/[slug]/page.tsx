@@ -34,13 +34,17 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   const av = await getTranslations({ locale, namespace: "availability" });
   const bt = await getTranslations({ locale, namespace: "bodyTypes" });
   const pt = await getTranslations({ locale, namespace: "powertrains" });
+  const nav = await getTranslations({ locale, namespace: "nav" });
+  // Spec tables are stored in English; translate the labels and values we know.
+  const st = await getTranslations({ locale, namespace: "specText" });
+  const spec = (text: string) => (st.has(text) ? st(text) : text);
   const related = getRelatedVehicles(vehicle);
   const title = `${vehicle.brand} ${vehicle.model}${vehicle.variant ? ` ${vehicle.variant}` : ""}`;
   return (
     <div className="bg-porcelain-100">
       <JsonLd data={breadcrumbJsonLd(locale, [
-        { name: "Home", path: "/" },
-        { name: "Vehicles", path: "/vehicles" },
+        { name: nav("home"), path: "/" },
+        { name: nav("vehicles"), path: "/vehicles" },
         { name: title, path: `/vehicles/${slug}` },
       ])} />
       <div className="container-site py-10">
@@ -69,8 +73,8 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
             <div className="mt-6 grid gap-5 md:grid-cols-2">
               {vehicle.specGroups.map((group) => (
                 <div key={group.title} className="border border-porcelain-300 bg-white p-6">
-                  <h3 className="font-semibold">{group.title}</h3>
-                  <dl className="mt-4 divide-y divide-porcelain-300">{group.items.map((item) => <Spec key={item.label} label={item.label} value={item.value} />)}</dl>
+                  <h3 className="font-semibold">{spec(group.title)}</h3>
+                  <dl className="mt-4 divide-y divide-porcelain-300">{group.items.map((item) => <Spec key={item.label} label={spec(item.label)} value={spec(item.value)} />)}</dl>
                 </div>
               ))}
             </div>

@@ -7,6 +7,8 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
 import { pageMetadata } from "@/lib/seo";
 import { getBodyTypeCounts, getFeaturedVehicles } from "@/lib/vehicles";
+import { company } from "@/content/company";
+import { formatNumber } from "@/lib/utils";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
@@ -42,9 +44,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
 
       <section className="border-b border-porcelain-300 bg-white">
         <div className="container-site grid divide-y divide-porcelain-300 py-8 md:grid-cols-4 md:divide-x md:divide-y-0">
-          <Fact value="1,000+" label={t("facts.monthly")} />
-          <Fact value="5,000" label={t("facts.yard")} />
-          <Fact value="5" label={t("facts.branches")} />
+          <Fact value={`${formatNumber(locale, company.figures.monthlyExportVolume)}+`} label={t("facts.monthly")} />
+          <Fact value={formatNumber(locale, company.figures.parkingAreaSqm)} label={t("facts.yard")} />
+          <Fact value={formatNumber(locale, company.figures.branchCount)} label={t("facts.branches")} />
           <Fact value="1" label={t("facts.chain")} />
         </div>
       </section>

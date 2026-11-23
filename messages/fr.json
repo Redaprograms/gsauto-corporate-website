@@ -2,638 +2,650 @@
   "meta": {
     "siteName": "GSAUTO",
     "titleTemplate": "%s · GSAUTO",
-    "defaultTitle": "GSAUTO — Vehicle Sourcing & Export from China",
-    "defaultDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. sources new-energy and conventional vehicles from Chinese manufacturers and handles the full export chain — financing, preparation, customs and international shipping.",
-    "ogAlt": "GSAUTO — vehicle sourcing and export from Guangzhou, China"
+    "defaultTitle": "GSAUTO — Approvisionnement et exportation de véhicules depuis la Chine",
+    "defaultDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. s’approvisionne en véhicules électrifiés et thermiques auprès des constructeurs chinois et gère toute la chaîne d’exportation : financement, préparation, douane et transport international.",
+    "ogAlt": "GSAUTO — approvisionnement et exportation de véhicules depuis Canton (Guangzhou), Chine"
   },
   "nav": {
-    "home": "Home",
-    "vehicles": "Vehicles",
+    "home": "Accueil",
+    "vehicles": "Véhicules",
     "services": "Services",
-    "global": "Global",
-    "about": "About",
-    "news": "News",
+    "global": "International",
+    "about": "À propos",
+    "news": "Actualités",
     "contact": "Contact",
-    "requestQuote": "Request a quote",
+    "requestQuote": "Demander un devis",
     "menu": "Menu",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "primary": "Primary",
-    "footer": "Footer",
-    "skipToContent": "Skip to main content",
-    "breadcrumb": "Breadcrumb",
-    "language": "Language",
-    "changeLanguage": "Change language",
-    "currentLanguage": "Current language: {language}",
-    "translationDraft": "Draft translation",
-    "backToTop": "Back to top"
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "primary": "Navigation principale",
+    "footer": "Pied de page",
+    "skipToContent": "Aller au contenu principal",
+    "breadcrumb": "Fil d’Ariane",
+    "language": "Langue",
+    "changeLanguage": "Changer de langue",
+    "currentLanguage": "Langue actuelle : {language}",
+    "translationDraft": "Traduction provisoire",
+    "backToTop": "Retour en haut"
   },
   "topbar": {
-    "hours": "Mon–Sat, 9:00–18:00 (UTC+8)",
+    "hours": "Lun–sam, 9 h–18 h (UTC+8)",
     "whatsapp": "WhatsApp",
-    "phone": "Phone",
-    "email": "Email"
+    "phone": "Téléphone",
+    "email": "E-mail"
   },
   "common": {
-    "viewAll": "View all",
-    "viewDetails": "View details",
-    "learnMore": "Learn more",
-    "readMore": "Read more",
-    "readArticle": "Read article",
-    "inquire": "Send inquiry",
-    "inquireAbout": "Inquire about {vehicle}",
+    "viewAll": "Tout voir",
+    "viewDetails": "Voir les détails",
+    "learnMore": "En savoir plus",
+    "readMore": "Lire la suite",
+    "readArticle": "Lire l’article",
+    "inquire": "Envoyer une demande",
+    "inquireAbout": "Se renseigner sur {vehicle}",
     "whatsapp": "WhatsApp",
-    "chatOnWhatsapp": "Chat on WhatsApp",
-    "call": "Call",
-    "email": "Email",
-    "back": "Back",
-    "previous": "Previous",
-    "next": "Next",
-    "representativeImage": "Representative image",
-    "representativeImageNote": "Representative photo of this model. Exact specification, trim and colour depend on the vehicle supplied.",
-    "photoCredit": "Photo: {author} · {license}",
-    "imageCredits": "Image credits",
-    "noImage": "Photography coming soon",
-    "pendingApproval": "Pending company approval",
-    "opensInNewTab": "opens in a new tab",
-    "required": "required"
+    "chatOnWhatsapp": "Discuter sur WhatsApp",
+    "call": "Appeler",
+    "email": "E-mail",
+    "back": "Retour",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "representativeImage": "Image non contractuelle",
+    "representativeImageNote": "Photo représentative de ce modèle. La configuration, la finition et la couleur exactes dépendent du véhicule fourni.",
+    "photoCredit": "Photo : {author} · {license}",
+    "imageCredits": "Crédits photo",
+    "noImage": "Photos bientôt disponibles",
+    "pendingApproval": "En attente de validation par l’entreprise",
+    "opensInNewTab": "s’ouvre dans un nouvel onglet",
+    "required": "obligatoire"
   },
   "home": {
     "hero": {
-      "eyebrow": "Guangzhou · Automobile export supply chain",
-      "title": "Chinese vehicles, exported with one accountable partner.",
-      "lead": "GSAUTO sources new-energy and conventional vehicles from Chinese manufacturers and dealer groups, then manages the full export chain — financing, preparation, customs and shipping — for overseas dealers, importers and fleet buyers.",
-      "primaryCta": "Explore vehicles",
-      "secondaryCta": "Talk to our export team",
-      "searchLabel": "Search the vehicle catalog",
-      "searchPlaceholder": "Brand or model, e.g. BYD, Sienna, ZEEKR",
-      "searchButton": "Search",
-      "typeLabel": "Body type",
-      "anyType": "All body types",
-      "imageCredit": "Image: {author}, {license}"
+      "eyebrow": "Canton · Chaîne d’exportation automobile",
+      "title": "Des véhicules chinois exportés avec un seul partenaire responsable.",
+      "lead": "GSAUTO s’approvisionne en véhicules électrifiés et thermiques auprès des constructeurs et groupes de concessionnaires chinois, puis gère toute la chaîne d’exportation — financement, préparation, douane et transport — pour les concessionnaires, importateurs et gestionnaires de flottes à l’étranger.",
+      "primaryCta": "Découvrir les véhicules",
+      "secondaryCta": "Parler à notre équipe export",
+      "searchLabel": "Rechercher dans le catalogue",
+      "searchPlaceholder": "Marque ou modèle, p. ex. BYD, Sienna, ZEEKR",
+      "searchButton": "Rechercher",
+      "typeLabel": "Type de carrosserie",
+      "anyType": "Toutes les carrosseries",
+      "imageCredit": "Image : {author}, {license}"
     },
     "facts": {
-      "label": "Company facts",
-      "monthly": "vehicles exported per month on average¹",
-      "yard": "m² vehicle yard in Guangzhou¹",
-      "branches": "branch locations across China¹",
-      "chain": "export services under one contract",
-      "footnote": "¹ As stated by the company. Figures are reviewed periodically."
+      "label": "L’entreprise en bref",
+      "monthly": "véhicules exportés par mois en moyenne¹",
+      "yard": "m² de parc de véhicules à Canton¹",
+      "branches": "sites répartis en Chine¹",
+      "chain": "services d’exportation sous un seul contrat",
+      "footnote": "¹ Selon l’entreprise. Les chiffres sont mis à jour périodiquement."
     },
     "categories": {
-      "eyebrow": "Catalog",
-      "title": "Browse by body type",
-      "lead": "From compact city EVs to seven-seat MPVs and working pickups — every listing comes with export support from our Guangzhou team.",
-      "count": "{count, plural, =0 {No models yet} one {# model} other {# models}}"
+      "eyebrow": "Catalogue",
+      "title": "Parcourir par type de carrosserie",
+      "lead": "Des citadines électriques compactes aux monospaces sept places et aux pick-up utilitaires — chaque modèle bénéficie de l’accompagnement export de notre équipe à Canton.",
+      "count": "{count, plural, =0 {Aucun modèle pour l’instant} one {# modèle} other {# modèles}}"
     },
     "featured": {
-      "eyebrow": "Selected models",
-      "title": "Models international buyers ask for",
-      "lead": "A selection from our current catalog. Availability, trims and export documentation are confirmed per order.",
-      "cta": "View the full catalog"
+      "eyebrow": "Sélection",
+      "title": "Les modèles demandés par les acheteurs internationaux",
+      "lead": "Une sélection de notre catalogue actuel. La disponibilité, les finitions et les documents d’exportation sont confirmés à chaque commande.",
+      "cta": "Voir tout le catalogue"
     },
     "brands": {
-      "eyebrow": "Brands",
-      "title": "Brands we source",
-      "lead": "We source from Chinese manufacturers and from joint-venture and international brands built or sold in China, including commercial vehicles.",
-      "inCatalog": "{count, plural, one {# model online} other {# models online}}",
-      "onRequest": "On request"
+      "eyebrow": "Marques",
+      "title": "Les marques que nous proposons",
+      "lead": "Nous nous approvisionnons auprès des constructeurs chinois ainsi que des marques en coentreprise et internationales fabriquées ou vendues en Chine, y compris en véhicules utilitaires.",
+      "inCatalog": "{count, plural, one {# modèle en ligne} other {# modèles en ligne}}",
+      "onRequest": "Sur demande"
     },
     "intro": {
-      "eyebrow": "Who we are",
-      "title": "A full-chain service provider for automobile export trade.",
-      "body1": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. holds automobile export qualifications and provides end-to-end services to automobile export traders. We also act as a vehicle supplier, finding quality vehicle sources for overseas direct customers.",
-      "body2": "Our business covers export, inquiry, financing, procurement, licence-plate certification, warehousing, customs declaration, multimodal transport and tax refunds — handled by one team, so you only need to make a request.",
-      "philosophyLabel": "Our philosophy",
-      "philosophy": "Service first. Efficiency first.",
-      "cta": "About the company"
+      "eyebrow": "Qui sommes-nous",
+      "title": "Un prestataire de services complet pour le commerce d’exportation automobile.",
+      "body1": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. détient les agréments d’exportation automobile et fournit des services de bout en bout aux exportateurs de véhicules. Nous sommes également fournisseur de véhicules et trouvons des sources de qualité pour les clients directs à l’étranger.",
+      "body2": "Notre activité couvre l’exportation, les demandes de prix, le financement, les achats, l’immatriculation, l’entreposage, la déclaration en douane, le transport multimodal et le remboursement de taxes — le tout géré par une seule équipe : vous n’avez qu’à formuler votre demande.",
+      "philosophyLabel": "Notre philosophie",
+      "philosophy": "Le service d’abord. L’efficacité d’abord.",
+      "cta": "À propos de l’entreprise"
     },
     "chain": {
-      "eyebrow": "Export services",
-      "title": "One chain. Four stages. Every step handled.",
-      "lead": "Instead of coordinating separate suppliers for sourcing, paperwork and freight, buyers work with a single GSAUTO contact from factory gate to destination port.",
-      "cta": "See all services"
+      "eyebrow": "Services d’exportation",
+      "title": "Une chaîne. Quatre étapes. Chaque étape prise en charge.",
+      "lead": "Au lieu de coordonner plusieurs prestataires pour l’achat, les formalités et le fret, les acheteurs traitent avec un seul interlocuteur GSAUTO, de la sortie d’usine au port de destination.",
+      "cta": "Voir tous les services"
     },
     "global": {
-      "eyebrow": "Global business",
-      "title": "From Guangzhou to markets around the world.",
-      "lead": "We have supplied vehicles to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land, and we welcome inquiries from other regions.",
-      "cta": "Our global reach",
-      "origin": "Origin",
-      "destinations": "Destinations served include"
+      "eyebrow": "Activité internationale",
+      "title": "De Canton vers les marchés du monde entier.",
+      "lead": "Nous avons livré des véhicules à des clients au Moyen-Orient, en Afrique, en Asie centrale, en Europe et en Amérique latine, par voie maritime et terrestre, et nous accueillons les demandes d’autres régions.",
+      "cta": "Notre présence internationale",
+      "origin": "Origine",
+      "destinations": "Destinations desservies, notamment"
     },
     "news": {
-      "eyebrow": "News & insights",
-      "title": "From the Chinese auto export market",
-      "cta": "All news"
+      "eyebrow": "Actualités et analyses",
+      "title": "Le marché chinois de l’exportation automobile",
+      "cta": "Toutes les actualités"
     },
     "cta": {
-      "eyebrow": "Start an inquiry",
-      "title": "Tell us the models, quantities and destination. We'll handle the rest.",
-      "lead": "Our export team is available Monday to Saturday, 9:00–18:00 China time, by email, phone and WhatsApp.",
-      "primary": "Request a quote",
-      "secondary": "WhatsApp us"
+      "eyebrow": "Faire une demande",
+      "title": "Indiquez-nous les modèles, les quantités et la destination. Nous nous occupons du reste.",
+      "lead": "Notre équipe export est disponible du lundi au samedi, de 9 h à 18 h (heure de Chine), par e-mail, téléphone et WhatsApp.",
+      "primary": "Demander un devis",
+      "secondary": "Nous écrire sur WhatsApp"
     }
   },
   "bodyTypes": {
-    "sedan": "Sedan",
+    "sedan": "Berline",
     "suv": "SUV",
-    "mpv": "MPV",
-    "van": "Van",
-    "pickup": "Pickup",
-    "hatchback": "Hatchback",
-    "sports": "Sports"
+    "mpv": "Monospace",
+    "van": "Fourgon",
+    "pickup": "Pick-up",
+    "hatchback": "Compacte",
+    "sports": "Sportive"
   },
   "bodyTypesPlural": {
-    "sedan": "Sedans",
-    "suv": "SUVs",
-    "mpv": "MPVs",
-    "van": "Vans",
-    "pickup": "Pickups",
-    "hatchback": "Hatchbacks",
-    "sports": "Sports cars"
+    "sedan": "Berlines",
+    "suv": "SUV",
+    "mpv": "Monospaces",
+    "van": "Fourgons",
+    "pickup": "Pick-up",
+    "hatchback": "Compactes",
+    "sports": "Sportives"
   },
   "powertrains": {
-    "bev": "Electric",
-    "phev": "Plug-in hybrid",
-    "erev": "Extended-range electric",
-    "hev": "Hybrid",
-    "gasoline": "Gasoline",
+    "bev": "Électrique",
+    "phev": "Hybride rechargeable",
+    "erev": "Électrique à prolongateur d’autonomie",
+    "hev": "Hybride",
+    "gasoline": "Essence",
     "diesel": "Diesel"
   },
   "availability": {
-    "on-request": "Availability on request",
-    "in-stock": "In stock",
-    "pre-order": "Pre-order",
-    "unavailable": "Currently unavailable"
+    "on-request": "Disponibilité sur demande",
+    "in-stock": "En stock",
+    "pre-order": "Précommande",
+    "unavailable": "Actuellement indisponible"
   },
   "specKeys": {
     "dimensions": "Dimensions",
-    "wheelbase": "Wheelbase",
-    "seats": "Seats",
-    "range": "Range",
-    "battery": "Battery",
-    "power": "Power",
-    "torque": "Torque",
+    "wheelbase": "Empattement",
+    "seats": "Places",
+    "range": "Autonomie",
+    "battery": "Batterie",
+    "power": "Puissance",
+    "torque": "Couple",
     "acceleration": "0–100 km/h",
-    "topSpeed": "Top speed",
-    "engine": "Engine",
+    "topSpeed": "Vitesse maximale",
+    "engine": "Moteur",
     "transmission": "Transmission",
-    "drive": "Drive",
-    "fuelConsumption": "Fuel consumption",
-    "charging": "Charging",
-    "curbWeight": "Curb weight"
+    "drive": "Motricité",
+    "fuelConsumption": "Consommation",
+    "charging": "Recharge",
+    "curbWeight": "Poids à vide"
   },
   "catalog": {
-    "metaTitle": "Vehicle catalog",
-    "metaDescription": "Browse new-energy and conventional vehicles available for export from China: sedans, SUVs, MPVs, vans and pickups from BYD, Toyota, AITO, ZEEKR, XPeng and more.",
-    "eyebrow": "Vehicle catalog",
-    "title": "Vehicles for export",
-    "lead": "Search and filter our current catalog. Prices depend on specification, quantity, destination and shipping terms, so every quote is prepared individually.",
-    "searchLabel": "Search",
-    "searchPlaceholder": "Search brand or model",
-    "filters": "Filters",
-    "showFilters": "Show filters",
-    "hideFilters": "Hide filters",
-    "bodyType": "Body type",
-    "brand": "Brand",
-    "powertrain": "Powertrain",
-    "all": "All",
-    "allBrands": "All brands",
-    "sort": "Sort by",
+    "metaTitle": "Catalogue de véhicules",
+    "metaDescription": "Parcourez les véhicules électrifiés et thermiques disponibles à l’exportation depuis la Chine : berlines, SUV, monospaces, fourgons et pick-up de BYD, Toyota, AITO, ZEEKR, XPeng et d’autres marques.",
+    "eyebrow": "Catalogue de véhicules",
+    "title": "Véhicules à l’exportation",
+    "lead": "Recherchez et filtrez notre catalogue actuel. Les prix dépendent de la configuration, de la quantité, de la destination et des conditions de transport : chaque devis est donc établi individuellement.",
+    "searchLabel": "Recherche",
+    "searchPlaceholder": "Rechercher une marque ou un modèle",
+    "filters": "Filtres",
+    "showFilters": "Afficher les filtres",
+    "hideFilters": "Masquer les filtres",
+    "bodyType": "Type de carrosserie",
+    "brand": "Marque",
+    "powertrain": "Motorisation",
+    "all": "Tous",
+    "allBrands": "Toutes les marques",
+    "sort": "Trier par",
     "sortOptions": {
-      "featured": "Featured",
-      "name-asc": "Name (A–Z)",
-      "name-desc": "Name (Z–A)",
-      "brand": "Brand",
-      "newest": "Newest model year"
+      "featured": "Sélection",
+      "name-asc": "Nom (A–Z)",
+      "name-desc": "Nom (Z–A)",
+      "brand": "Marque",
+      "newest": "Millésime le plus récent"
     },
-    "results": "{count, plural, =0 {No vehicles} one {# vehicle} other {# vehicles}}",
-    "showing": "Showing {from}–{to} of {total}",
-    "clearAll": "Clear all",
-    "removeFilter": "Remove filter: {filter}",
-    "apply": "Show results",
-    "emptyTitle": "No vehicles match these filters",
-    "emptyBody": "Try removing a filter — or tell us what you are looking for. We source many models that are not listed online.",
-    "emptyCta": "Request a model",
+    "results": "{count, plural, =0 {Aucun véhicule} one {# véhicule} other {# véhicules}}",
+    "showing": "{from}–{to} sur {total}",
+    "clearAll": "Tout effacer",
+    "removeFilter": "Retirer le filtre : {filter}",
+    "apply": "Afficher les résultats",
+    "emptyTitle": "Aucun véhicule ne correspond à ces filtres",
+    "emptyBody": "Essayez de retirer un filtre — ou dites-nous ce que vous cherchez. Nous proposons de nombreux modèles qui ne figurent pas en ligne.",
+    "emptyCta": "Demander un modèle",
     "pagination": "Pagination",
     "page": "Page {page}",
-    "notListedTitle": "Looking for a model that isn't listed?",
-    "notListedBody": "Our catalog shows a selection. We source many more models from Chinese manufacturers and dealer groups — including commercial vehicles.",
-    "notListedCta": "Request a model"
+    "notListedTitle": "Vous cherchez un modèle absent du catalogue ?",
+    "notListedBody": "Notre catalogue n’en présente qu’une sélection. Nous pouvons fournir bien d’autres modèles auprès des constructeurs et groupes de concessionnaires chinois, y compris des véhicules utilitaires.",
+    "notListedCta": "Demander un modèle"
   },
   "vehicle": {
-    "overview": "Overview",
-    "keySpecs": "Key specifications",
-    "fullSpecs": "Full specifications",
-    "expandAll": "Expand all",
-    "specsSource": "Specifications are provided for reference and may vary by model year, trim and market. Final specifications are confirmed in the pro-forma invoice.",
-    "noSpecs": "Detailed specifications for this model are available on request.",
-    "bodyType": "Body type",
-    "powertrain": "Powertrain",
-    "modelYear": "Model year",
-    "launch": "Launch",
-    "seats": "Seats",
-    "availability": "Availability",
-    "reference": "Reference",
-    "gallery": "Image gallery",
-    "galleryImage": "Image {index} of {total}",
-    "showImage": "Show image {index}",
-    "previousImage": "Previous image",
-    "nextImage": "Next image",
-    "inquiryTitle": "Interested in this model?",
-    "inquiryBody": "Send us your destination country, quantity and preferred specification. We will confirm availability, export documentation and shipping options.",
-    "whatsappMessage": "Hello GSAUTO, I'm interested in the {vehicle} (ref. {ref}). {url}",
-    "related": "Related vehicles",
-    "relatedLead": "Similar models from our catalog",
-    "backToCatalog": "Back to catalog",
-    "includedServices": "Export services available for this vehicle",
-    "includedServicesList": "Sourcing, financing, pre-shipment preparation, customs declaration, tax rebate handling and international shipping."
+    "overview": "Présentation",
+    "keySpecs": "Caractéristiques principales",
+    "fullSpecs": "Fiche technique complète",
+    "expandAll": "Tout déplier",
+    "specsSource": "Les caractéristiques sont fournies à titre indicatif et peuvent varier selon le millésime, la finition et le marché. Les caractéristiques définitives sont confirmées dans la facture pro forma.",
+    "noSpecs": "Les caractéristiques détaillées de ce modèle sont disponibles sur demande.",
+    "bodyType": "Type de carrosserie",
+    "powertrain": "Motorisation",
+    "modelYear": "Millésime",
+    "launch": "Lancement",
+    "seats": "Places",
+    "availability": "Disponibilité",
+    "reference": "Référence",
+    "gallery": "Galerie d’images",
+    "galleryImage": "Image {index} sur {total}",
+    "showImage": "Afficher l’image {index}",
+    "previousImage": "Image précédente",
+    "nextImage": "Image suivante",
+    "inquiryTitle": "Ce modèle vous intéresse ?",
+    "inquiryBody": "Indiquez-nous le pays de destination, la quantité et la configuration souhaitée. Nous confirmerons la disponibilité, les documents d’exportation et les options de transport.",
+    "whatsappMessage": "Bonjour GSAUTO, je suis intéressé(e) par le modèle {vehicle} (réf. {ref}). {url}",
+    "related": "Véhicules similaires",
+    "relatedLead": "Modèles comparables de notre catalogue",
+    "backToCatalog": "Retour au catalogue",
+    "includedServices": "Services d’exportation disponibles pour ce véhicule",
+    "includedServicesList": "Approvisionnement, financement, préparation avant expédition, déclaration en douane, gestion du remboursement de taxes et transport international."
   },
   "services": {
-    "metaTitle": "Export & supply-chain services",
-    "metaDescription": "Vehicle sourcing, advance purchasing, registration and preparation, warehousing, customs declaration, tax rebates, international shipping, customs clearance, transshipment and overseas warehousing.",
+    "metaTitle": "Services d’exportation et de chaîne logistique",
+    "metaDescription": "Approvisionnement en véhicules, achat avec préfinancement, immatriculation et préparation, entreposage, déclaration en douane, remboursement de taxes, transport international, dédouanement, transbordement et entreposage à l’étranger.",
     "eyebrow": "Services",
-    "title": "The full automobile export chain, managed end to end.",
-    "lead": "Exporting vehicles from China involves manufacturers, dealers, registration offices, warehouses, customs, freight forwarders and carriers. We coordinate all of them — so you deal with one partner and one set of documents.",
-    "stageLabel": "Stage {number}",
+    "title": "Toute la chaîne d’exportation automobile, gérée de bout en bout.",
+    "lead": "Exporter des véhicules depuis la Chine implique constructeurs, concessionnaires, services d’immatriculation, entrepôts, douanes, transitaires et transporteurs. Nous coordonnons l’ensemble — vous traitez avec un seul partenaire et un seul jeu de documents.",
+    "stageLabel": "Étape {number}",
     "stages": {
       "source": {
-        "title": "Source",
-        "summary": "Find the right vehicles and fund the purchase."
+        "title": "Approvisionner",
+        "summary": "Trouver les bons véhicules et financer l’achat."
       },
       "prepare": {
-        "title": "Prepare",
-        "summary": "Get vehicles ready and documented for export."
+        "title": "Préparer",
+        "summary": "Préparer les véhicules et les documents pour l’exportation."
       },
       "export": {
-        "title": "Export",
-        "summary": "Move vehicles to the port or border and clear export formalities."
+        "title": "Exporter",
+        "summary": "Acheminer les véhicules jusqu’au port ou à la frontière et accomplir les formalités d’exportation."
       },
       "deliver": {
-        "title": "Deliver",
-        "summary": "Ship internationally and hand over at destination."
+        "title": "Livrer",
+        "summary": "Expédier à l’international et remettre les véhicules à destination."
       }
     },
     "items": {
       "sourcing": {
-        "title": "Vehicle sourcing",
-        "body": "Procurement from Chinese manufacturers and dealer groups, covering new-energy and conventional vehicles, by model, specification and quantity."
+        "title": "Approvisionnement en véhicules",
+        "body": "Achat auprès des constructeurs et groupes de concessionnaires chinois, en véhicules électrifiés et thermiques, selon le modèle, la configuration et la quantité."
       },
       "financing": {
-        "title": "Financing & advance purchasing",
-        "body": "Advance-capital procurement, so vehicles can be secured before your full payment is completed. Terms are agreed per order."
+        "title": "Financement et préfinancement des achats",
+        "body": "Achat sur fonds avancés, pour réserver les véhicules avant le paiement intégral. Les conditions sont convenues à chaque commande."
       },
       "transfer": {
-        "title": "Registration & pre-shipment transfer",
-        "body": "Licence-plate certification and pre-shipment ownership transfer through our own plate service stations, where the export route requires it."
+        "title": "Immatriculation et transfert avant expédition",
+        "body": "Certification des plaques et transfert de propriété avant expédition, via nos propres stations d’immatriculation, lorsque l’itinéraire d’exportation l’exige."
       },
       "deregistration": {
-        "title": "Deregistration for export",
-        "body": "Handling of domestic deregistration formalities for vehicles that must be deregistered before they can be exported."
+        "title": "Radiation pour l’exportation",
+        "body": "Prise en charge des formalités de radiation pour les véhicules qui doivent être radiés avant de pouvoir être exportés."
       },
       "warehousing": {
-        "title": "Warehousing",
-        "body": "Secure storage at our vehicle yard in Guangzhou while vehicles are consolidated, inspected and documented."
+        "title": "Entreposage",
+        "body": "Stockage sécurisé dans notre parc de véhicules à Canton pendant le regroupement, l’inspection et la constitution des dossiers."
       },
       "domestic-logistics": {
-        "title": "Domestic logistics",
-        "body": "Transport from the dealer or factory to the port of loading or the land border crossing."
+        "title": "Logistique en Chine",
+        "body": "Transport depuis le concessionnaire ou l’usine jusqu’au port de chargement ou au poste-frontière terrestre."
       },
       "customs-declaration": {
-        "title": "Customs declaration",
-        "body": "Preparation and filing of export customs declarations and supporting documents."
+        "title": "Déclaration en douane",
+        "body": "Préparation et dépôt des déclarations d’exportation et des pièces justificatives."
       },
       "tax-rebate": {
-        "title": "Export tax rebate",
-        "body": "Assistance with export tax rebate procedures, coordinated with the declaration paperwork."
+        "title": "Remboursement de taxes à l’export",
+        "body": "Assistance pour les démarches de remboursement de taxes à l’exportation, en coordination avec les documents de déclaration."
       },
       "shipping": {
-        "title": "International shipping",
-        "body": "Ro-ro, container and multimodal (sea, rail and road) transport, quoted per model, volume and destination."
+        "title": "Transport international",
+        "body": "Transport roulier, en conteneur et multimodal (mer, rail et route), chiffré selon le modèle, le volume et la destination."
       },
       "clearance": {
-        "title": "Customs clearance",
-        "body": "Coordination of import clearance at destination together with your local broker. Duties and import taxes are payable by the buyer."
+        "title": "Dédouanement",
+        "body": "Coordination du dédouanement à l’importation à destination, avec votre commissionnaire en douane local. Les droits et taxes d’importation sont à la charge de l’acheteur."
       },
       "transshipment": {
-        "title": "Transshipment",
-        "body": "Routing through transshipment hubs where there is no direct service to your destination."
+        "title": "Transbordement",
+        "body": "Acheminement via des plateformes de transbordement lorsqu’il n’existe pas de service direct vers votre destination."
       },
       "overseas-warehousing": {
-        "title": "Overseas warehousing",
-        "body": "Storage options near the destination market to support staged deliveries."
+        "title": "Entreposage à l’étranger",
+        "body": "Solutions de stockage à proximité du marché de destination pour des livraisons échelonnées."
       }
     },
-    "businessTitle": "Our lines of business",
+    "businessTitle": "Nos domaines d’activité",
     "business": {
-      "trade": "Automobile import and export trade",
-      "logistics": "General cargo international logistics",
-      "capital": "Advance capital procurement",
-      "warehousing": "Warehousing"
+      "trade": "Import-export automobile",
+      "logistics": "Logistique internationale de marchandises générales",
+      "capital": "Achats sur fonds avancés",
+      "warehousing": "Entreposage"
     },
-    "shippingTitle": "Shipping, payment and customs",
+    "shippingTitle": "Transport, paiement et douane",
     "shipping": {
-      "leadTimeTitle": "Delivery time",
-      "leadTime": "Delivery time depends on whether the model is in stock or must be ordered from the manufacturer. Our team confirms the timeline for each order.",
-      "costTitle": "Shipping cost",
-      "cost": "Freight is calculated from the actual models, volume and destination. Ask our team for a quotation.",
-      "dutiesTitle": "Duties and import taxes",
-      "duties": "Buyers may be required to pay customs duties and import charges in their country. Please check your local regulations before ordering; our staff can help with questions.",
-      "paymentTitle": "Payment terms",
-      "payment": "Flexible payment methods are available. Terms are agreed with each customer before the order is confirmed."
+      "leadTimeTitle": "Délai de livraison",
+      "leadTime": "Le délai dépend de la disponibilité du modèle en stock ou de la nécessité de le commander auprès du constructeur. Notre équipe confirme le calendrier de chaque commande.",
+      "costTitle": "Frais de transport",
+      "cost": "Le fret est calculé selon les modèles, le volume et la destination. Demandez un devis à notre équipe.",
+      "dutiesTitle": "Droits et taxes d’importation",
+      "duties": "Les acheteurs peuvent devoir payer des droits de douane et des frais d’importation dans leur pays. Veuillez vérifier la réglementation locale avant de commander ; notre équipe peut répondre à vos questions.",
+      "paymentTitle": "Conditions de paiement",
+      "payment": "Des modes de paiement flexibles sont proposés. Les conditions sont convenues avec chaque client avant la confirmation de la commande."
     },
-    "ctaTitle": "Need only part of the chain?",
-    "ctaBody": "Every service is available on its own — for example, shipping and customs for vehicles you have already purchased.",
-    "ctaButton": "Discuss your requirements"
+    "ctaTitle": "Besoin d’une partie seulement de la chaîne ?",
+    "ctaBody": "Chaque service est disponible séparément — par exemple le transport et la douane pour des véhicules que vous avez déjà achetés.",
+    "ctaButton": "Parler de votre projet"
   },
   "about": {
-    "metaTitle": "About us",
-    "metaDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. — a full-chain service provider for automobile export trade, based in Baiyun District, Guangzhou.",
-    "eyebrow": "About GSAUTO",
-    "title": "Built around one idea: make vehicle export simple for the buyer.",
-    "lead": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. is a service provider with automobile export qualifications, offering the full chain of services to automobile export traders and sourcing quality vehicles for overseas direct customers.",
-    "profileTitle": "Company profile",
-    "profile1": "Our business scope covers automobile export, inquiry, financing, procurement, licence-plate certification, warehousing, customs declaration, multimodal transportation and tax refunds.",
-    "profile2": "We maintain close relationships with domestic automobile manufacturers and dealer groups, giving us reliable procurement channels. With sufficient working capital, a large vehicle yard, our own licence-plate service stations and stable logistics partners, we can act on a request immediately.",
-    "figuresTitle": "In figures",
-    "figuresNote": "Figures as stated by the company.",
+    "metaTitle": "À propos",
+    "metaDescription": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. — prestataire de services complet pour le commerce d’exportation automobile, basé dans le district de Baiyun, à Canton.",
+    "eyebrow": "À propos de GSAUTO",
+    "title": "Une seule idée directrice : simplifier l’exportation de véhicules pour l’acheteur.",
+    "lead": "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. est un prestataire agréé pour l’exportation automobile. Il offre une gamme complète de services aux exportateurs de véhicules et fournit des véhicules de qualité aux clients directs à l’étranger.",
+    "profileTitle": "Présentation de l’entreprise",
+    "profile1": "Notre activité couvre l’exportation automobile, les demandes de prix, le financement, les achats, l’immatriculation, l’entreposage, la déclaration en douane, le transport multimodal et le remboursement de taxes.",
+    "profile2": "Nous entretenons des relations étroites avec les constructeurs et groupes de concessionnaires chinois, ce qui nous assure des canaux d’approvisionnement fiables. Grâce à une trésorerie solide, à un grand parc de véhicules, à nos propres stations d’immatriculation et à des partenaires logistiques stables, nous pouvons donner suite immédiatement à une demande.",
+    "figuresTitle": "En chiffres",
+    "figuresNote": "Chiffres communiqués par l’entreprise.",
     "figures": {
-      "monthly": "vehicles exported per month on average, from major Chinese manufacturers",
-      "yard": "square metres of vehicle yard",
-      "stations": "licence-plate service stations",
-      "branches": "branch locations"
+      "monthly": "véhicules exportés par mois en moyenne, issus des principaux constructeurs chinois",
+      "yard": "mètres carrés de parc de véhicules",
+      "stations": "stations d’immatriculation",
+      "branches": "sites"
     },
-    "philosophyTitle": "Business philosophy",
-    "philosophy": "Service first. Efficiency first.",
+    "philosophyTitle": "Philosophie",
+    "philosophy": "Le service d’abord. L’efficacité d’abord.",
     "visionTitle": "Vision",
-    "vision": "To be the largest full-chain automobile export service provider in Guangzhou.",
+    "vision": "Devenir le premier prestataire de services d’exportation automobile intégrés à Canton.",
     "missionTitle": "Mission",
     "mission": {
-      "1": "Build a professional, comprehensive service platform for the automotive supply chain.",
-      "2": "Quality service, flexible models of cooperation, rigorous monitoring.",
-      "3": "Do everything possible to serve customers and help businesses grow."
+      "1": "Construire une plateforme de services professionnelle et complète pour la chaîne d’approvisionnement automobile.",
+      "2": "Un service de qualité, des formes de coopération flexibles, un suivi rigoureux.",
+      "3": "Tout mettre en œuvre pour servir nos clients et contribuer à la croissance des entreprises."
     },
-    "strengthsTitle": "Why buyers work with us",
+    "strengthsTitle": "Pourquoi les acheteurs nous font confiance",
     "strengths": {
       "channels": {
-        "title": "Procurement channels",
-        "body": "Relationships with domestic manufacturers and dealer groups give access to a broad range of brands and models."
+        "title": "Canaux d’approvisionnement",
+        "body": "Nos relations avec les constructeurs et groupes de concessionnaires chinois donnent accès à un large éventail de marques et de modèles."
       },
       "capital": {
-        "title": "Working capital",
-        "body": "Advance-capital procurement lets us secure vehicles quickly when the market moves."
+        "title": "Trésorerie",
+        "body": "L’achat sur fonds avancés nous permet de réserver rapidement des véhicules lorsque le marché évolue."
       },
       "infrastructure": {
-        "title": "Own infrastructure",
-        "body": "A large vehicle yard and our own licence-plate service stations keep preparation under our control."
+        "title": "Infrastructures propres",
+        "body": "Un grand parc de véhicules et nos propres stations d’immatriculation nous permettent de maîtriser la préparation."
       },
       "network": {
-        "title": "Branch network",
-        "body": "Branches in Guangzhou, Foshan, Taiyuan, Khorgos and Kashi support both sea routes and overland routes to Central Asia."
+        "title": "Réseau de sites",
+        "body": "Nos sites de Canton, Foshan, Taiyuan, Khorgos et Kashgar desservent à la fois les routes maritimes et les routes terrestres vers l’Asie centrale."
       }
     },
-    "branchesTitle": "Branch locations",
-    "branchesLead": "Our branches provide low-cost, efficient export services suited to different customer needs.",
+    "branchesTitle": "Nos sites",
+    "branchesLead": "Nos sites offrent des services d’exportation efficaces et économiques, adaptés aux besoins de chaque client.",
     "branches": {
-      "guangzhou": "Guangzhou (Baiyun)",
-      "guangzhouNote": "Headquarters",
+      "guangzhou": "Canton (Baiyun)",
+      "guangzhouNote": "Siège",
       "foshan": "Foshan",
-      "foshanNote": "Guangdong Province",
+      "foshanNote": "Province du Guangdong",
       "taiyuan": "Taiyuan",
-      "taiyuanNote": "Shanxi Province",
+      "taiyuanNote": "Province du Shanxi",
       "khorgos": "Khorgos",
-      "khorgosNote": "Xinjiang · land gateway to Kazakhstan",
-      "kashi": "Kashi (Kashgar)",
-      "kashiNote": "Xinjiang · gateway to Central Asia"
+      "khorgosNote": "Xinjiang · porte terrestre vers le Kazakhstan",
+      "kashi": "Kashgar (Kashi)",
+      "kashiNote": "Xinjiang · porte d’entrée de l’Asie centrale"
     },
-    "facilitiesTitle": "Facilities",
-    "facilitiesBody": "Official photography of our yard, plate service stations and offices will be added here once supplied by the company.",
-    "ctaTitle": "Visit us in Guangzhou",
-    "ctaBody": "Buyers are welcome to visit our office and vehicle yard. Please arrange your visit in advance.",
-    "ctaButton": "Arrange a visit"
+    "facilitiesTitle": "Installations",
+    "facilitiesBody": "Les photos officielles de notre parc, de nos stations d’immatriculation et de nos bureaux seront ajoutées ici dès que l’entreprise les aura fournies.",
+    "ctaTitle": "Venez nous voir à Canton",
+    "ctaBody": "Les acheteurs sont les bienvenus dans nos bureaux et sur notre parc de véhicules. Merci de prévoir votre visite à l’avance.",
+    "ctaButton": "Organiser une visite"
   },
   "global": {
-    "metaTitle": "Global business",
-    "metaDescription": "GSAUTO exports vehicles from Guangzhou to customers in the Middle East, Africa, Central Asia, Europe and Latin America, by sea and over land.",
-    "eyebrow": "Global business",
-    "title": "Export routes from China to the world.",
-    "lead": "From our base in Guangzhou and our branches at China's western land gateways, we deliver vehicles by sea and over land. The countries below are destinations we have shipped to; we welcome inquiries from every region.",
-    "boardTitle": "Destinations served",
-    "boardNote": "List of destination countries as published by the company. Not an exhaustive list.",
+    "metaTitle": "Activité internationale",
+    "metaDescription": "GSAUTO exporte des véhicules depuis Canton vers des clients au Moyen-Orient, en Afrique, en Asie centrale, en Europe et en Amérique latine, par voie maritime et terrestre.",
+    "eyebrow": "Activité internationale",
+    "title": "Des routes d’exportation de la Chine vers le monde.",
+    "lead": "Depuis notre base de Canton et nos sites aux portes terrestres de l’ouest de la Chine, nous livrons des véhicules par mer et par voie terrestre. Les pays ci-dessous sont des destinations vers lesquelles nous avons déjà expédié ; nous accueillons les demandes de toutes les régions.",
+    "boardTitle": "Destinations desservies",
+    "boardNote": "Liste des pays de destination publiée par l’entreprise. Liste non exhaustive.",
     "regions": {
-      "middleEast": "Middle East",
-      "africa": "Africa",
-      "centralAsia": "Central Asia & Caucasus",
+      "middleEast": "Moyen-Orient",
+      "africa": "Afrique",
+      "centralAsia": "Asie centrale et Caucase",
       "europe": "Europe",
-      "latinAmerica": "Latin America"
+      "latinAmerica": "Amérique latine"
     },
     "countries": {
-      "JO": "Jordan",
-      "AE": "United Arab Emirates (Dubai)",
-      "SA": "Saudi Arabia",
-      "IL": "Israel",
+      "JO": "Jordanie",
+      "AE": "Émirats arabes unis (Dubaï)",
+      "SA": "Arabie saoudite",
+      "IL": "Israël",
       "IR": "Iran",
-      "EG": "Egypt",
+      "EG": "Égypte",
       "DJ": "Djibouti",
-      "ET": "Ethiopia",
+      "ET": "Éthiopie",
       "KE": "Kenya",
       "GH": "Ghana",
-      "GM": "The Gambia",
+      "GM": "Gambie",
       "KZ": "Kazakhstan",
-      "UZ": "Uzbekistan",
-      "TJ": "Tajikistan",
-      "AM": "Armenia",
-      "BY": "Belarus (Minsk)",
-      "MK": "North Macedonia",
-      "CO": "Colombia",
+      "UZ": "Ouzbékistan",
+      "TJ": "Tadjikistan",
+      "AM": "Arménie",
+      "BY": "Biélorussie (Minsk)",
+      "MK": "Macédoine du Nord",
+      "CO": "Colombie",
       "CR": "Costa Rica"
     },
-    "routesTitle": "How vehicles travel",
+    "routesTitle": "Comment voyagent les véhicules",
     "routes": {
       "sea": {
-        "title": "By sea",
-        "body": "Ro-ro and container shipping from South China ports, with transshipment where there is no direct service."
+        "title": "Par mer",
+        "body": "Transport roulier et en conteneur depuis les ports du sud de la Chine, avec transbordement lorsqu’il n’existe pas de service direct."
       },
       "land": {
-        "title": "Over land",
-        "body": "Road and rail routes to Central Asia through western border gateways such as Khorgos, where we have a branch."
+        "title": "Par voie terrestre",
+        "body": "Routes routières et ferroviaires vers l’Asie centrale via les postes-frontières de l’ouest comme Khorgos, où nous avons un site."
       },
       "multimodal": {
         "title": "Multimodal",
-        "body": "Combinations of sea, rail and road chosen for cost and transit time, quoted per shipment."
+        "body": "Combinaisons mer, rail et route choisies selon le coût et le délai, chiffrées pour chaque expédition."
       }
     },
-    "originLabel": "Origin",
-    "originCity": "Guangzhou, China",
-    "ctaTitle": "Shipping to a country not listed?",
-    "ctaBody": "Tell us the destination and we will check routes, documentation and import requirements.",
-    "ctaButton": "Ask about your market"
+    "originLabel": "Origine",
+    "originCity": "Canton, Chine",
+    "ctaTitle": "Votre pays ne figure pas dans la liste ?",
+    "ctaBody": "Indiquez-nous la destination : nous vérifierons les itinéraires, les documents et les exigences d’importation.",
+    "ctaButton": "Parlez-nous de votre marché"
   },
   "news": {
-    "metaTitle": "News & insights",
-    "metaDescription": "Company news and Chinese automotive export market updates from GSAUTO.",
-    "eyebrow": "News & insights",
-    "title": "News & insights",
-    "lead": "Company updates and developments in the Chinese automobile export market.",
+    "metaTitle": "Actualités et analyses",
+    "metaDescription": "Actualités de GSAUTO et évolution du marché chinois de l’exportation automobile.",
+    "eyebrow": "Actualités et analyses",
+    "title": "Actualités et analyses",
+    "lead": "Les nouvelles de l’entreprise et l’évolution du marché chinois de l’exportation automobile.",
     "categories": {
-      "all": "All",
-      "company": "Company news",
-      "industry": "Industry news",
-      "guides": "Export guides"
+      "all": "Toutes",
+      "company": "Actualités de l’entreprise",
+      "industry": "Actualités du secteur",
+      "guides": "Guides de l’exportation"
     },
-    "byline": "By {author}",
-    "published": "Published",
-    "minutes": "{count} min read",
-    "empty": "No articles in this category yet.",
-    "backToNews": "All news",
-    "related": "More articles",
-    "share": "Share",
-    "pendingBanner": "Preview — this article is pending company approval and is hidden in production."
+    "byline": "Par {author}",
+    "published": "Publié le",
+    "minutes": "{count} min de lecture",
+    "empty": "Aucun article dans cette catégorie pour le moment.",
+    "backToNews": "Toutes les actualités",
+    "related": "Autres articles",
+    "share": "Partager",
+    "pendingBanner": "Aperçu — cet article est en attente de validation par l’entreprise et n’apparaît pas sur le site public."
   },
   "contact": {
     "metaTitle": "Contact",
-    "metaDescription": "Contact GSAUTO's export team in Guangzhou by WhatsApp, phone or email, or send an inquiry online.",
+    "metaDescription": "Contactez l’équipe export de GSAUTO à Canton par WhatsApp, téléphone ou e-mail, ou envoyez une demande en ligne.",
     "eyebrow": "Contact",
-    "title": "Talk to our export team.",
-    "lead": "Tell us which vehicles you need, the quantity and the destination country, and our export team will get back to you.",
-    "detailsTitle": "Contact details",
-    "address": "Address",
-    "hours": "Business hours",
-    "hoursValue": "Monday – Saturday, 9:00 – 18:00",
-    "timezone": "China Standard Time (UTC+8)",
-    "whatsappNote": "Fastest for international buyers",
-    "visitTitle": "Visiting",
-    "visitBody": "Please arrange visits to our office and vehicle yard in advance.",
-    "formTitle": "Send an inquiry",
-    "formLead": "Fields marked * are required."
+    "title": "Parlez à notre équipe export.",
+    "lead": "Indiquez-nous les véhicules souhaités, la quantité et le pays de destination : notre équipe export vous répondra.",
+    "detailsTitle": "Coordonnées",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "hoursValue": "Du lundi au samedi, de 9 h à 18 h",
+    "timezone": "Heure normale de Chine (UTC+8)",
+    "whatsappNote": "Le plus rapide pour les acheteurs internationaux",
+    "visitTitle": "Visites",
+    "visitBody": "Merci de prendre rendez-vous avant de visiter nos bureaux et notre parc de véhicules.",
+    "formTitle": "Envoyer une demande",
+    "formLead": "Les champs marqués d’un * sont obligatoires."
   },
   "form": {
-    "name": "Full name",
-    "company": "Company",
-    "email": "Email",
-    "phone": "Phone / WhatsApp",
-    "country": "Destination country",
-    "vehicle": "Vehicle of interest",
-    "vehiclePlaceholder": "e.g. BYD Song PLUS DM-i",
-    "quantity": "Quantity",
-    "inquiryType": "Inquiry type",
+    "name": "Nom complet",
+    "company": "Entreprise",
+    "email": "E-mail",
+    "phone": "Téléphone / WhatsApp",
+    "country": "Pays de destination",
+    "vehicle": "Véhicule souhaité",
+    "vehiclePlaceholder": "p. ex. BYD Song PLUS DM-i",
+    "quantity": "Quantité",
+    "inquiryType": "Type de demande",
     "types": {
-      "vehicle": "Vehicle purchase",
-      "services": "Export services only",
-      "partnership": "Dealer / partnership",
-      "other": "Other"
+      "vehicle": "Achat de véhicules",
+      "services": "Services d’exportation uniquement",
+      "partnership": "Concessionnaire / partenariat",
+      "other": "Autre"
     },
     "message": "Message",
-    "messagePlaceholder": "Models, specifications, colours, delivery terms, timeline…",
-    "consent": "I agree that GSAUTO may use these details to respond to my inquiry, as described in the privacy notice.",
-    "privacyLink": "privacy notice",
-    "submit": "Send inquiry",
-    "submitting": "Sending…",
-    "selectedVehicle": "Selected vehicle",
-    "removeVehicle": "Remove",
-    "honeypot": "Leave this field empty",
+    "messagePlaceholder": "Modèles, configurations, couleurs, conditions de livraison, calendrier…",
+    "consent": "J’accepte que GSAUTO utilise ces informations pour répondre à ma demande, conformément à la politique de confidentialité.",
+    "privacyLink": "politique de confidentialité",
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi en cours…",
+    "selectedVehicle": "Véhicule sélectionné",
+    "removeVehicle": "Retirer",
+    "honeypot": "Laissez ce champ vide",
     "errors": {
-      "required": "This field is required.",
-      "email": "Enter a valid email address.",
-      "tooLong": "Please shorten this entry.",
-      "tooShort": "Please add a little more detail.",
-      "quantity": "Enter a number between 1 and 10,000.",
-      "consent": "Please accept the privacy notice to continue.",
-      "contactMethod": "Enter an email address or a phone number.",
-      "summary": "Please correct the highlighted fields."
+      "required": "Ce champ est obligatoire.",
+      "email": "Saisissez une adresse e-mail valide.",
+      "tooLong": "Veuillez raccourcir votre saisie.",
+      "tooShort": "Veuillez ajouter un peu plus de détails.",
+      "quantity": "Saisissez un nombre entre 1 et 10 000.",
+      "consent": "Veuillez accepter la politique de confidentialité pour continuer.",
+      "contactMethod": "Saisissez une adresse e-mail ou un numéro de téléphone.",
+      "summary": "Veuillez corriger les champs signalés."
     },
     "success": {
-      "title": "Thank you — your inquiry has been sent.",
-      "body": "Our export team will get back to you during business hours (Mon–Sat, 9:00–18:00 China time). Your reference is {reference}.",
-      "another": "Send another inquiry",
-      "label": "Inquiry sent"
+      "title": "Merci — votre demande a bien été envoyée.",
+      "body": "Notre équipe export vous répondra pendant les heures d’ouverture (lun–sam, 9 h–18 h, heure de Chine). Votre référence est {reference}.",
+      "another": "Envoyer une autre demande",
+      "label": "Demande envoyée"
     },
     "failure": {
-      "unavailable": "Online inquiries are temporarily unavailable. Please contact us directly by email or WhatsApp — we reply just as quickly.",
-      "rateLimited": "Too many submissions in a short time. Please wait a few minutes and try again, or contact us directly.",
-      "invalid": "Some fields need attention. Please check the form and try again.",
-      "generic": "Your inquiry could not be sent. Please try again, or contact us directly by email or WhatsApp."
+      "unavailable": "Les demandes en ligne sont temporairement indisponibles. Contactez-nous directement par e-mail ou WhatsApp — nous répondons tout aussi vite.",
+      "rateLimited": "Trop d’envois en peu de temps. Patientez quelques minutes avant de réessayer, ou contactez-nous directement.",
+      "invalid": "Certains champs doivent être corrigés. Vérifiez le formulaire et réessayez.",
+      "generic": "Votre demande n’a pas pu être envoyée. Réessayez, ou contactez-nous directement par e-mail ou WhatsApp."
     },
-    "interestedIn": "I am interested in {vehicle}."
+    "interestedIn": "Je suis intéressé(e) par le modèle {vehicle}."
   },
   "footer": {
-    "tagline": "Full-chain automobile export services from Guangzhou, China.",
-    "explore": "Explore",
-    "company": "Company",
+    "tagline": "Services d’exportation automobile intégrés depuis Canton, en Chine.",
+    "explore": "Explorer",
+    "company": "Entreprise",
     "contact": "Contact",
-    "legal": "Legal",
-    "privacy": "Privacy notice",
-    "imageCredits": "Image credits",
-    "sitemap": "Sitemap",
-    "rights": "© {year} {company}. All rights reserved.",
-    "bodyTypes": "Body types"
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "imageCredits": "Crédits photo",
+    "sitemap": "Plan du site",
+    "rights": "© {year} {company}. Tous droits réservés.",
+    "bodyTypes": "Types de carrosserie"
   },
   "privacy": {
-    "metaTitle": "Privacy notice",
-    "metaDescription": "How GSAUTO handles personal information submitted through this website.",
-    "title": "Privacy notice",
-    "updated": "Last updated: {date}",
-    "draftNotice": "Draft — to be reviewed by the company's legal counsel before publication.",
+    "metaTitle": "Politique de confidentialité",
+    "metaDescription": "Comment GSAUTO traite les données personnelles transmises via ce site.",
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : {date}",
+    "draftNotice": "Version provisoire — à faire valider par le conseiller juridique de l’entreprise avant publication.",
     "sections": {
       "who": {
-        "title": "Who we are",
-        "body": "This website is operated by Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. (\"GSAUTO\", \"we\"), No. 111, Dayuan North Road, Baiyun District, Guangzhou, Guangdong, China."
+        "title": "Qui sommes-nous",
+        "body": "Ce site est exploité par Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd. (« GSAUTO », « nous »), No. 111, Dayuan North Road, district de Baiyun, Canton, Guangdong, Chine."
       },
       "what": {
-        "title": "What we collect",
-        "body": "When you send an inquiry we collect the details you enter: your name, company, email address, phone or WhatsApp number, destination country, the vehicles and quantities you ask about and your message. Our hosting provider also processes technical data such as IP addresses in server logs for security purposes."
+        "title": "Ce que nous collectons",
+        "body": "Lorsque vous envoyez une demande, nous collectons les informations saisies : votre nom, votre entreprise, votre adresse e-mail, votre numéro de téléphone ou WhatsApp, le pays de destination, les véhicules et quantités demandés et votre message. Notre hébergeur traite également des données techniques, comme les adresses IP dans les journaux du serveur, à des fins de sécurité."
       },
       "why": {
-        "title": "Why we use it",
-        "body": "We use your details only to answer your inquiry, prepare quotations and follow up on a potential order. We do not sell your information and do not use it for unrelated marketing without your consent."
+        "title": "Pourquoi nous les utilisons",
+        "body": "Nous utilisons vos informations uniquement pour répondre à votre demande, établir des devis et assurer le suivi d’une éventuelle commande. Nous ne vendons pas vos données et ne les utilisons pas à des fins de prospection sans rapport, sauf avec votre consentement."
       },
       "where": {
-        "title": "Where it is processed",
-        "body": "Inquiries are delivered to our team by email and may be processed by our email and hosting providers, which can be located outside your country."
+        "title": "Où elles sont traitées",
+        "body": "Les demandes sont transmises à notre équipe par e-mail et peuvent être traitées par nos prestataires de messagerie et d’hébergement, qui peuvent être situés hors de votre pays."
       },
       "retention": {
-        "title": "How long we keep it",
-        "body": "We keep inquiry records for as long as needed to handle your request and any resulting business relationship, and as required by applicable law."
+        "title": "Durée de conservation",
+        "body": "Nous conservons les demandes aussi longtemps que nécessaire pour traiter votre requête et la relation commerciale qui peut en découler, et conformément à la loi applicable."
       },
       "rights": {
-        "title": "Your choices",
-        "body": "You can ask us to access, correct or delete your information at any time by writing to {email}."
+        "title": "Vos choix",
+        "body": "Vous pouvez à tout moment nous demander d’accéder à vos données, de les rectifier ou de les supprimer en écrivant à {email}."
       },
       "cookies": {
         "title": "Cookies",
-        "body": "This website does not use advertising or analytics cookies. It may store your language preference so the site opens in the language you chose."
+        "body": "Ce site n’utilise pas de cookies publicitaires ni de mesure d’audience. Il peut mémoriser votre langue préférée afin de s’ouvrir dans la langue choisie."
       }
     }
   },
   "credits": {
-    "metaTitle": "Image credits",
-    "metaDescription": "Attribution for photographs used on the GSAUTO website.",
-    "title": "Image credits",
-    "lead": "Until official GSAUTO photography is available, some pages use freely licensed photographs from Wikimedia Commons. We thank the photographers listed below.",
+    "metaTitle": "Crédits photo",
+    "metaDescription": "Attribution des photographies utilisées sur le site de GSAUTO.",
+    "title": "Crédits photo",
+    "lead": "En attendant les photos officielles de GSAUTO, certaines pages utilisent des photographies sous licence libre issues de Wikimedia Commons. Nous remercions les photographes cités ci-dessous.",
     "columns": {
       "image": "Image",
-      "author": "Author",
+      "author": "Auteur",
       "license": "Licence",
       "source": "Source"
     },
-    "viewSource": "View original",
+    "viewSource": "Voir l’original",
     "kind": {
-      "representative": "Representative photograph of this model",
-      "official": "Official GSAUTO photograph"
+      "representative": "Photo représentative de ce modèle",
+      "official": "Photo officielle GSAUTO"
     },
     "officialCredit": "GSAUTO",
-    "creditPending": "Licence details pending"
+    "creditPending": "Informations de licence à venir"
   },
   "notFound": {
-    "title": "Page not found",
-    "body": "The page you are looking for may have moved since we launched our new website.",
-    "home": "Go to the homepage",
-    "catalog": "Browse vehicles"
+    "title": "Page introuvable",
+    "body": "La page que vous cherchez a peut-être été déplacée lors du lancement de notre nouveau site.",
+    "home": "Aller à l’accueil",
+    "catalog": "Parcourir les véhicules"
   },
   "error": {
-    "title": "Something went wrong",
-    "body": "Please try again. If the problem continues, contact us directly.",
-    "retry": "Try again"
+    "title": "Une erreur s’est produite",
+    "body": "Veuillez réessayer. Si le problème persiste, contactez-nous directement.",
+    "retry": "Réessayer"
+  },
+  "specText": {
+    "Vehicle information": "Informations sur le véhicule",
+    "Brand": "Marque",
+    "Model": "Modèle",
+    "Body type": "Type de carrosserie",
+    "Powertrain": "Motorisation",
+    "Sedan": "Berline",
+    "Hatchback": "Compacte",
+    "SUV": "SUV",
+    "Battery electric": "100 % électrique",
+    "Gasoline": "Essence"
   }
 }

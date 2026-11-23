@@ -3,6 +3,7 @@
 import { Mail, Phone, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/content/company";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -78,13 +79,16 @@ export function MobileMenu() {
         </span>
       </button>
 
+      {/* Rendered into <body>: the header's backdrop blur would otherwise make
+          it the containing block for this fixed panel and clip it to the bar. */}
+      {open &&
+        createPortal(
       <div
         id="mobile-menu"
         ref={panelRef}
         role="dialog"
         aria-modal="true"
         aria-label={t("menu")}
-        hidden={!open}
         className="fixed inset-0 z-[60] overflow-y-auto bg-ink-950 text-white lg:hidden"
       >
         <div className="container-site flex min-h-full flex-col pt-[max(env(safe-area-inset-top),0.75rem)] pb-[max(env(safe-area-inset-bottom),1.5rem)]">
@@ -160,7 +164,9 @@ export function MobileMenu() {
             </li>
           </ul>
         </div>
-      </div>
+      </div>,
+          document.body,
+        )}
     </>
   );
 }

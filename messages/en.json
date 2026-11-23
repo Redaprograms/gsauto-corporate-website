@@ -635,5 +635,17 @@
     "title": "Something went wrong",
     "body": "Please try again. If the problem continues, contact us directly.",
     "retry": "Try again"
+  },
+  "specText": {
+    "Vehicle information": "Vehicle information",
+    "Brand": "Brand",
+    "Model": "Model",
+    "Body type": "Body type",
+    "Powertrain": "Powertrain",
+    "Sedan": "Sedan",
+    "Hatchback": "Hatchback",
+    "SUV": "SUV",
+    "Battery electric": "Battery electric",
+    "Gasoline": "Gasoline"
   }
 }

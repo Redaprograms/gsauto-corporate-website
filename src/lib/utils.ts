@@ -23,3 +23,11 @@ export function slugify(value: string): string {
 export function vehicleReference(v: { legacyId?: string; slug: string }): string {
   return v.legacyId ? `GS-${v.legacyId}` : `GS-${v.slug.toUpperCase().slice(0, 12)}`;
 }
+
+/**
+ * Locale-aware number, e.g. 5000 → "5,000" (en), "5 000" (fr, ru).
+ * Arabic keeps Western digits, matching the phone numbers and model names.
+ */
+export function formatNumber(locale: string, value: number): string {
+  return new Intl.NumberFormat(locale === "ar" ? "ar-u-nu-latn" : locale).format(value);
+}

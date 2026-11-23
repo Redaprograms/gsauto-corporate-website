@@ -11,6 +11,12 @@ export const vehicles: Vehicle[] = [
     powertrain: "bev",
     powertrainBasis: "model-designation",
     description: "A premium electric sedan for buyers seeking a spacious, efficient executive vehicle.",
+    translations: {
+      zh: { description: "一款高端纯电动轿车，适合追求宽敞、高效行政用车的买家。" },
+      fr: { description: "Une berline électrique haut de gamme pour les acheteurs à la recherche d’un véhicule de direction spacieux et efficient." },
+      ar: { description: "سيارة سيدان كهربائية فاخرة للمشترين الباحثين عن سيارة تنفيذية فسيحة وموفرة." },
+      ru: { description: "Премиальный электрический седан для покупателей, которым нужен просторный и экономичный автомобиль бизнес-класса." },
+    },
     keySpecs: [{ key: "seats", value: "5" }],
     specGroups: [
       { title: "Vehicle information", items: [
@@ -39,6 +45,12 @@ export const vehicles: Vehicle[] = [
     powertrain: "bev",
     powertrainBasis: "model-designation",
     description: "A compact battery-electric hatchback for urban transport and cost-conscious fleet buyers.",
+    translations: {
+      zh: { description: "一款紧凑型纯电动两厢车，适合城市出行及注重成本的车队买家。" },
+      fr: { description: "Une compacte 100 % électrique pour les déplacements urbains et les gestionnaires de flottes attentifs aux coûts." },
+      ar: { description: "سيارة هاتشباك كهربائية مدمجة للتنقل داخل المدن ولمشتري الأساطيل الحريصين على التكلفة." },
+      ru: { description: "Компактный электрический хэтчбек для городских поездок и покупателей автопарков, которые следят за расходами." },
+    },
     keySpecs: [{ key: "seats", value: "4" }],
     specGroups: [{ title: "Vehicle information", items: [
       { label: "Brand", value: "BYD" },
@@ -65,6 +77,12 @@ export const vehicles: Vehicle[] = [
     powertrain: "gasoline",
     powertrainBasis: "model-designation",
     description: "A conventional-power SUV supplied for markets requiring practical urban and family transport.",
+    translations: {
+      zh: { description: "一款传统动力 SUV，适合需要实用城市及家庭出行车辆的市场。" },
+      fr: { description: "Un SUV à motorisation thermique pour les marchés qui recherchent un véhicule pratique, urbain et familial." },
+      ar: { description: "سيارة SUV بمحرك تقليدي للأسواق التي تحتاج إلى وسيلة نقل عملية للمدينة والعائلة." },
+      ru: { description: "Внедорожник с традиционным двигателем для рынков, где нужен практичный городской и семейный автомобиль." },
+    },
     keySpecs: [{ key: "seats", value: "5" }],
     specGroups: [{ title: "Vehicle information", items: [
       { label: "Brand", value: "Toyota" },
@@ -90,6 +108,12 @@ export const vehicles: Vehicle[] = [
     powertrain: "gasoline",
     powertrainBasis: "model-designation",
     description: "A mid-size SUV positioned for family and commercial fleet buyers.",
+    translations: {
+      zh: { description: "一款中型 SUV，面向家庭用户及商用车队买家。" },
+      fr: { description: "Un SUV de taille moyenne destiné aux familles et aux flottes d’entreprise." },
+      ar: { description: "سيارة SUV متوسطة الحجم موجهة للعائلات ولمشتري أساطيل الشركات." },
+      ru: { description: "Среднеразмерный внедорожник для семей и корпоративных автопарков." },
+    },
     keySpecs: [{ key: "seats", value: "5" }],
     specGroups: [{ title: "Vehicle information", items: [
       { label: "Brand", value: "Volkswagen" },
