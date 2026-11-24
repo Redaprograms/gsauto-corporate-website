@@ -56,6 +56,10 @@ Add model photography under `public/images/vehicles/<slug>/` and reference those
 - **Parts & accessories (Mall)**: edit categories and products in `src/data/mall/index.ts`.
 - **Sample data**: `SHOW_SAMPLE_DATA=true` fills the site with clearly labelled sample prices, lots and parts from `src/data/samples/` for design review. It is ignored when `SITE_INDEXABLE=true` and must never be enabled on the live site.
 
+## Logo and icons
+
+The logo files (`public/images/site/logo-mark.png`, `public/favicon.ico`, `public/icon-192.png`, `public/icon-512.png`, `public/apple-touch-icon.png`) are built from the company's logo photo `assets/brand/gsauto-logo-original.jpg` with `node scripts/build-logo.mjs`. If GSAUTO supplies a vector logo (SVG, AI or PDF), export the same files from it instead.
+
 ## Updating translations
 
 English is the source locale. Draft translations for Simplified Chinese, French, Arabic and Russian are in `messages/`. Native-speaker review is required before launch.

@@ -60,6 +60,7 @@ export function organizationJsonLd() {
     name: company.legalName,
     alternateName: [company.brand, company.shortName],
     url: siteUrl,
+    logo: `${siteUrl}/icon-512.png`,
     email: contact.email,
     telephone: contact.phone,
     address: {

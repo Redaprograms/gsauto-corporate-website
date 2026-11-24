@@ -34,7 +34,15 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     applicationName: "GSAUTO",
     formatDetection: { telephone: false, email: false, address: false },
     robots: isIndexable ? { index: true, follow: true } : { index: false, follow: false },
-    icons: { icon: "/icon.svg" },
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "any" },
+        { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+        { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
+    manifest: "/manifest.webmanifest",
   };
 }
 
