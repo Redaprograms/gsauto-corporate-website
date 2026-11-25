@@ -632,7 +632,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0180/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 28000,
@@ -2073,7 +2137,71 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0146/01.webp",
+        "alt": "2023 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/02.webp",
+        "alt": "2023 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/03.webp",
+        "alt": "2023 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/04.webp",
+        "alt": "2023 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/05.webp",
+        "alt": "2023 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/06.webp",
+        "alt": "2023 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/07.webp",
+        "alt": "2023 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/08.webp",
+        "alt": "2023 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/09.webp",
+        "alt": "2023 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 90000,
@@ -2401,7 +2529,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0170/01.webp",
+        "alt": "2013 Toyota RAV4 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/02.webp",
+        "alt": "2013 Toyota RAV4 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/03.webp",
+        "alt": "2013 Toyota RAV4 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/04.webp",
+        "alt": "2013 Toyota RAV4 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/05.webp",
+        "alt": "2013 Toyota RAV4 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/06.webp",
+        "alt": "2013 Toyota RAV4 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/07.webp",
+        "alt": "2013 Toyota RAV4 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/08.webp",
+        "alt": "2013 Toyota RAV4 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/09.webp",
+        "alt": "2013 Toyota RAV4 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -3549,7 +3741,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0077/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 31000,
@@ -3590,7 +3846,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0026/01.webp",
+        "alt": "2020 Great Wall Poer – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/02.webp",
+        "alt": "2020 Great Wall Poer – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/03.webp",
+        "alt": "2020 Great Wall Poer – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/04.webp",
+        "alt": "2020 Great Wall Poer – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/05.webp",
+        "alt": "2020 Great Wall Poer – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/06.webp",
+        "alt": "2020 Great Wall Poer – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/07.webp",
+        "alt": "2020 Great Wall Poer – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/08.webp",
+        "alt": "2020 Great Wall Poer – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/09.webp",
+        "alt": "2020 Great Wall Poer – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 88000,
@@ -3631,7 +3951,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a009/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a009/10.webp",
+        "alt": "2016 Landwind X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 30000,
@@ -7826,7 +8217,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0083/01.webp",
+        "alt": "2018 Haval H6 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/02.webp",
+        "alt": "2018 Haval H6 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/03.webp",
+        "alt": "2018 Haval H6 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/04.webp",
+        "alt": "2018 Haval H6 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/05.webp",
+        "alt": "2018 Haval H6 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/06.webp",
+        "alt": "2018 Haval H6 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/07.webp",
+        "alt": "2018 Haval H6 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/08.webp",
+        "alt": "2018 Haval H6 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0083/09.webp",
+        "alt": "2018 Haval H6 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -7870,7 +8325,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0084/01.webp",
+        "alt": "2018 Haval H6 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/02.webp",
+        "alt": "2018 Haval H6 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/03.webp",
+        "alt": "2018 Haval H6 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/04.webp",
+        "alt": "2018 Haval H6 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/05.webp",
+        "alt": "2018 Haval H6 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/06.webp",
+        "alt": "2018 Haval H6 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/07.webp",
+        "alt": "2018 Haval H6 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/08.webp",
+        "alt": "2018 Haval H6 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0084/09.webp",
+        "alt": "2018 Haval H6 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -9407,7 +9926,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0012/01.webp",
+        "alt": "2016 Haval H6 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/02.webp",
+        "alt": "2016 Haval H6 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/03.webp",
+        "alt": "2016 Haval H6 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/04.webp",
+        "alt": "2016 Haval H6 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/05.webp",
+        "alt": "2016 Haval H6 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/06.webp",
+        "alt": "2016 Haval H6 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/07.webp",
+        "alt": "2016 Haval H6 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/08.webp",
+        "alt": "2016 Haval H6 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0012/09.webp",
+        "alt": "2016 Haval H6 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 35800,
@@ -9451,7 +10034,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0028/01.webp",
+        "alt": "2017 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/02.webp",
+        "alt": "2017 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/03.webp",
+        "alt": "2017 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/04.webp",
+        "alt": "2017 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/05.webp",
+        "alt": "2017 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/06.webp",
+        "alt": "2017 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/07.webp",
+        "alt": "2017 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/08.webp",
+        "alt": "2017 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/09.webp",
+        "alt": "2017 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0028/10.webp",
+        "alt": "2017 Landwind X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 32000,
