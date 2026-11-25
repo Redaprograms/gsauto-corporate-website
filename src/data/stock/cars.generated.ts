@@ -17,7 +17,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0080/01.webp",
+        "alt": "2024 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/02.webp",
+        "alt": "2024 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/03.webp",
+        "alt": "2024 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/04.webp",
+        "alt": "2024 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/05.webp",
+        "alt": "2024 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/06.webp",
+        "alt": "2024 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/07.webp",
+        "alt": "2024 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/08.webp",
+        "alt": "2024 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/09.webp",
+        "alt": "2024 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0080/10.webp",
+        "alt": "2024 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 83000,
@@ -58,7 +129,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0137/01.webp",
+        "alt": "2024 BYD Yuan Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/02.webp",
+        "alt": "2024 BYD Yuan Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/03.webp",
+        "alt": "2024 BYD Yuan Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/04.webp",
+        "alt": "2024 BYD Yuan Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/05.webp",
+        "alt": "2024 BYD Yuan Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/06.webp",
+        "alt": "2024 BYD Yuan Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/07.webp",
+        "alt": "2024 BYD Yuan Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/08.webp",
+        "alt": "2024 BYD Yuan Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/09.webp",
+        "alt": "2024 BYD Yuan Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0137/10.webp",
+        "alt": "2024 BYD Yuan Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 93000,
@@ -99,7 +241,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0105/01.webp",
+        "alt": "2016 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/02.webp",
+        "alt": "2016 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/03.webp",
+        "alt": "2016 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/04.webp",
+        "alt": "2016 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/05.webp",
+        "alt": "2016 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/06.webp",
+        "alt": "2016 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/07.webp",
+        "alt": "2016 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/08.webp",
+        "alt": "2016 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/09.webp",
+        "alt": "2016 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0105/10.webp",
+        "alt": "2016 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 36000,
@@ -140,7 +353,78 @@ export const stockCars: Vehicle[] = [
     "seats": 5,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0163/01.webp",
+        "alt": "2021 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/02.webp",
+        "alt": "2021 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/03.webp",
+        "alt": "2021 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/04.webp",
+        "alt": "2021 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/05.webp",
+        "alt": "2021 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/06.webp",
+        "alt": "2021 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/07.webp",
+        "alt": "2021 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/08.webp",
+        "alt": "2021 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/09.webp",
+        "alt": "2021 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0163/10.webp",
+        "alt": "2021 Jetour X70 Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 61800,
@@ -181,7 +465,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0191/01.webp",
+        "alt": "2024 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/02.webp",
+        "alt": "2024 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/03.webp",
+        "alt": "2024 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/04.webp",
+        "alt": "2024 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/05.webp",
+        "alt": "2024 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/06.webp",
+        "alt": "2024 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/07.webp",
+        "alt": "2024 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/08.webp",
+        "alt": "2024 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/09.webp",
+        "alt": "2024 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0191/10.webp",
+        "alt": "2024 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 82000,
@@ -222,7 +577,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0185/01.webp",
+        "alt": "2024 Changan CS75 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/02.webp",
+        "alt": "2024 Changan CS75 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/03.webp",
+        "alt": "2024 Changan CS75 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/04.webp",
+        "alt": "2024 Changan CS75 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/05.webp",
+        "alt": "2024 Changan CS75 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/06.webp",
+        "alt": "2024 Changan CS75 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/07.webp",
+        "alt": "2024 Changan CS75 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/08.webp",
+        "alt": "2024 Changan CS75 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/09.webp",
+        "alt": "2024 Changan CS75 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0185/10.webp",
+        "alt": "2024 Changan CS75 Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 75000,
@@ -263,7 +689,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0126/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0126/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 48000,
@@ -345,7 +842,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0192/01.webp",
+        "alt": "2025 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/02.webp",
+        "alt": "2025 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/03.webp",
+        "alt": "2025 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/04.webp",
+        "alt": "2025 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/05.webp",
+        "alt": "2025 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/06.webp",
+        "alt": "2025 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/07.webp",
+        "alt": "2025 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/08.webp",
+        "alt": "2025 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/09.webp",
+        "alt": "2025 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0192/10.webp",
+        "alt": "2025 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 91000,
@@ -386,7 +954,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0112/01.webp",
+        "alt": "2019 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/02.webp",
+        "alt": "2019 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/03.webp",
+        "alt": "2019 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/04.webp",
+        "alt": "2019 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/05.webp",
+        "alt": "2019 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/06.webp",
+        "alt": "2019 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/07.webp",
+        "alt": "2019 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/08.webp",
+        "alt": "2019 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/09.webp",
+        "alt": "2019 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0112/10.webp",
+        "alt": "2019 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 46000,
@@ -509,7 +1148,78 @@ export const stockCars: Vehicle[] = [
     "seats": 11,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0151/01.webp",
+        "alt": "2018 Jinbei Grand Haise – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/02.webp",
+        "alt": "2018 Jinbei Grand Haise – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/03.webp",
+        "alt": "2018 Jinbei Grand Haise – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/04.webp",
+        "alt": "2018 Jinbei Grand Haise – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/05.webp",
+        "alt": "2018 Jinbei Grand Haise – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/06.webp",
+        "alt": "2018 Jinbei Grand Haise – 6",
+        "width": 1554,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/07.webp",
+        "alt": "2018 Jinbei Grand Haise – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/08.webp",
+        "alt": "2018 Jinbei Grand Haise – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/09.webp",
+        "alt": "2018 Jinbei Grand Haise – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0151/10.webp",
+        "alt": "2018 Jinbei Grand Haise – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -550,7 +1260,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0115/01.webp",
+        "alt": "2021 BYD e2 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/02.webp",
+        "alt": "2021 BYD e2 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/03.webp",
+        "alt": "2021 BYD e2 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/04.webp",
+        "alt": "2021 BYD e2 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/05.webp",
+        "alt": "2021 BYD e2 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/06.webp",
+        "alt": "2021 BYD e2 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/07.webp",
+        "alt": "2021 BYD e2 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/08.webp",
+        "alt": "2021 BYD e2 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/09.webp",
+        "alt": "2021 BYD e2 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0115/10.webp",
+        "alt": "2021 BYD e2 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 50000,
@@ -591,7 +1372,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0139/01.webp",
+        "alt": "2024 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/02.webp",
+        "alt": "2024 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/03.webp",
+        "alt": "2024 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/04.webp",
+        "alt": "2024 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/05.webp",
+        "alt": "2024 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/06.webp",
+        "alt": "2024 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/07.webp",
+        "alt": "2024 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/08.webp",
+        "alt": "2024 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/09.webp",
+        "alt": "2024 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0139/10.webp",
+        "alt": "2024 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 85000,
@@ -695,6 +1547,13 @@ export const stockCars: Vehicle[] = [
         "width": 1800,
         "height": 1350,
         "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0180/10.webp",
+        "alt": "2016 Landwind X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
       }
     ],
     "availability": "in-stock",
@@ -737,7 +1596,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0176/01.webp",
+        "alt": "2021 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/02.webp",
+        "alt": "2021 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/03.webp",
+        "alt": "2021 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/04.webp",
+        "alt": "2021 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/05.webp",
+        "alt": "2021 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/06.webp",
+        "alt": "2021 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/07.webp",
+        "alt": "2021 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/08.webp",
+        "alt": "2021 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/09.webp",
+        "alt": "2021 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0176/10.webp",
+        "alt": "2021 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 42000,
@@ -778,7 +1708,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0045/01.webp",
+        "alt": "2019 Toyota Corolla E+ – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/02.webp",
+        "alt": "2019 Toyota Corolla E+ – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/03.webp",
+        "alt": "2019 Toyota Corolla E+ – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/04.webp",
+        "alt": "2019 Toyota Corolla E+ – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/05.webp",
+        "alt": "2019 Toyota Corolla E+ – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/06.webp",
+        "alt": "2019 Toyota Corolla E+ – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/07.webp",
+        "alt": "2019 Toyota Corolla E+ – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/08.webp",
+        "alt": "2019 Toyota Corolla E+ – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/09.webp",
+        "alt": "2019 Toyota Corolla E+ – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0045/10.webp",
+        "alt": "2019 Toyota Corolla E+ – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 42000,
@@ -819,7 +1820,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0193/01.webp",
+        "alt": "2025 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/02.webp",
+        "alt": "2025 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/03.webp",
+        "alt": "2025 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/04.webp",
+        "alt": "2025 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/05.webp",
+        "alt": "2025 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/06.webp",
+        "alt": "2025 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/07.webp",
+        "alt": "2025 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/08.webp",
+        "alt": "2025 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/09.webp",
+        "alt": "2025 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0193/10.webp",
+        "alt": "2025 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 93000,
@@ -860,7 +1932,64 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0143/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0143/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 57000,
@@ -901,7 +2030,78 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0103/01.webp",
+        "alt": "2025 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/02.webp",
+        "alt": "2025 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/03.webp",
+        "alt": "2025 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/04.webp",
+        "alt": "2025 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/05.webp",
+        "alt": "2025 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/06.webp",
+        "alt": "2025 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/07.webp",
+        "alt": "2025 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/08.webp",
+        "alt": "2025 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/09.webp",
+        "alt": "2025 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0103/10.webp",
+        "alt": "2025 Jetour X70 Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 93800,
@@ -942,7 +2142,78 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0132/01.webp",
+        "alt": "2025 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/02.webp",
+        "alt": "2025 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/03.webp",
+        "alt": "2025 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/04.webp",
+        "alt": "2025 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/05.webp",
+        "alt": "2025 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/06.webp",
+        "alt": "2025 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/07.webp",
+        "alt": "2025 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/08.webp",
+        "alt": "2025 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/09.webp",
+        "alt": "2025 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0132/10.webp",
+        "alt": "2025 Jetour X70 Plus – 10",
+        "width": 1707,
+        "height": 1280,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 89800,
@@ -1024,7 +2295,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0034/01.webp",
+        "alt": "2018 Joylong A6 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/02.webp",
+        "alt": "2018 Joylong A6 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/03.webp",
+        "alt": "2018 Joylong A6 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/04.webp",
+        "alt": "2018 Joylong A6 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/05.webp",
+        "alt": "2018 Joylong A6 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/06.webp",
+        "alt": "2018 Joylong A6 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/07.webp",
+        "alt": "2018 Joylong A6 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/08.webp",
+        "alt": "2018 Joylong A6 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/09.webp",
+        "alt": "2018 Joylong A6 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0034/10.webp",
+        "alt": "2018 Joylong A6 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 40000,
@@ -1065,7 +2407,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0157/01.webp",
+        "alt": "2025 BYD Sealion 05 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/02.webp",
+        "alt": "2025 BYD Sealion 05 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/03.webp",
+        "alt": "2025 BYD Sealion 05 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/04.webp",
+        "alt": "2025 BYD Sealion 05 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/05.webp",
+        "alt": "2025 BYD Sealion 05 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/06.webp",
+        "alt": "2025 BYD Sealion 05 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/07.webp",
+        "alt": "2025 BYD Sealion 05 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/08.webp",
+        "alt": "2025 BYD Sealion 05 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/09.webp",
+        "alt": "2025 BYD Sealion 05 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0157/10.webp",
+        "alt": "2025 BYD Sealion 05 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 98800,
@@ -1106,7 +2519,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0069/01.webp",
+        "alt": "2012 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/02.webp",
+        "alt": "2012 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/03.webp",
+        "alt": "2012 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/04.webp",
+        "alt": "2012 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/05.webp",
+        "alt": "2012 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/06.webp",
+        "alt": "2012 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/07.webp",
+        "alt": "2012 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/08.webp",
+        "alt": "2012 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/09.webp",
+        "alt": "2012 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0069/10.webp",
+        "alt": "2012 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 28000,
@@ -1150,7 +2634,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0023/01.webp",
+        "alt": "2012 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/02.webp",
+        "alt": "2012 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/03.webp",
+        "alt": "2012 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/04.webp",
+        "alt": "2012 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/05.webp",
+        "alt": "2012 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/06.webp",
+        "alt": "2012 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/07.webp",
+        "alt": "2012 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/08.webp",
+        "alt": "2012 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/09.webp",
+        "alt": "2012 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0023/10.webp",
+        "alt": "2012 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 28500,
@@ -1191,7 +2746,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0178/01.webp",
+        "alt": "2019 GAC Aion S – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/02.webp",
+        "alt": "2019 GAC Aion S – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/03.webp",
+        "alt": "2019 GAC Aion S – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/04.webp",
+        "alt": "2019 GAC Aion S – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/05.webp",
+        "alt": "2019 GAC Aion S – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/06.webp",
+        "alt": "2019 GAC Aion S – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/07.webp",
+        "alt": "2019 GAC Aion S – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/08.webp",
+        "alt": "2019 GAC Aion S – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/09.webp",
+        "alt": "2019 GAC Aion S – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0178/10.webp",
+        "alt": "2019 GAC Aion S – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 42800,
@@ -1232,7 +2858,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0168/01.webp",
+        "alt": "2019 GAC Aion S – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/02.webp",
+        "alt": "2019 GAC Aion S – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/03.webp",
+        "alt": "2019 GAC Aion S – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/04.webp",
+        "alt": "2019 GAC Aion S – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/05.webp",
+        "alt": "2019 GAC Aion S – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/06.webp",
+        "alt": "2019 GAC Aion S – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/07.webp",
+        "alt": "2019 GAC Aion S – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/08.webp",
+        "alt": "2019 GAC Aion S – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/09.webp",
+        "alt": "2019 GAC Aion S – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0168/10.webp",
+        "alt": "2019 GAC Aion S – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 42800,
@@ -1273,7 +2970,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0005/01.webp",
+        "alt": "2011 Toyota Yaris – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/02.webp",
+        "alt": "2011 Toyota Yaris – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/03.webp",
+        "alt": "2011 Toyota Yaris – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/04.webp",
+        "alt": "2011 Toyota Yaris – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/05.webp",
+        "alt": "2011 Toyota Yaris – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/06.webp",
+        "alt": "2011 Toyota Yaris – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/07.webp",
+        "alt": "2011 Toyota Yaris – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/08.webp",
+        "alt": "2011 Toyota Yaris – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/09.webp",
+        "alt": "2011 Toyota Yaris – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0005/10.webp",
+        "alt": "2011 Toyota Yaris – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 27000,
@@ -1317,7 +3085,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0188/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0188/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 57000,
@@ -1358,7 +3197,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0179/01.webp",
+        "alt": "2021 BYD Song Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/02.webp",
+        "alt": "2021 BYD Song Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/03.webp",
+        "alt": "2021 BYD Song Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/04.webp",
+        "alt": "2021 BYD Song Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/05.webp",
+        "alt": "2021 BYD Song Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/06.webp",
+        "alt": "2021 BYD Song Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/07.webp",
+        "alt": "2021 BYD Song Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/08.webp",
+        "alt": "2021 BYD Song Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/09.webp",
+        "alt": "2021 BYD Song Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0179/10.webp",
+        "alt": "2021 BYD Song Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 86800,
@@ -1399,7 +3309,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0174/01.webp",
+        "alt": "2022 BYD Yuan Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/02.webp",
+        "alt": "2022 BYD Yuan Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/03.webp",
+        "alt": "2022 BYD Yuan Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/04.webp",
+        "alt": "2022 BYD Yuan Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/05.webp",
+        "alt": "2022 BYD Yuan Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/06.webp",
+        "alt": "2022 BYD Yuan Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/07.webp",
+        "alt": "2022 BYD Yuan Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/08.webp",
+        "alt": "2022 BYD Yuan Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/09.webp",
+        "alt": "2022 BYD Yuan Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0174/10.webp",
+        "alt": "2022 BYD Yuan Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 72800,
@@ -1440,7 +3421,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0147/01.webp",
+        "alt": "2024 Baojun Yep Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/02.webp",
+        "alt": "2024 Baojun Yep Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/03.webp",
+        "alt": "2024 Baojun Yep Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/04.webp",
+        "alt": "2024 Baojun Yep Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/05.webp",
+        "alt": "2024 Baojun Yep Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/06.webp",
+        "alt": "2024 Baojun Yep Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/07.webp",
+        "alt": "2024 Baojun Yep Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/08.webp",
+        "alt": "2024 Baojun Yep Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/09.webp",
+        "alt": "2024 Baojun Yep Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0147/10.webp",
+        "alt": "2024 Baojun Yep Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 70000,
@@ -1481,7 +3533,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0144/01.webp",
+        "alt": "2025 BYD Sealion 06 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/02.webp",
+        "alt": "2025 BYD Sealion 06 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/03.webp",
+        "alt": "2025 BYD Sealion 06 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/04.webp",
+        "alt": "2025 BYD Sealion 06 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/05.webp",
+        "alt": "2025 BYD Sealion 06 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/06.webp",
+        "alt": "2025 BYD Sealion 06 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/07.webp",
+        "alt": "2025 BYD Sealion 06 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/08.webp",
+        "alt": "2025 BYD Sealion 06 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/09.webp",
+        "alt": "2025 BYD Sealion 06 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0144/10.webp",
+        "alt": "2025 BYD Sealion 06 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 136000,
@@ -1522,7 +3645,78 @@ export const stockCars: Vehicle[] = [
     "seats": 5,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0173/01.webp",
+        "alt": "2025 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/02.webp",
+        "alt": "2025 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/03.webp",
+        "alt": "2025 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/04.webp",
+        "alt": "2025 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/05.webp",
+        "alt": "2025 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/06.webp",
+        "alt": "2025 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/07.webp",
+        "alt": "2025 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/08.webp",
+        "alt": "2025 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/09.webp",
+        "alt": "2025 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0173/10.webp",
+        "alt": "2025 Jetour X70 Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 86000,
@@ -1563,7 +3757,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0038/01.webp",
+        "alt": "2016 Jinbei Grand Haise – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/02.webp",
+        "alt": "2016 Jinbei Grand Haise – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/03.webp",
+        "alt": "2016 Jinbei Grand Haise – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/04.webp",
+        "alt": "2016 Jinbei Grand Haise – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/05.webp",
+        "alt": "2016 Jinbei Grand Haise – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/06.webp",
+        "alt": "2016 Jinbei Grand Haise – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/07.webp",
+        "alt": "2016 Jinbei Grand Haise – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/08.webp",
+        "alt": "2016 Jinbei Grand Haise – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0038/09.webp",
+        "alt": "2016 Jinbei Grand Haise – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -1604,7 +3862,78 @@ export const stockCars: Vehicle[] = [
     "seats": 13,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0161/01.webp",
+        "alt": "2017 Foton View G9 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/02.webp",
+        "alt": "2017 Foton View G9 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/03.webp",
+        "alt": "2017 Foton View G9 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/04.webp",
+        "alt": "2017 Foton View G9 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/05.webp",
+        "alt": "2017 Foton View G9 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/06.webp",
+        "alt": "2017 Foton View G9 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/07.webp",
+        "alt": "2017 Foton View G9 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/08.webp",
+        "alt": "2017 Foton View G9 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/09.webp",
+        "alt": "2017 Foton View G9 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0161/10.webp",
+        "alt": "2017 Foton View G9 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 60000,
@@ -1645,7 +3974,78 @@ export const stockCars: Vehicle[] = [
     "seats": 5,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0184/01.webp",
+        "alt": "2021 Jetour X90 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/02.webp",
+        "alt": "2021 Jetour X90 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/03.webp",
+        "alt": "2021 Jetour X90 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/04.webp",
+        "alt": "2021 Jetour X90 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/05.webp",
+        "alt": "2021 Jetour X90 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/06.webp",
+        "alt": "2021 Jetour X90 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/07.webp",
+        "alt": "2021 Jetour X90 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/08.webp",
+        "alt": "2021 Jetour X90 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/09.webp",
+        "alt": "2021 Jetour X90 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0184/10.webp",
+        "alt": "2021 Jetour X90 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -1686,7 +4086,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0162/01.webp",
+        "alt": "2025 BYD Sealion 05 EV – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/02.webp",
+        "alt": "2025 BYD Sealion 05 EV – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/03.webp",
+        "alt": "2025 BYD Sealion 05 EV – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/04.webp",
+        "alt": "2025 BYD Sealion 05 EV – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/05.webp",
+        "alt": "2025 BYD Sealion 05 EV – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/06.webp",
+        "alt": "2025 BYD Sealion 05 EV – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/07.webp",
+        "alt": "2025 BYD Sealion 05 EV – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/08.webp",
+        "alt": "2025 BYD Sealion 05 EV – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/09.webp",
+        "alt": "2025 BYD Sealion 05 EV – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0162/10.webp",
+        "alt": "2025 BYD Sealion 05 EV – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 105800,
@@ -1727,7 +4198,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0183/01.webp",
+        "alt": "2024 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/02.webp",
+        "alt": "2024 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/03.webp",
+        "alt": "2024 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/04.webp",
+        "alt": "2024 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/05.webp",
+        "alt": "2024 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/06.webp",
+        "alt": "2024 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/07.webp",
+        "alt": "2024 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/08.webp",
+        "alt": "2024 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/09.webp",
+        "alt": "2024 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0183/10.webp",
+        "alt": "2024 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 81800,
@@ -1768,7 +4310,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0056/01.webp",
+        "alt": "2023 BYD Song Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/02.webp",
+        "alt": "2023 BYD Song Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/03.webp",
+        "alt": "2023 BYD Song Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/04.webp",
+        "alt": "2023 BYD Song Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/05.webp",
+        "alt": "2023 BYD Song Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/06.webp",
+        "alt": "2023 BYD Song Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/07.webp",
+        "alt": "2023 BYD Song Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/08.webp",
+        "alt": "2023 BYD Song Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/09.webp",
+        "alt": "2023 BYD Song Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0056/10.webp",
+        "alt": "2023 BYD Song Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 99800,
@@ -1809,7 +4422,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0107/01.webp",
+        "alt": "2017 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/02.webp",
+        "alt": "2017 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/03.webp",
+        "alt": "2017 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/04.webp",
+        "alt": "2017 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/05.webp",
+        "alt": "2017 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/06.webp",
+        "alt": "2017 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/07.webp",
+        "alt": "2017 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/08.webp",
+        "alt": "2017 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/09.webp",
+        "alt": "2017 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0107/10.webp",
+        "alt": "2017 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 35000,
@@ -1850,7 +4534,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0097/01.webp",
+        "alt": "2021 BYD Qin EV – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/02.webp",
+        "alt": "2021 BYD Qin EV – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/03.webp",
+        "alt": "2021 BYD Qin EV – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/04.webp",
+        "alt": "2021 BYD Qin EV – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/05.webp",
+        "alt": "2021 BYD Qin EV – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/06.webp",
+        "alt": "2021 BYD Qin EV – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/07.webp",
+        "alt": "2021 BYD Qin EV – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/08.webp",
+        "alt": "2021 BYD Qin EV – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/09.webp",
+        "alt": "2021 BYD Qin EV – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0097/10.webp",
+        "alt": "2021 BYD Qin EV – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 43000,
@@ -1891,7 +4646,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0087/01.webp",
+        "alt": "2019 Toyota Levin E+ – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/02.webp",
+        "alt": "2019 Toyota Levin E+ – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/03.webp",
+        "alt": "2019 Toyota Levin E+ – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/04.webp",
+        "alt": "2019 Toyota Levin E+ – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/05.webp",
+        "alt": "2019 Toyota Levin E+ – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/06.webp",
+        "alt": "2019 Toyota Levin E+ – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/07.webp",
+        "alt": "2019 Toyota Levin E+ – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/08.webp",
+        "alt": "2019 Toyota Levin E+ – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/09.webp",
+        "alt": "2019 Toyota Levin E+ – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0087/10.webp",
+        "alt": "2019 Toyota Levin E+ – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 42000,
@@ -1932,7 +4758,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0044/01.webp",
+        "alt": "2015 Toyota RAV4 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/02.webp",
+        "alt": "2015 Toyota RAV4 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/03.webp",
+        "alt": "2015 Toyota RAV4 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/04.webp",
+        "alt": "2015 Toyota RAV4 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/05.webp",
+        "alt": "2015 Toyota RAV4 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/06.webp",
+        "alt": "2015 Toyota RAV4 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/07.webp",
+        "alt": "2015 Toyota RAV4 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/08.webp",
+        "alt": "2015 Toyota RAV4 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/09.webp",
+        "alt": "2015 Toyota RAV4 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0044/10.webp",
+        "alt": "2015 Toyota RAV4 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 53000,
@@ -1973,7 +4870,85 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0181/01.webp",
+        "alt": "2017 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/02.webp",
+        "alt": "2017 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/03.webp",
+        "alt": "2017 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/04.webp",
+        "alt": "2017 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/05.webp",
+        "alt": "2017 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/06.webp",
+        "alt": "2017 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/07.webp",
+        "alt": "2017 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/08.webp",
+        "alt": "2017 Toyota Corolla – 8",
+        "width": 1280,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/09.webp",
+        "alt": "2017 Toyota Corolla – 9",
+        "width": 1280,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/10.webp",
+        "alt": "2017 Toyota Corolla – 10",
+        "width": 1280,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0181/11.webp",
+        "alt": "2017 Toyota Corolla – 11",
+        "width": 1280,
+        "height": 1280,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 38000,
@@ -2014,7 +4989,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0182/01.webp",
+        "alt": "2015 Haval H6 Coupe – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/02.webp",
+        "alt": "2015 Haval H6 Coupe – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/03.webp",
+        "alt": "2015 Haval H6 Coupe – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/04.webp",
+        "alt": "2015 Haval H6 Coupe – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/05.webp",
+        "alt": "2015 Haval H6 Coupe – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/06.webp",
+        "alt": "2015 Haval H6 Coupe – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/07.webp",
+        "alt": "2015 Haval H6 Coupe – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/08.webp",
+        "alt": "2015 Haval H6 Coupe – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/09.webp",
+        "alt": "2015 Haval H6 Coupe – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0182/10.webp",
+        "alt": "2015 Haval H6 Coupe – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 27000,
@@ -2055,7 +5101,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0158/01.webp",
+        "alt": "2023 Jetour Traveller – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/02.webp",
+        "alt": "2023 Jetour Traveller – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/03.webp",
+        "alt": "2023 Jetour Traveller – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/04.webp",
+        "alt": "2023 Jetour Traveller – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/05.webp",
+        "alt": "2023 Jetour Traveller – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/06.webp",
+        "alt": "2023 Jetour Traveller – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/07.webp",
+        "alt": "2023 Jetour Traveller – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/08.webp",
+        "alt": "2023 Jetour Traveller – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/09.webp",
+        "alt": "2023 Jetour Traveller – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0158/10.webp",
+        "alt": "2023 Jetour Traveller – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 105000,
@@ -2096,7 +5213,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0172/01.webp",
+        "alt": "2015 Mazda CX-5 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/02.webp",
+        "alt": "2015 Mazda CX-5 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/03.webp",
+        "alt": "2015 Mazda CX-5 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/04.webp",
+        "alt": "2015 Mazda CX-5 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/05.webp",
+        "alt": "2015 Mazda CX-5 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/06.webp",
+        "alt": "2015 Mazda CX-5 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/07.webp",
+        "alt": "2015 Mazda CX-5 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/08.webp",
+        "alt": "2015 Mazda CX-5 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/09.webp",
+        "alt": "2015 Mazda CX-5 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0172/10.webp",
+        "alt": "2015 Mazda CX-5 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 36000,
@@ -2200,6 +5388,13 @@ export const stockCars: Vehicle[] = [
         "width": 1800,
         "height": 1350,
         "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0146/10.webp",
+        "alt": "2023 Jetour X70 Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
       }
     ],
     "availability": "in-stock",
@@ -2242,7 +5437,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0164/01.webp",
+        "alt": "2016 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/02.webp",
+        "alt": "2016 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/03.webp",
+        "alt": "2016 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/04.webp",
+        "alt": "2016 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/05.webp",
+        "alt": "2016 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/06.webp",
+        "alt": "2016 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/07.webp",
+        "alt": "2016 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/08.webp",
+        "alt": "2016 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/09.webp",
+        "alt": "2016 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0164/10.webp",
+        "alt": "2016 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 28000,
@@ -2283,7 +5549,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0199/01.webp",
+        "alt": "2025 Jetour Traveller – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/02.webp",
+        "alt": "2025 Jetour Traveller – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/03.webp",
+        "alt": "2025 Jetour Traveller – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/04.webp",
+        "alt": "2025 Jetour Traveller – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/05.webp",
+        "alt": "2025 Jetour Traveller – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/06.webp",
+        "alt": "2025 Jetour Traveller – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/07.webp",
+        "alt": "2025 Jetour Traveller – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/08.webp",
+        "alt": "2025 Jetour Traveller – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/09.webp",
+        "alt": "2025 Jetour Traveller – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0199/10.webp",
+        "alt": "2025 Jetour Traveller – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 135000,
@@ -2324,7 +5661,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0166/01.webp",
+        "alt": "2024 Jetour Traveller C-DM – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/02.webp",
+        "alt": "2024 Jetour Traveller C-DM – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/03.webp",
+        "alt": "2024 Jetour Traveller C-DM – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/04.webp",
+        "alt": "2024 Jetour Traveller C-DM – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/05.webp",
+        "alt": "2024 Jetour Traveller C-DM – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/06.webp",
+        "alt": "2024 Jetour Traveller C-DM – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/07.webp",
+        "alt": "2024 Jetour Traveller C-DM – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/08.webp",
+        "alt": "2024 Jetour Traveller C-DM – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/09.webp",
+        "alt": "2024 Jetour Traveller C-DM – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0166/10.webp",
+        "alt": "2024 Jetour Traveller C-DM – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 120000,
@@ -2365,7 +5773,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0167/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0167/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 54000,
@@ -2406,7 +5885,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0171/01.webp",
+        "alt": "2019 Jetour X70 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/02.webp",
+        "alt": "2019 Jetour X70 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/03.webp",
+        "alt": "2019 Jetour X70 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/04.webp",
+        "alt": "2019 Jetour X70 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/05.webp",
+        "alt": "2019 Jetour X70 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/06.webp",
+        "alt": "2019 Jetour X70 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/07.webp",
+        "alt": "2019 Jetour X70 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/08.webp",
+        "alt": "2019 Jetour X70 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/09.webp",
+        "alt": "2019 Jetour X70 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0171/10.webp",
+        "alt": "2019 Jetour X70 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 37000,
@@ -2447,7 +5997,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0165/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0165/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 63000,
@@ -2488,7 +6109,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0195/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0195/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 27500,
@@ -2592,6 +6277,13 @@ export const stockCars: Vehicle[] = [
         "width": 1800,
         "height": 1350,
         "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0170/10.webp",
+        "alt": "2013 Toyota RAV4 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
       }
     ],
     "availability": "in-stock",
@@ -2634,7 +6326,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0152/01.webp",
+        "alt": "2025 BYD Yuan Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/02.webp",
+        "alt": "2025 BYD Yuan Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/03.webp",
+        "alt": "2025 BYD Yuan Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/04.webp",
+        "alt": "2025 BYD Yuan Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/05.webp",
+        "alt": "2025 BYD Yuan Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/06.webp",
+        "alt": "2025 BYD Yuan Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/07.webp",
+        "alt": "2025 BYD Yuan Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/08.webp",
+        "alt": "2025 BYD Yuan Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/09.webp",
+        "alt": "2025 BYD Yuan Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0152/10.webp",
+        "alt": "2025 BYD Yuan Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 99800,
@@ -2675,7 +6438,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0148/01.webp",
+        "alt": "2024 Toyota Corolla – 1",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/02.webp",
+        "alt": "2024 Toyota Corolla – 2",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/03.webp",
+        "alt": "2024 Toyota Corolla – 3",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/04.webp",
+        "alt": "2024 Toyota Corolla – 4",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/05.webp",
+        "alt": "2024 Toyota Corolla – 5",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/06.webp",
+        "alt": "2024 Toyota Corolla – 6",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/07.webp",
+        "alt": "2024 Toyota Corolla – 7",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/08.webp",
+        "alt": "2024 Toyota Corolla – 8",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/09.webp",
+        "alt": "2024 Toyota Corolla – 9",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0148/10.webp",
+        "alt": "2024 Toyota Corolla – 10",
+        "width": 1702,
+        "height": 1276,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 76000,
@@ -2716,7 +6550,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0123/01.webp",
+        "alt": "2016 Haval H6 Coupe – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/02.webp",
+        "alt": "2016 Haval H6 Coupe – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/03.webp",
+        "alt": "2016 Haval H6 Coupe – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/04.webp",
+        "alt": "2016 Haval H6 Coupe – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/05.webp",
+        "alt": "2016 Haval H6 Coupe – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/06.webp",
+        "alt": "2016 Haval H6 Coupe – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/07.webp",
+        "alt": "2016 Haval H6 Coupe – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/08.webp",
+        "alt": "2016 Haval H6 Coupe – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/09.webp",
+        "alt": "2016 Haval H6 Coupe – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0123/10.webp",
+        "alt": "2016 Haval H6 Coupe – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 25800,
@@ -2757,7 +6662,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a001/01.webp",
+        "alt": "2025 BYD Sealion 05 EV – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/02.webp",
+        "alt": "2025 BYD Sealion 05 EV – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/03.webp",
+        "alt": "2025 BYD Sealion 05 EV – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/04.webp",
+        "alt": "2025 BYD Sealion 05 EV – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/05.webp",
+        "alt": "2025 BYD Sealion 05 EV – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/06.webp",
+        "alt": "2025 BYD Sealion 05 EV – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/07.webp",
+        "alt": "2025 BYD Sealion 05 EV – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/08.webp",
+        "alt": "2025 BYD Sealion 05 EV – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/09.webp",
+        "alt": "2025 BYD Sealion 05 EV – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a001/10.webp",
+        "alt": "2025 BYD Sealion 05 EV – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 109000,
@@ -2798,7 +6774,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0127/01.webp",
+        "alt": "2024 Avatr 07 – 1",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/02.webp",
+        "alt": "2024 Avatr 07 – 2",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/03.webp",
+        "alt": "2024 Avatr 07 – 3",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/04.webp",
+        "alt": "2024 Avatr 07 – 4",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/05.webp",
+        "alt": "2024 Avatr 07 – 5",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/06.webp",
+        "alt": "2024 Avatr 07 – 6",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/07.webp",
+        "alt": "2024 Avatr 07 – 7",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/08.webp",
+        "alt": "2024 Avatr 07 – 8",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/09.webp",
+        "alt": "2024 Avatr 07 – 9",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0127/10.webp",
+        "alt": "2024 Avatr 07 – 10",
+        "width": 1800,
+        "height": 819,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 132000,
@@ -2839,7 +6886,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0086/01.webp",
+        "alt": "2016 Hanteng X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/02.webp",
+        "alt": "2016 Hanteng X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/03.webp",
+        "alt": "2016 Hanteng X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/04.webp",
+        "alt": "2016 Hanteng X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/05.webp",
+        "alt": "2016 Hanteng X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/06.webp",
+        "alt": "2016 Hanteng X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/07.webp",
+        "alt": "2016 Hanteng X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/08.webp",
+        "alt": "2016 Hanteng X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/09.webp",
+        "alt": "2016 Hanteng X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0086/10.webp",
+        "alt": "2016 Hanteng X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 30000,
@@ -2880,7 +6998,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0073/01.webp",
+        "alt": "2013 Toyota RAV4 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/02.webp",
+        "alt": "2013 Toyota RAV4 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/03.webp",
+        "alt": "2013 Toyota RAV4 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/04.webp",
+        "alt": "2013 Toyota RAV4 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/05.webp",
+        "alt": "2013 Toyota RAV4 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/06.webp",
+        "alt": "2013 Toyota RAV4 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/07.webp",
+        "alt": "2013 Toyota RAV4 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/08.webp",
+        "alt": "2013 Toyota RAV4 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/09.webp",
+        "alt": "2013 Toyota RAV4 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0073/10.webp",
+        "alt": "2013 Toyota RAV4 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 50000,
@@ -2921,7 +7110,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n67/01.webp",
+        "alt": "2023 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/02.webp",
+        "alt": "2023 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/03.webp",
+        "alt": "2023 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/04.webp",
+        "alt": "2023 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/05.webp",
+        "alt": "2023 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/06.webp",
+        "alt": "2023 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/07.webp",
+        "alt": "2023 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/08.webp",
+        "alt": "2023 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/09.webp",
+        "alt": "2023 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n67/10.webp",
+        "alt": "2023 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 55000,
@@ -2962,7 +7222,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n68/01.webp",
+        "alt": "2023 BYD Qin Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/02.webp",
+        "alt": "2023 BYD Qin Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/03.webp",
+        "alt": "2023 BYD Qin Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/04.webp",
+        "alt": "2023 BYD Qin Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/05.webp",
+        "alt": "2023 BYD Qin Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/06.webp",
+        "alt": "2023 BYD Qin Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/07.webp",
+        "alt": "2023 BYD Qin Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/08.webp",
+        "alt": "2023 BYD Qin Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/09.webp",
+        "alt": "2023 BYD Qin Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n68/10.webp",
+        "alt": "2023 BYD Qin Plus – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 53000,
@@ -3003,7 +7334,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n69/01.webp",
+        "alt": "2020 GAC Aion S – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/02.webp",
+        "alt": "2020 GAC Aion S – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/03.webp",
+        "alt": "2020 GAC Aion S – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/04.webp",
+        "alt": "2020 GAC Aion S – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/05.webp",
+        "alt": "2020 GAC Aion S – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/06.webp",
+        "alt": "2020 GAC Aion S – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/07.webp",
+        "alt": "2020 GAC Aion S – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/08.webp",
+        "alt": "2020 GAC Aion S – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/09.webp",
+        "alt": "2020 GAC Aion S – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n69/10.webp",
+        "alt": "2020 GAC Aion S – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 38000,
@@ -3044,7 +7446,78 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0154/01.webp",
+        "alt": "2015 Kia Sorento – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/02.webp",
+        "alt": "2015 Kia Sorento – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/03.webp",
+        "alt": "2015 Kia Sorento – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/04.webp",
+        "alt": "2015 Kia Sorento – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/05.webp",
+        "alt": "2015 Kia Sorento – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/06.webp",
+        "alt": "2015 Kia Sorento – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/07.webp",
+        "alt": "2015 Kia Sorento – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/08.webp",
+        "alt": "2015 Kia Sorento – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/09.webp",
+        "alt": "2015 Kia Sorento – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0154/10.webp",
+        "alt": "2015 Kia Sorento – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 48000,
@@ -3085,7 +7558,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0155/01.webp",
+        "alt": "2024 Deepal SL03 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/02.webp",
+        "alt": "2024 Deepal SL03 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/03.webp",
+        "alt": "2024 Deepal SL03 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/04.webp",
+        "alt": "2024 Deepal SL03 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/05.webp",
+        "alt": "2024 Deepal SL03 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/06.webp",
+        "alt": "2024 Deepal SL03 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/07.webp",
+        "alt": "2024 Deepal SL03 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/08.webp",
+        "alt": "2024 Deepal SL03 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/09.webp",
+        "alt": "2024 Deepal SL03 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0155/10.webp",
+        "alt": "2024 Deepal SL03 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 86600,
@@ -3126,7 +7670,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0149/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0149/10.webp",
+        "alt": "2016 Landwind X7 – 10",
+        "width": 1280,
+        "height": 960,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 30000,
@@ -3167,7 +7782,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0142/01.webp",
+        "alt": "2014 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/02.webp",
+        "alt": "2014 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/03.webp",
+        "alt": "2014 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/04.webp",
+        "alt": "2014 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/05.webp",
+        "alt": "2014 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/06.webp",
+        "alt": "2014 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/07.webp",
+        "alt": "2014 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/08.webp",
+        "alt": "2014 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/09.webp",
+        "alt": "2014 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0142/10.webp",
+        "alt": "2014 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
@@ -3208,7 +7894,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0102/01.webp",
+        "alt": "2019 Hyundai ix35 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/02.webp",
+        "alt": "2019 Hyundai ix35 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/03.webp",
+        "alt": "2019 Hyundai ix35 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/04.webp",
+        "alt": "2019 Hyundai ix35 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/05.webp",
+        "alt": "2019 Hyundai ix35 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/06.webp",
+        "alt": "2019 Hyundai ix35 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/07.webp",
+        "alt": "2019 Hyundai ix35 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/08.webp",
+        "alt": "2019 Hyundai ix35 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/09.webp",
+        "alt": "2019 Hyundai ix35 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0102/10.webp",
+        "alt": "2019 Hyundai ix35 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 59000,
@@ -3249,7 +8006,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0153/01.webp",
+        "alt": "2024 Jetour Shanhai T2 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/02.webp",
+        "alt": "2024 Jetour Shanhai T2 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/03.webp",
+        "alt": "2024 Jetour Shanhai T2 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/04.webp",
+        "alt": "2024 Jetour Shanhai T2 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/05.webp",
+        "alt": "2024 Jetour Shanhai T2 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/06.webp",
+        "alt": "2024 Jetour Shanhai T2 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/07.webp",
+        "alt": "2024 Jetour Shanhai T2 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/08.webp",
+        "alt": "2024 Jetour Shanhai T2 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/09.webp",
+        "alt": "2024 Jetour Shanhai T2 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0153/10.webp",
+        "alt": "2024 Jetour Shanhai T2 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 130000,
@@ -3290,7 +8118,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0160/01.webp",
+        "alt": "2023 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/02.webp",
+        "alt": "2023 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/03.webp",
+        "alt": "2023 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/04.webp",
+        "alt": "2023 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/05.webp",
+        "alt": "2023 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/06.webp",
+        "alt": "2023 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/07.webp",
+        "alt": "2023 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/08.webp",
+        "alt": "2023 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/09.webp",
+        "alt": "2023 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0160/10.webp",
+        "alt": "2023 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 67000,
@@ -3331,7 +8230,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0150/01.webp",
+        "alt": "2021 Neta U – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/02.webp",
+        "alt": "2021 Neta U – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/03.webp",
+        "alt": "2021 Neta U – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/04.webp",
+        "alt": "2021 Neta U – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/05.webp",
+        "alt": "2021 Neta U – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/06.webp",
+        "alt": "2021 Neta U – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/07.webp",
+        "alt": "2021 Neta U – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/08.webp",
+        "alt": "2021 Neta U – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/09.webp",
+        "alt": "2021 Neta U – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0150/10.webp",
+        "alt": "2021 Neta U – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 53000,
@@ -3372,7 +8342,78 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0031/01.webp",
+        "alt": "2012 Toyota Highlander – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/02.webp",
+        "alt": "2012 Toyota Highlander – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/03.webp",
+        "alt": "2012 Toyota Highlander – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/04.webp",
+        "alt": "2012 Toyota Highlander – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/05.webp",
+        "alt": "2012 Toyota Highlander – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/06.webp",
+        "alt": "2012 Toyota Highlander – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/07.webp",
+        "alt": "2012 Toyota Highlander – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/08.webp",
+        "alt": "2012 Toyota Highlander – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/09.webp",
+        "alt": "2012 Toyota Highlander – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0031/10.webp",
+        "alt": "2012 Toyota Highlander – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 46000,
@@ -3413,7 +8454,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0071/01.webp",
+        "alt": "2022 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/02.webp",
+        "alt": "2022 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/03.webp",
+        "alt": "2022 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/04.webp",
+        "alt": "2022 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/05.webp",
+        "alt": "2022 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/06.webp",
+        "alt": "2022 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/07.webp",
+        "alt": "2022 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/08.webp",
+        "alt": "2022 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/09.webp",
+        "alt": "2022 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 2400,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0071/10.webp",
+        "alt": "2022 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 62000,
@@ -3495,7 +8607,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n81/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n81/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 56800,
@@ -3536,7 +8719,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n82/01.webp",
+        "alt": "2022 Toyota Corolla – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/02.webp",
+        "alt": "2022 Toyota Corolla – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/03.webp",
+        "alt": "2022 Toyota Corolla – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/04.webp",
+        "alt": "2022 Toyota Corolla – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/05.webp",
+        "alt": "2022 Toyota Corolla – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/06.webp",
+        "alt": "2022 Toyota Corolla – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/07.webp",
+        "alt": "2022 Toyota Corolla – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/08.webp",
+        "alt": "2022 Toyota Corolla – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/09.webp",
+        "alt": "2022 Toyota Corolla – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n82/10.webp",
+        "alt": "2022 Toyota Corolla – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 61000,
@@ -3577,7 +8831,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n83/01.webp",
+        "alt": "2022 Toyota Levin – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/02.webp",
+        "alt": "2022 Toyota Levin – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/03.webp",
+        "alt": "2022 Toyota Levin – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/04.webp",
+        "alt": "2022 Toyota Levin – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/05.webp",
+        "alt": "2022 Toyota Levin – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/06.webp",
+        "alt": "2022 Toyota Levin – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/07.webp",
+        "alt": "2022 Toyota Levin – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/08.webp",
+        "alt": "2022 Toyota Levin – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/09.webp",
+        "alt": "2022 Toyota Levin – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n83/10.webp",
+        "alt": "2022 Toyota Levin – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 56800,
@@ -3618,7 +8943,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0085/01.webp",
+        "alt": "2017 Zotye SR9 – 1",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/02.webp",
+        "alt": "2017 Zotye SR9 – 2",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/03.webp",
+        "alt": "2017 Zotye SR9 – 3",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/04.webp",
+        "alt": "2017 Zotye SR9 – 4",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/05.webp",
+        "alt": "2017 Zotye SR9 – 5",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/06.webp",
+        "alt": "2017 Zotye SR9 – 6",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/07.webp",
+        "alt": "2017 Zotye SR9 – 7",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/08.webp",
+        "alt": "2017 Zotye SR9 – 8",
+        "width": 1364,
+        "height": 1024,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/09.webp",
+        "alt": "2017 Zotye SR9 – 9",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0085/10.webp",
+        "alt": "2017 Zotye SR9 – 10",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 30000,
@@ -3659,7 +9055,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0169/01.webp",
+        "alt": "2022 ORA Good Cat – 1",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/02.webp",
+        "alt": "2022 ORA Good Cat – 2",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/03.webp",
+        "alt": "2022 ORA Good Cat – 3",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/04.webp",
+        "alt": "2022 ORA Good Cat – 4",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/05.webp",
+        "alt": "2022 ORA Good Cat – 5",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/06.webp",
+        "alt": "2022 ORA Good Cat – 6",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/07.webp",
+        "alt": "2022 ORA Good Cat – 7",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/08.webp",
+        "alt": "2022 ORA Good Cat – 8",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/09.webp",
+        "alt": "2022 ORA Good Cat – 9",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0169/10.webp",
+        "alt": "2022 ORA Good Cat – 10",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 60000,
@@ -3700,7 +9167,78 @@ export const stockCars: Vehicle[] = [
     "seats": 5,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0108/01.webp",
+        "alt": "2022 Chery Tiggo 8 – 1",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/02.webp",
+        "alt": "2022 Chery Tiggo 8 – 2",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/03.webp",
+        "alt": "2022 Chery Tiggo 8 – 3",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/04.webp",
+        "alt": "2022 Chery Tiggo 8 – 4",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/05.webp",
+        "alt": "2022 Chery Tiggo 8 – 5",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/06.webp",
+        "alt": "2022 Chery Tiggo 8 – 6",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/07.webp",
+        "alt": "2022 Chery Tiggo 8 – 7",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/08.webp",
+        "alt": "2022 Chery Tiggo 8 – 8",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/09.webp",
+        "alt": "2022 Chery Tiggo 8 – 9",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0108/10.webp",
+        "alt": "2022 Chery Tiggo 8 – 10",
+        "width": 1706,
+        "height": 1279,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 55000,
@@ -3804,6 +9342,13 @@ export const stockCars: Vehicle[] = [
         "width": 1800,
         "height": 1350,
         "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0077/10.webp",
+        "alt": "2016 Landwind X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
       }
     ],
     "availability": "in-stock",
@@ -3850,64 +9395,71 @@ export const stockCars: Vehicle[] = [
       {
         "src": "/images/stock/a0026/01.webp",
         "alt": "2020 Great Wall Poer – 1",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/02.webp",
         "alt": "2020 Great Wall Poer – 2",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/03.webp",
         "alt": "2020 Great Wall Poer – 3",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/04.webp",
         "alt": "2020 Great Wall Poer – 4",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/05.webp",
         "alt": "2020 Great Wall Poer – 5",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/06.webp",
         "alt": "2020 Great Wall Poer – 6",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/07.webp",
         "alt": "2020 Great Wall Poer – 7",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/08.webp",
         "alt": "2020 Great Wall Poer – 8",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0026/09.webp",
         "alt": "2020 Great Wall Poer – 9",
-        "width": 1800,
-        "height": 1350,
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0026/10.webp",
+        "alt": "2020 Great Wall Poer – 10",
+        "width": 1632,
+        "height": 1224,
         "kind": "official"
       }
     ],
@@ -6129,7 +11681,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0130/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0130/10.webp",
+        "alt": "2016 Landwind X7 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 28000,
@@ -6400,71 +12023,64 @@ export const stockCars: Vehicle[] = [
       {
         "src": "/images/stock/a0068/01.webp",
         "alt": "2019 Great Wall Poer – 1",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/02.webp",
         "alt": "2019 Great Wall Poer – 2",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/03.webp",
         "alt": "2019 Great Wall Poer – 3",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/04.webp",
         "alt": "2019 Great Wall Poer – 4",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/05.webp",
         "alt": "2019 Great Wall Poer – 5",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/06.webp",
         "alt": "2019 Great Wall Poer – 6",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/07.webp",
         "alt": "2019 Great Wall Poer – 7",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/08.webp",
         "alt": "2019 Great Wall Poer – 8",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       },
       {
         "src": "/images/stock/a0068/09.webp",
         "alt": "2019 Great Wall Poer – 9",
-        "width": 1632,
-        "height": 1224,
-        "kind": "official"
-      },
-      {
-        "src": "/images/stock/a0068/10.webp",
-        "alt": "2019 Great Wall Poer – 10",
-        "width": 1632,
-        "height": 1224,
+        "width": 1800,
+        "height": 1350,
         "kind": "official"
       }
     ],
@@ -7051,7 +12667,71 @@ export const stockCars: Vehicle[] = [
     "seats": 7,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0037/01.webp",
+        "alt": "2023 Jetour X70 Plus – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/02.webp",
+        "alt": "2023 Jetour X70 Plus – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/03.webp",
+        "alt": "2023 Jetour X70 Plus – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/04.webp",
+        "alt": "2023 Jetour X70 Plus – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/05.webp",
+        "alt": "2023 Jetour X70 Plus – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/06.webp",
+        "alt": "2023 Jetour X70 Plus – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/07.webp",
+        "alt": "2023 Jetour X70 Plus – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/08.webp",
+        "alt": "2023 Jetour X70 Plus – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0037/09.webp",
+        "alt": "2023 Jetour X70 Plus – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 68800,
@@ -9298,7 +14978,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0070/01.webp",
+        "alt": "2013 Toyota RAV4 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/02.webp",
+        "alt": "2013 Toyota RAV4 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/03.webp",
+        "alt": "2013 Toyota RAV4 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/04.webp",
+        "alt": "2013 Toyota RAV4 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/05.webp",
+        "alt": "2013 Toyota RAV4 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/06.webp",
+        "alt": "2013 Toyota RAV4 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/07.webp",
+        "alt": "2013 Toyota RAV4 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/08.webp",
+        "alt": "2013 Toyota RAV4 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0070/09.webp",
+        "alt": "2013 Toyota RAV4 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 50000,
@@ -9666,7 +15410,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0090/01.webp",
+        "alt": "2016 Landwind X7 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/02.webp",
+        "alt": "2016 Landwind X7 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/03.webp",
+        "alt": "2016 Landwind X7 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/04.webp",
+        "alt": "2016 Landwind X7 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/05.webp",
+        "alt": "2016 Landwind X7 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/06.webp",
+        "alt": "2016 Landwind X7 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/07.webp",
+        "alt": "2016 Landwind X7 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/08.webp",
+        "alt": "2016 Landwind X7 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0090/09.webp",
+        "alt": "2016 Landwind X7 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 39800,
@@ -10094,13 +15902,6 @@ export const stockCars: Vehicle[] = [
       {
         "src": "/images/stock/a0028/09.webp",
         "alt": "2017 Landwind X7 – 9",
-        "width": 1800,
-        "height": 1350,
-        "kind": "official"
-      },
-      {
-        "src": "/images/stock/a0028/10.webp",
-        "alt": "2017 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
         "kind": "official"
