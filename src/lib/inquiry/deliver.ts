@@ -107,10 +107,10 @@ function htmlBody(e: Envelope): string {
     )
     .join("");
   return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5">
-<p style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#bf3a20;margin:0 0 12px">New website inquiry</p>
+<p style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1f4f85;margin:0 0 12px">New website inquiry</p>
 <table style="border-collapse:collapse">${tr}</table>
 <p style="margin:20px 0 6px;color:#5f6873">Message</p>
-<div style="white-space:pre-wrap;border-left:3px solid #bf3a20;padding:4px 0 4px 12px">${escapeHtml(e.inquiry.message)}</div>
+<div style="white-space:pre-wrap;border-left:3px solid #1f4f85;padding:4px 0 4px 12px">${escapeHtml(e.inquiry.message)}</div>
 </div>`;
 }
 

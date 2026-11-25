@@ -19,7 +19,7 @@ export function Wordmark({ className, tone = "light" }: { className?: string; to
       <Image src="/images/site/logo-mark.png" alt="" width={512} height={512} priority className="size-[1.75em] shrink-0" />
       <span className="inline-flex items-baseline gap-[0.18em]">
         <span>GS</span>
-        <span aria-hidden="true" className="inline-block h-[0.32em] w-[0.32em] translate-y-[-0.05em] bg-signal-600" />
+        <span aria-hidden="true" className={cn("inline-block h-[0.32em] w-[0.32em] translate-y-[-0.05em]", tone === "light" ? "bg-signal-500" : "bg-signal-600")} />
         <span>AUTO</span>
       </span>
     </span>

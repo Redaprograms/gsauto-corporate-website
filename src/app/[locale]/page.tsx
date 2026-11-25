@@ -1,8 +1,7 @@
-import { Banknote, CarFront, Gavel, ShoppingBag, type LucideIcon } from "lucide-react";
+import { Banknote, CarFront, Gavel, MapPin, ShoppingBag, type LucideIcon } from "lucide-react";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { LotCard } from "@/components/commerce/LotCard";
-import { HeroMosaic } from "@/components/home/HeroMosaic";
 import { HeroSearch } from "@/components/home/HeroSearch";
 import { Arrow } from "@/components/ui/Arrow";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/Button";
@@ -18,7 +17,9 @@ import { pageMetadata } from "@/lib/seo";
 import { formatNumber } from "@/lib/utils";
 import { getAllVehicles, getBodyTypeCounts, getBrands, getFeaturedVehicles } from "@/lib/vehicles";
 import { whatsappLink } from "@/lib/whatsapp";
-import { BODY_TYPES } from "@/types/vehicle";
+import { BODY_TYPES, type Powertrain } from "@/types/vehicle";
+
+const NEW_ENERGY: Powertrain[] = ["bev", "phev", "erev", "hev"];
 
 // Open auction lots change over time; refresh the page hourly.
 export const revalidate = 3600;
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
 }
 
 const WAYS: { key: "cars" | "lease" | "bid" | "mall"; href: string; icon: LucideIcon; image: string }[] = [
-  { key: "cars", href: "/vehicles", icon: CarFront, image: "/images/vehicles/byd-han-ev/1.jpg" },
+  { key: "cars", href: "/vehicles", icon: CarFront, image: "/images/site/yard-top-down.webp" },
   { key: "lease", href: "/lease", icon: Banknote, image: "/images/vehicles/volkswagen-tiguan-l/1.jpg" },
   { key: "bid", href: "/bid", icon: Gavel, image: "/images/vehicles/toyota-frontlander/2.jpg" },
   { key: "mall", href: "/mall", icon: ShoppingBag, image: "/images/vehicles/byd-seagull/3.jpg" },
@@ -58,14 +59,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
   const topBrands = [...brands].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 8);
   const lots = getOpenLots().slice(0, 3);
   const all = getAllVehicles();
+  const newEnergy = all.filter((v) => v.powertrain && NEW_ENERGY.includes(v.powertrain)).length;
   const suggestions = [...new Set([...brands.map((b) => b.name), ...all.map((v) => `${v.brand} ${v.model}`)])];
-  const mosaic = all.flatMap((v) => v.images.map((i) => i.src));
 
   return (
     <>
       {/* ---- Hero ------------------------------------------------------- */}
       <section className="relative isolate overflow-hidden bg-ink-950 text-white">
-        <HeroMosaic images={mosaic} />
+        {/* The GSAUTO yard at the Guangzhou Automobile Export (Baiyun) Base. */}
+        <div aria-hidden="true" className="absolute inset-0 -z-20">
+          <Image src="/images/site/yard-gate-aerial.webp" alt="" fill priority sizes="100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(7_9_13/0.88)_0%,rgb(7_9_13/0.74)_55%,rgb(7_9_13/0.82)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink-950 to-transparent" />
+        </div>
         <div className="container-site flex min-h-[640px] flex-col items-center justify-center py-24 text-center lg:min-h-[760px]">
           <p className="label-mono text-steel-300">{t("hero.eyebrow")}</p>
           <h1 className="font-expanded mt-7 max-w-[18ch] text-display-2xl font-semibold tracking-[-0.03em]">
@@ -138,6 +144,25 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
         </div>
       </section>
 
+      {/* ---- Our Guangzhou yard ----------------------------------------- */}
+      <section className="bg-white py-section">
+        <div className="container-site grid gap-12 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-4">
+            <SectionHeader eyebrow={t("yard.eyebrow")} title={t("yard.title")} compact />
+            <p className="mt-6 leading-7 text-steel-500">{t("yard.lead")}</p>
+            <p className="mt-6 flex gap-3 text-sm leading-6 text-ink-900">
+              <MapPin aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-signal-600" />
+              <span>{company.address.street}, {company.address.district}, {company.address.city}</span>
+            </p>
+            <ButtonLink href="/contact" className="mt-8">{t("yard.cta")}</ButtonLink>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-[1.45fr_1fr] lg:col-span-8 lg:h-[30rem]">
+            <YardPhoto src="/images/site/hq-building.webp" alt={t("yard.buildingAlt")} caption={t("yard.buildingCaption")} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 40vw" />
+            <YardPhoto src="/images/site/yard-aerial.webp" alt={t("yard.aerialAlt")} caption={t("yard.aerialCaption")} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 28vw" />
+          </div>
+        </div>
+      </section>
+
       {/* ---- Featured vehicles ------------------------------------------ */}
       <section className="bg-porcelain-100 py-section">
         <div className="container-site">
@@ -170,6 +195,20 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
                   </span>
                 </Link>
               ))}
+              <Link href={`/vehicles?power=${NEW_ENERGY.join(",")}`} className="group flex flex-col justify-between gap-8 bg-white p-6 transition-colors hover:bg-ink-900 hover:text-white">
+                <span className="label-mono text-emerald-700 group-hover:text-emerald-300">{t("categories.count", { count: newEnergy })}</span>
+                <span className="flex items-center justify-between gap-3 text-lg font-semibold">
+                  {t("categories.newEnergy")}
+                  <Arrow className="opacity-0 transition-opacity group-hover:opacity-100" />
+                </span>
+              </Link>
+              <Link href="/vehicles" className="group col-span-2 flex flex-col justify-between gap-8 bg-signal-600 p-6 text-white transition-colors hover:bg-signal-700 sm:col-span-1">
+                <span className="label-mono text-signal-100">{t("categories.count", { count: all.length })}</span>
+                <span className="flex items-center justify-between gap-3 text-lg font-semibold">
+                  {t("categories.all")}
+                  <Arrow />
+                </span>
+              </Link>
             </div>
           </div>
           <div className="lg:col-span-5">
@@ -241,7 +280,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
 
       {/* ---- Global reach ----------------------------------------------- */}
       <section className="relative isolate overflow-hidden bg-ink-950 py-section text-white">
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_30%,rgb(191_58_32/0.18),transparent_45%),radial-gradient(circle_at_85%_70%,rgb(37_211_102/0.08),transparent_40%)]" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_30%,rgb(31_79_133/0.35),transparent_45%),radial-gradient(circle_at_85%_70%,rgb(37_211_102/0.08),transparent_40%)]" />
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-5">
             <p className="label-mono text-signal-500">{t("global.eyebrow")}</p>
@@ -299,6 +338,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
         </div>
       </section>
     </>
+  );
+}
+
+function YardPhoto({ src, alt, caption, sizes }: { src: string; alt: string; caption: string; sizes: string }) {
+  return (
+    <figure className="relative isolate aspect-[4/3] overflow-hidden rounded-sm bg-porcelain-200 sm:aspect-auto sm:h-80 lg:h-full">
+      <Image src={src} alt={alt} fill sizes={sizes} className="-z-10 object-cover" />
+      <figcaption className="label-mono absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/80 to-transparent px-5 pt-10 pb-4 text-white">{caption}</figcaption>
+    </figure>
   );
 }
 

@@ -109,7 +109,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
         eyebrow={t("eyebrow")}
         title={t("title")}
         lead={t("lead")}
-        image="/images/vehicles/byd-han-ev/2.jpg"
+        image="/images/site/yard-top-down.webp"
         breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("vehicles") }]}
       />
 

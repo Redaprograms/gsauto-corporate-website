@@ -19,7 +19,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   const nav = await getTranslations({ locale, namespace: "nav" });
   return (
     <div className="bg-porcelain-100">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/vehicles/byd-han-ev/3.jpg" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("about") }]} />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/site/hq-building.webp" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("about") }]} />
       <section className="container-site grid gap-12 py-section lg:grid-cols-[1fr_1fr]">
         <div>
           <h2 className="text-display-md font-semibold">{t("profileTitle")}</h2>

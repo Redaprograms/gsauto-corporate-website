@@ -18,7 +18,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
   const stages = ["source","prepare","export","deliver"];
   return (
     <div className="bg-porcelain-100">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/vehicles/toyota-frontlander/1.jpg" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("services") }]} />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/site/yard-aerial.webp" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("services") }]} />
       <section className="container-site py-section">
         <div className="grid gap-px border border-porcelain-300 bg-porcelain-300 md:grid-cols-4">
           {stages.map((stage, i) => (

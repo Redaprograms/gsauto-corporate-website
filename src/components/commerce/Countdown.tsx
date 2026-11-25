@@ -40,7 +40,7 @@ export function Countdown({ closesAt, tone = "light" }: { closesAt: string; tone
   return (
     <p className={`flex items-baseline gap-2 text-sm ${muted}`}>
       <span>{t("closesIn")}</span>
-      <span className={`font-mono font-medium tabular-nums ${urgent ? "text-signal-600" : tone === "dark" ? "text-white" : "text-ink-900"}`} dir="ltr">
+      <span className={`font-mono font-medium tabular-nums ${urgent ? (tone === "dark" ? "text-signal-500" : "text-signal-600") : tone === "dark" ? "text-white" : "text-ink-900"}`} dir="ltr">
         {t("timeLeft", { days, hours, minutes })}
       </span>
     </p>

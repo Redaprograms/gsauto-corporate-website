@@ -94,7 +94,9 @@
       "eyebrow": "Catalogue",
       "title": "Parcourir par type de carrosserie",
       "lead": "Des citadines électriques compactes aux monospaces sept places et aux pick-up utilitaires — chaque modèle bénéficie de l’accompagnement export de notre équipe à Canton.",
-      "count": "{count, plural, =0 {Sur demande} one {# modèle en ligne} other {# modèles en ligne}}"
+      "count": "{count, plural, =0 {Sur demande} one {# modèle en ligne} other {# modèles en ligne}}",
+      "newEnergy": "Électriques et hybrides",
+      "all": "Tous les véhicules"
     },
     "featured": {
       "eyebrow": "Sélection",
@@ -170,6 +172,16 @@
         "body": "Bornes de recharge, pièces d’entretien et accessoires, expédiés avec vos véhicules.",
         "cta": "Visiter la boutique"
       }
+    },
+    "yard": {
+      "eyebrow": "Notre parc à Guangzhou",
+      "title": "Venez voir les voitures sur place",
+      "lead": "Notre siège se trouve à la Base d'exportation automobile de Guangzhou (Baiyun). Le parc dispose de sa propre zone d'inspection des véhicules et d'un bureau d'immatriculation.",
+      "cta": "Organiser une visite",
+      "buildingCaption": "Siège · district de Baiyun",
+      "buildingAlt": "Bâtiment du siège de GSAUTO avec le logo GS et la zone d'inspection des véhicules",
+      "aerialCaption": "Le parc vu du ciel",
+      "aerialAlt": "Vue aérienne des rangées de voitures dans le parc de GSAUTO"
     },
     "auctions": {
       "eyebrow": "Enchères",

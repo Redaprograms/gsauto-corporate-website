@@ -18,7 +18,7 @@ export default async function GlobalPage({ params }: { params: Promise<{ locale:
   const countries = ["JO","AE","SA","IL","IR","EG","DJ","ET","KE","GH","GM","KZ","UZ","TJ","AM","BY","MK","CO","CR"];
   return (
     <div className="bg-porcelain-100">
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/vehicles/volkswagen-tiguan-l/2.jpg" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("global") }]} />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} image="/images/site/yard-gate-aerial.webp" breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("global") }]} />
       <section className="bg-ink-950 py-section text-white">
         <div className="container-site">
           <h2 className="text-display-md font-semibold">{t("basesTitle")}</h2>

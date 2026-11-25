@@ -94,7 +94,9 @@
       "eyebrow": "Catalog",
       "title": "Browse by body type",
       "lead": "From compact city EVs to seven-seat MPVs and working pickups — every listing comes with export support from our Guangzhou team.",
-      "count": "{count, plural, =0 {On request} one {# model online} other {# models online}}"
+      "count": "{count, plural, =0 {On request} one {# model online} other {# models online}}",
+      "newEnergy": "Electric & hybrid",
+      "all": "All vehicles"
     },
     "featured": {
       "eyebrow": "Selected models",
@@ -170,6 +172,16 @@
         "body": "Chargers, maintenance parts and accessories, shipped with your vehicles.",
         "cta": "Visit the mall"
       }
+    },
+    "yard": {
+      "eyebrow": "Our Guangzhou yard",
+      "title": "Come and see the cars yourself",
+      "lead": "Our headquarters is at the Guangzhou Automobile Export (Baiyun) Base. The yard has its own vehicle inspection area and vehicle registration service station.",
+      "cta": "Plan a visit",
+      "buildingCaption": "Headquarters · Baiyun District",
+      "buildingAlt": "GSAUTO headquarters building with the GS logo and the vehicle inspection area",
+      "aerialCaption": "The yard from above",
+      "aerialAlt": "Aerial view of rows of cars in the GSAUTO yard"
     },
     "auctions": {
       "eyebrow": "Auctions",

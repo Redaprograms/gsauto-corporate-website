@@ -24,7 +24,7 @@ export function PageHero({ eyebrow, title, lead, image, breadcrumbs, children, c
         </>
       )}
       {!image && (
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_20%,rgb(191_58_32/0.22),transparent_45%)]" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_85%_20%,rgb(31_79_133/0.4),transparent_45%)]" />
       )}
       <div className="container-site py-14 lg:py-20">
         {breadcrumbs && <Breadcrumbs items={breadcrumbs} />}
