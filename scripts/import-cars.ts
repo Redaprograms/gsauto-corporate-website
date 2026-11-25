@@ -9,7 +9,8 @@
  * writes:
  *
  * - `src/data/stock/cars.generated.ts`  the cars shown on the website
- * - `public/images/stock/<id>/NN.webp`  resized photos (location data removed)
+ * - `public/images/stock/<id>/NN-<hash>.webp`  resized photos (location data removed;
+ *    the hash changes with the photo, so browsers never show an old copy)
  *
  * Only public information is copied. Floor prices, negotiation room,
  * purchase dates, appraisers, plates and VINs are never read.
@@ -20,6 +21,7 @@
  * - a new brand or model series must first be added to scripts/cars/dictionary.ts.
  */
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -267,12 +269,16 @@ async function processPhotos(id: string, alt: string, cache: PhotoCache): Promis
         source = temporary;
       }
       // rotate() applies the phone's orientation; metadata (GPS, camera) is not copied.
-      const info = await sharp(source)
+      const { data, info } = await sharp(source)
         .rotate()
         .resize({ width: MAX_PHOTO_WIDTH, withoutEnlargement: true })
         .webp({ quality: 80 })
-        .toFile(path.join(outDir, `${n}.webp`));
-      images.push({ src: `/images/stock/${slugDir}/${n}.webp`, alt: `${alt} – ${images.length + 1}`, width: info.width, height: info.height, kind: "official" });
+        .toBuffer({ resolveWithObject: true });
+      // The name carries a hash of the content, so a changed photo gets a new
+      // address and browsers and image caches never show the old one.
+      const name = `${n}-${createHash("sha1").update(data).digest("hex").slice(0, 8)}.webp`;
+      fs.writeFileSync(path.join(outDir, name), data);
+      images.push({ src: `/images/stock/${slugDir}/${name}`, alt: `${alt} – ${images.length + 1}`, width: info.width, height: info.height, kind: "official" });
     } catch (error) {
       failed = true;
       warn(`${id}: could not read photo "${file}" (${(error as Error).message.split("\n")[0]}). Save it as JPG and run the import again.`);

@@ -19,70 +19,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0080/01.webp",
+        "src": "/images/stock/a0080/01-ac32fd7c.webp",
         "alt": "2024 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/02.webp",
+        "src": "/images/stock/a0080/02-3f8492f2.webp",
         "alt": "2024 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/03.webp",
+        "src": "/images/stock/a0080/03-5113c6c5.webp",
         "alt": "2024 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/04.webp",
+        "src": "/images/stock/a0080/04-d7e8c42c.webp",
         "alt": "2024 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/05.webp",
+        "src": "/images/stock/a0080/05-72559daf.webp",
         "alt": "2024 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/06.webp",
+        "src": "/images/stock/a0080/06-b1b24165.webp",
         "alt": "2024 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/07.webp",
+        "src": "/images/stock/a0080/07-41e73eda.webp",
         "alt": "2024 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/08.webp",
+        "src": "/images/stock/a0080/08-65ae9bf4.webp",
         "alt": "2024 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/09.webp",
+        "src": "/images/stock/a0080/09-d2f3f153.webp",
         "alt": "2024 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0080/10.webp",
+        "src": "/images/stock/a0080/10-d99956f4.webp",
         "alt": "2024 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -131,70 +131,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0137/01.webp",
+        "src": "/images/stock/a0137/01-30ae48b0.webp",
         "alt": "2024 BYD Yuan Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/02.webp",
+        "src": "/images/stock/a0137/02-1c00320a.webp",
         "alt": "2024 BYD Yuan Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/03.webp",
+        "src": "/images/stock/a0137/03-e1024232.webp",
         "alt": "2024 BYD Yuan Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/04.webp",
+        "src": "/images/stock/a0137/04-5505f568.webp",
         "alt": "2024 BYD Yuan Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/05.webp",
+        "src": "/images/stock/a0137/05-0b8ef3ff.webp",
         "alt": "2024 BYD Yuan Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/06.webp",
+        "src": "/images/stock/a0137/06-736b0406.webp",
         "alt": "2024 BYD Yuan Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/07.webp",
+        "src": "/images/stock/a0137/07-471f3a3d.webp",
         "alt": "2024 BYD Yuan Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/08.webp",
+        "src": "/images/stock/a0137/08-9cbd309b.webp",
         "alt": "2024 BYD Yuan Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/09.webp",
+        "src": "/images/stock/a0137/09-b8787da4.webp",
         "alt": "2024 BYD Yuan Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0137/10.webp",
+        "src": "/images/stock/a0137/10-d4f42b68.webp",
         "alt": "2024 BYD Yuan Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -243,70 +243,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0105/01.webp",
+        "src": "/images/stock/a0105/01-5bd0f9b2.webp",
         "alt": "2016 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/02.webp",
+        "src": "/images/stock/a0105/02-f2e38c30.webp",
         "alt": "2016 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/03.webp",
+        "src": "/images/stock/a0105/03-46085dde.webp",
         "alt": "2016 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/04.webp",
+        "src": "/images/stock/a0105/04-a18232d1.webp",
         "alt": "2016 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/05.webp",
+        "src": "/images/stock/a0105/05-bfa688de.webp",
         "alt": "2016 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/06.webp",
+        "src": "/images/stock/a0105/06-6ecbebd8.webp",
         "alt": "2016 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/07.webp",
+        "src": "/images/stock/a0105/07-e4594c7d.webp",
         "alt": "2016 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/08.webp",
+        "src": "/images/stock/a0105/08-11b73fb7.webp",
         "alt": "2016 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/09.webp",
+        "src": "/images/stock/a0105/09-99080d2f.webp",
         "alt": "2016 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0105/10.webp",
+        "src": "/images/stock/a0105/10-99adc46b.webp",
         "alt": "2016 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -355,70 +355,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0163/01.webp",
+        "src": "/images/stock/a0163/01-2555ce38.webp",
         "alt": "2021 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/02.webp",
+        "src": "/images/stock/a0163/02-1114fc9d.webp",
         "alt": "2021 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/03.webp",
+        "src": "/images/stock/a0163/03-15104376.webp",
         "alt": "2021 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/04.webp",
+        "src": "/images/stock/a0163/04-7322239a.webp",
         "alt": "2021 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/05.webp",
+        "src": "/images/stock/a0163/05-6e2d2b73.webp",
         "alt": "2021 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/06.webp",
+        "src": "/images/stock/a0163/06-6ea17794.webp",
         "alt": "2021 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/07.webp",
+        "src": "/images/stock/a0163/07-720f519e.webp",
         "alt": "2021 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/08.webp",
+        "src": "/images/stock/a0163/08-a1881928.webp",
         "alt": "2021 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/09.webp",
+        "src": "/images/stock/a0163/09-db0854b9.webp",
         "alt": "2021 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0163/10.webp",
+        "src": "/images/stock/a0163/10-a8b3fc7d.webp",
         "alt": "2021 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -467,70 +467,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0191/01.webp",
+        "src": "/images/stock/a0191/01-e86b0906.webp",
         "alt": "2024 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/02.webp",
+        "src": "/images/stock/a0191/02-88f4af5d.webp",
         "alt": "2024 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/03.webp",
+        "src": "/images/stock/a0191/03-345c507a.webp",
         "alt": "2024 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/04.webp",
+        "src": "/images/stock/a0191/04-d4efb285.webp",
         "alt": "2024 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/05.webp",
+        "src": "/images/stock/a0191/05-8b1a87f0.webp",
         "alt": "2024 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/06.webp",
+        "src": "/images/stock/a0191/06-635856e8.webp",
         "alt": "2024 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/07.webp",
+        "src": "/images/stock/a0191/07-53e465e6.webp",
         "alt": "2024 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/08.webp",
+        "src": "/images/stock/a0191/08-141df7e5.webp",
         "alt": "2024 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/09.webp",
+        "src": "/images/stock/a0191/09-cdf13b37.webp",
         "alt": "2024 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0191/10.webp",
+        "src": "/images/stock/a0191/10-170e1ff1.webp",
         "alt": "2024 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -579,70 +579,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0185/01.webp",
+        "src": "/images/stock/a0185/01-00805328.webp",
         "alt": "2024 Changan CS75 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/02.webp",
+        "src": "/images/stock/a0185/02-24f8a53f.webp",
         "alt": "2024 Changan CS75 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/03.webp",
+        "src": "/images/stock/a0185/03-01183788.webp",
         "alt": "2024 Changan CS75 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/04.webp",
+        "src": "/images/stock/a0185/04-907364a9.webp",
         "alt": "2024 Changan CS75 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/05.webp",
+        "src": "/images/stock/a0185/05-d0397a37.webp",
         "alt": "2024 Changan CS75 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/06.webp",
+        "src": "/images/stock/a0185/06-4b772a00.webp",
         "alt": "2024 Changan CS75 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/07.webp",
+        "src": "/images/stock/a0185/07-4db199d3.webp",
         "alt": "2024 Changan CS75 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/08.webp",
+        "src": "/images/stock/a0185/08-ab522d70.webp",
         "alt": "2024 Changan CS75 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/09.webp",
+        "src": "/images/stock/a0185/09-7d356e5a.webp",
         "alt": "2024 Changan CS75 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0185/10.webp",
+        "src": "/images/stock/a0185/10-31891a69.webp",
         "alt": "2024 Changan CS75 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -691,70 +691,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0126/01.webp",
+        "src": "/images/stock/a0126/01-11a32bfa.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/02.webp",
+        "src": "/images/stock/a0126/02-6299d82a.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/03.webp",
+        "src": "/images/stock/a0126/03-047a1d46.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/04.webp",
+        "src": "/images/stock/a0126/04-ef217968.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/05.webp",
+        "src": "/images/stock/a0126/05-4032db32.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/06.webp",
+        "src": "/images/stock/a0126/06-c7e2c0f4.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/07.webp",
+        "src": "/images/stock/a0126/07-f234a25e.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/08.webp",
+        "src": "/images/stock/a0126/08-2bd87456.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/09.webp",
+        "src": "/images/stock/a0126/09-417ccc53.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0126/10.webp",
+        "src": "/images/stock/a0126/10-1642c61b.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -844,70 +844,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0192/01.webp",
+        "src": "/images/stock/a0192/01-d0b9df04.webp",
         "alt": "2025 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/02.webp",
+        "src": "/images/stock/a0192/02-22b60576.webp",
         "alt": "2025 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/03.webp",
+        "src": "/images/stock/a0192/03-21217c82.webp",
         "alt": "2025 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/04.webp",
+        "src": "/images/stock/a0192/04-510be50e.webp",
         "alt": "2025 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/05.webp",
+        "src": "/images/stock/a0192/05-1ddbc8a4.webp",
         "alt": "2025 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/06.webp",
+        "src": "/images/stock/a0192/06-63d6842c.webp",
         "alt": "2025 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/07.webp",
+        "src": "/images/stock/a0192/07-b1585076.webp",
         "alt": "2025 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/08.webp",
+        "src": "/images/stock/a0192/08-e0942997.webp",
         "alt": "2025 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/09.webp",
+        "src": "/images/stock/a0192/09-f61e1e7e.webp",
         "alt": "2025 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0192/10.webp",
+        "src": "/images/stock/a0192/10-4715c9e4.webp",
         "alt": "2025 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -956,70 +956,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0112/01.webp",
+        "src": "/images/stock/a0112/01-8a542884.webp",
         "alt": "2019 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/02.webp",
+        "src": "/images/stock/a0112/02-c3fefdc7.webp",
         "alt": "2019 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/03.webp",
+        "src": "/images/stock/a0112/03-d758f27b.webp",
         "alt": "2019 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/04.webp",
+        "src": "/images/stock/a0112/04-bb325342.webp",
         "alt": "2019 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/05.webp",
+        "src": "/images/stock/a0112/05-cc443042.webp",
         "alt": "2019 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/06.webp",
+        "src": "/images/stock/a0112/06-0162c067.webp",
         "alt": "2019 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/07.webp",
+        "src": "/images/stock/a0112/07-2b19640b.webp",
         "alt": "2019 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/08.webp",
+        "src": "/images/stock/a0112/08-59b3bbeb.webp",
         "alt": "2019 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/09.webp",
+        "src": "/images/stock/a0112/09-0096d084.webp",
         "alt": "2019 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0112/10.webp",
+        "src": "/images/stock/a0112/10-7e5f19d4.webp",
         "alt": "2019 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -1150,70 +1150,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0151/01.webp",
+        "src": "/images/stock/a0151/01-98769b69.webp",
         "alt": "2018 Jinbei Grand Haise – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/02.webp",
+        "src": "/images/stock/a0151/02-df425b85.webp",
         "alt": "2018 Jinbei Grand Haise – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/03.webp",
+        "src": "/images/stock/a0151/03-b682c000.webp",
         "alt": "2018 Jinbei Grand Haise – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/04.webp",
+        "src": "/images/stock/a0151/04-065fe254.webp",
         "alt": "2018 Jinbei Grand Haise – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/05.webp",
+        "src": "/images/stock/a0151/05-e0bcb248.webp",
         "alt": "2018 Jinbei Grand Haise – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/06.webp",
+        "src": "/images/stock/a0151/06-c133197e.webp",
         "alt": "2018 Jinbei Grand Haise – 6",
         "width": 1554,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/07.webp",
+        "src": "/images/stock/a0151/07-4c0e8954.webp",
         "alt": "2018 Jinbei Grand Haise – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/08.webp",
+        "src": "/images/stock/a0151/08-d4ab9ddf.webp",
         "alt": "2018 Jinbei Grand Haise – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/09.webp",
+        "src": "/images/stock/a0151/09-d2f26c73.webp",
         "alt": "2018 Jinbei Grand Haise – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0151/10.webp",
+        "src": "/images/stock/a0151/10-96c28a41.webp",
         "alt": "2018 Jinbei Grand Haise – 10",
         "width": 1800,
         "height": 1350,
@@ -1262,70 +1262,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0115/01.webp",
+        "src": "/images/stock/a0115/01-61ae46ec.webp",
         "alt": "2021 BYD e2 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/02.webp",
+        "src": "/images/stock/a0115/02-02e21793.webp",
         "alt": "2021 BYD e2 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/03.webp",
+        "src": "/images/stock/a0115/03-e7a4beab.webp",
         "alt": "2021 BYD e2 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/04.webp",
+        "src": "/images/stock/a0115/04-9985e56a.webp",
         "alt": "2021 BYD e2 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/05.webp",
+        "src": "/images/stock/a0115/05-cf10df22.webp",
         "alt": "2021 BYD e2 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/06.webp",
+        "src": "/images/stock/a0115/06-e5079879.webp",
         "alt": "2021 BYD e2 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/07.webp",
+        "src": "/images/stock/a0115/07-917f9749.webp",
         "alt": "2021 BYD e2 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/08.webp",
+        "src": "/images/stock/a0115/08-2ad59d3f.webp",
         "alt": "2021 BYD e2 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/09.webp",
+        "src": "/images/stock/a0115/09-f70f6be9.webp",
         "alt": "2021 BYD e2 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0115/10.webp",
+        "src": "/images/stock/a0115/10-733460d1.webp",
         "alt": "2021 BYD e2 – 10",
         "width": 1800,
         "height": 1350,
@@ -1374,70 +1374,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0139/01.webp",
+        "src": "/images/stock/a0139/01-9b32423f.webp",
         "alt": "2024 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/02.webp",
+        "src": "/images/stock/a0139/02-f2ba88ec.webp",
         "alt": "2024 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/03.webp",
+        "src": "/images/stock/a0139/03-2895912f.webp",
         "alt": "2024 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/04.webp",
+        "src": "/images/stock/a0139/04-e0a4def8.webp",
         "alt": "2024 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/05.webp",
+        "src": "/images/stock/a0139/05-71ddd72f.webp",
         "alt": "2024 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/06.webp",
+        "src": "/images/stock/a0139/06-c490aff5.webp",
         "alt": "2024 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/07.webp",
+        "src": "/images/stock/a0139/07-07ef1606.webp",
         "alt": "2024 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/08.webp",
+        "src": "/images/stock/a0139/08-29e686d3.webp",
         "alt": "2024 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/09.webp",
+        "src": "/images/stock/a0139/09-0703bc29.webp",
         "alt": "2024 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0139/10.webp",
+        "src": "/images/stock/a0139/10-db53d387.webp",
         "alt": "2024 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -1486,70 +1486,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0180/01.webp",
+        "src": "/images/stock/a0180/01-83ad8f4b.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/02.webp",
+        "src": "/images/stock/a0180/02-eaf21457.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/03.webp",
+        "src": "/images/stock/a0180/03-885599d4.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/04.webp",
+        "src": "/images/stock/a0180/04-ce6e885f.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/05.webp",
+        "src": "/images/stock/a0180/05-b881e14b.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/06.webp",
+        "src": "/images/stock/a0180/06-5eb25f81.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/07.webp",
+        "src": "/images/stock/a0180/07-094298ec.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/08.webp",
+        "src": "/images/stock/a0180/08-0b4dc333.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/09.webp",
+        "src": "/images/stock/a0180/09-931d783b.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0180/10.webp",
+        "src": "/images/stock/a0180/10-78c585b6.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -1598,70 +1598,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0176/01.webp",
+        "src": "/images/stock/a0176/01-1e160364.webp",
         "alt": "2021 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/02.webp",
+        "src": "/images/stock/a0176/02-aea135dc.webp",
         "alt": "2021 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/03.webp",
+        "src": "/images/stock/a0176/03-9f5178fd.webp",
         "alt": "2021 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/04.webp",
+        "src": "/images/stock/a0176/04-cee6fba3.webp",
         "alt": "2021 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/05.webp",
+        "src": "/images/stock/a0176/05-3bab8728.webp",
         "alt": "2021 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/06.webp",
+        "src": "/images/stock/a0176/06-0bc6b319.webp",
         "alt": "2021 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/07.webp",
+        "src": "/images/stock/a0176/07-d25f8021.webp",
         "alt": "2021 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/08.webp",
+        "src": "/images/stock/a0176/08-164e1bb5.webp",
         "alt": "2021 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/09.webp",
+        "src": "/images/stock/a0176/09-06998912.webp",
         "alt": "2021 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0176/10.webp",
+        "src": "/images/stock/a0176/10-1e79ce37.webp",
         "alt": "2021 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -1710,70 +1710,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0045/01.webp",
+        "src": "/images/stock/a0045/01-043e4e93.webp",
         "alt": "2019 Toyota Corolla E+ – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/02.webp",
+        "src": "/images/stock/a0045/02-e0927764.webp",
         "alt": "2019 Toyota Corolla E+ – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/03.webp",
+        "src": "/images/stock/a0045/03-91be0815.webp",
         "alt": "2019 Toyota Corolla E+ – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/04.webp",
+        "src": "/images/stock/a0045/04-1f36f7b5.webp",
         "alt": "2019 Toyota Corolla E+ – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/05.webp",
+        "src": "/images/stock/a0045/05-94638c73.webp",
         "alt": "2019 Toyota Corolla E+ – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/06.webp",
+        "src": "/images/stock/a0045/06-5ea3a498.webp",
         "alt": "2019 Toyota Corolla E+ – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/07.webp",
+        "src": "/images/stock/a0045/07-53783bdd.webp",
         "alt": "2019 Toyota Corolla E+ – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/08.webp",
+        "src": "/images/stock/a0045/08-90f7e8a4.webp",
         "alt": "2019 Toyota Corolla E+ – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/09.webp",
+        "src": "/images/stock/a0045/09-959345a6.webp",
         "alt": "2019 Toyota Corolla E+ – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0045/10.webp",
+        "src": "/images/stock/a0045/10-a5b48adf.webp",
         "alt": "2019 Toyota Corolla E+ – 10",
         "width": 1800,
         "height": 1350,
@@ -1822,70 +1822,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0193/01.webp",
+        "src": "/images/stock/a0193/01-17255592.webp",
         "alt": "2025 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/02.webp",
+        "src": "/images/stock/a0193/02-4ce5cde7.webp",
         "alt": "2025 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/03.webp",
+        "src": "/images/stock/a0193/03-880a3104.webp",
         "alt": "2025 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/04.webp",
+        "src": "/images/stock/a0193/04-8af2af1b.webp",
         "alt": "2025 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/05.webp",
+        "src": "/images/stock/a0193/05-886a871d.webp",
         "alt": "2025 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/06.webp",
+        "src": "/images/stock/a0193/06-e9188674.webp",
         "alt": "2025 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/07.webp",
+        "src": "/images/stock/a0193/07-44735aa5.webp",
         "alt": "2025 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/08.webp",
+        "src": "/images/stock/a0193/08-fa1c12c3.webp",
         "alt": "2025 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/09.webp",
+        "src": "/images/stock/a0193/09-ecf36fe3.webp",
         "alt": "2025 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0193/10.webp",
+        "src": "/images/stock/a0193/10-8ca8ca78.webp",
         "alt": "2025 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -1934,56 +1934,56 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0143/01.webp",
+        "src": "/images/stock/a0143/01-c6cb486b.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/02.webp",
+        "src": "/images/stock/a0143/02-aa091df5.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/03.webp",
+        "src": "/images/stock/a0143/03-717a4730.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/04.webp",
+        "src": "/images/stock/a0143/04-1242fc62.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/05.webp",
+        "src": "/images/stock/a0143/05-5e119db2.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/06.webp",
+        "src": "/images/stock/a0143/06-4ceff07a.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/07.webp",
+        "src": "/images/stock/a0143/07-cefe293c.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0143/08.webp",
+        "src": "/images/stock/a0143/08-6dd1e1db.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 2400,
@@ -2032,70 +2032,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0103/01.webp",
+        "src": "/images/stock/a0103/01-9b32e84c.webp",
         "alt": "2025 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/02.webp",
+        "src": "/images/stock/a0103/02-97168b33.webp",
         "alt": "2025 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/03.webp",
+        "src": "/images/stock/a0103/03-7d644b2c.webp",
         "alt": "2025 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/04.webp",
+        "src": "/images/stock/a0103/04-95e5da74.webp",
         "alt": "2025 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/05.webp",
+        "src": "/images/stock/a0103/05-4b77eb74.webp",
         "alt": "2025 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/06.webp",
+        "src": "/images/stock/a0103/06-1e8d6619.webp",
         "alt": "2025 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/07.webp",
+        "src": "/images/stock/a0103/07-4828a959.webp",
         "alt": "2025 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/08.webp",
+        "src": "/images/stock/a0103/08-f5c5c3d4.webp",
         "alt": "2025 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/09.webp",
+        "src": "/images/stock/a0103/09-991c62a7.webp",
         "alt": "2025 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0103/10.webp",
+        "src": "/images/stock/a0103/10-ccc55a66.webp",
         "alt": "2025 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -2144,70 +2144,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0132/01.webp",
+        "src": "/images/stock/a0132/01-d8ecd7c1.webp",
         "alt": "2025 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/02.webp",
+        "src": "/images/stock/a0132/02-c97d79bb.webp",
         "alt": "2025 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/03.webp",
+        "src": "/images/stock/a0132/03-84235ab4.webp",
         "alt": "2025 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/04.webp",
+        "src": "/images/stock/a0132/04-dda5b2ec.webp",
         "alt": "2025 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/05.webp",
+        "src": "/images/stock/a0132/05-814f38f5.webp",
         "alt": "2025 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/06.webp",
+        "src": "/images/stock/a0132/06-e2911be5.webp",
         "alt": "2025 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/07.webp",
+        "src": "/images/stock/a0132/07-8b6811ce.webp",
         "alt": "2025 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/08.webp",
+        "src": "/images/stock/a0132/08-f20015ab.webp",
         "alt": "2025 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/09.webp",
+        "src": "/images/stock/a0132/09-60f3c408.webp",
         "alt": "2025 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0132/10.webp",
+        "src": "/images/stock/a0132/10-6772c704.webp",
         "alt": "2025 Jetour X70 Plus – 10",
         "width": 1707,
         "height": 1280,
@@ -2297,70 +2297,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0034/01.webp",
+        "src": "/images/stock/a0034/01-b352203b.webp",
         "alt": "2018 Joylong A6 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/02.webp",
+        "src": "/images/stock/a0034/02-10b46246.webp",
         "alt": "2018 Joylong A6 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/03.webp",
+        "src": "/images/stock/a0034/03-db656edc.webp",
         "alt": "2018 Joylong A6 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/04.webp",
+        "src": "/images/stock/a0034/04-a86fe4f7.webp",
         "alt": "2018 Joylong A6 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/05.webp",
+        "src": "/images/stock/a0034/05-b50dc60f.webp",
         "alt": "2018 Joylong A6 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/06.webp",
+        "src": "/images/stock/a0034/06-eff8c0a6.webp",
         "alt": "2018 Joylong A6 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/07.webp",
+        "src": "/images/stock/a0034/07-489c8786.webp",
         "alt": "2018 Joylong A6 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/08.webp",
+        "src": "/images/stock/a0034/08-da650938.webp",
         "alt": "2018 Joylong A6 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/09.webp",
+        "src": "/images/stock/a0034/09-59ade078.webp",
         "alt": "2018 Joylong A6 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0034/10.webp",
+        "src": "/images/stock/a0034/10-09bad39d.webp",
         "alt": "2018 Joylong A6 – 10",
         "width": 1800,
         "height": 1350,
@@ -2409,70 +2409,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0157/01.webp",
+        "src": "/images/stock/a0157/01-273a046e.webp",
         "alt": "2025 BYD Sealion 05 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/02.webp",
+        "src": "/images/stock/a0157/02-f7b762b3.webp",
         "alt": "2025 BYD Sealion 05 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/03.webp",
+        "src": "/images/stock/a0157/03-82251813.webp",
         "alt": "2025 BYD Sealion 05 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/04.webp",
+        "src": "/images/stock/a0157/04-4067a1e7.webp",
         "alt": "2025 BYD Sealion 05 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/05.webp",
+        "src": "/images/stock/a0157/05-996b80bb.webp",
         "alt": "2025 BYD Sealion 05 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/06.webp",
+        "src": "/images/stock/a0157/06-24ab6fe1.webp",
         "alt": "2025 BYD Sealion 05 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/07.webp",
+        "src": "/images/stock/a0157/07-835c80c7.webp",
         "alt": "2025 BYD Sealion 05 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/08.webp",
+        "src": "/images/stock/a0157/08-1982a38f.webp",
         "alt": "2025 BYD Sealion 05 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/09.webp",
+        "src": "/images/stock/a0157/09-9ac55666.webp",
         "alt": "2025 BYD Sealion 05 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0157/10.webp",
+        "src": "/images/stock/a0157/10-a506c802.webp",
         "alt": "2025 BYD Sealion 05 – 10",
         "width": 1800,
         "height": 1350,
@@ -2521,70 +2521,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0069/01.webp",
+        "src": "/images/stock/a0069/01-5b0609e2.webp",
         "alt": "2012 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/02.webp",
+        "src": "/images/stock/a0069/02-0b4aaa40.webp",
         "alt": "2012 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/03.webp",
+        "src": "/images/stock/a0069/03-42070fc0.webp",
         "alt": "2012 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/04.webp",
+        "src": "/images/stock/a0069/04-c3113313.webp",
         "alt": "2012 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/05.webp",
+        "src": "/images/stock/a0069/05-c21b91c3.webp",
         "alt": "2012 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/06.webp",
+        "src": "/images/stock/a0069/06-10ef2589.webp",
         "alt": "2012 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/07.webp",
+        "src": "/images/stock/a0069/07-f9811c7f.webp",
         "alt": "2012 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/08.webp",
+        "src": "/images/stock/a0069/08-d6aadc42.webp",
         "alt": "2012 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/09.webp",
+        "src": "/images/stock/a0069/09-e5383b11.webp",
         "alt": "2012 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0069/10.webp",
+        "src": "/images/stock/a0069/10-f27805e4.webp",
         "alt": "2012 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -2636,70 +2636,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0023/01.webp",
+        "src": "/images/stock/a0023/01-cef668e0.webp",
         "alt": "2012 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/02.webp",
+        "src": "/images/stock/a0023/02-20ea00b3.webp",
         "alt": "2012 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/03.webp",
+        "src": "/images/stock/a0023/03-16bd4471.webp",
         "alt": "2012 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/04.webp",
+        "src": "/images/stock/a0023/04-f14419d7.webp",
         "alt": "2012 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/05.webp",
+        "src": "/images/stock/a0023/05-9cd6cac9.webp",
         "alt": "2012 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/06.webp",
+        "src": "/images/stock/a0023/06-9a4e73f4.webp",
         "alt": "2012 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/07.webp",
+        "src": "/images/stock/a0023/07-d0083ae7.webp",
         "alt": "2012 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/08.webp",
+        "src": "/images/stock/a0023/08-60268277.webp",
         "alt": "2012 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/09.webp",
+        "src": "/images/stock/a0023/09-46289a66.webp",
         "alt": "2012 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0023/10.webp",
+        "src": "/images/stock/a0023/10-5b98e58c.webp",
         "alt": "2012 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -2748,70 +2748,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0178/01.webp",
+        "src": "/images/stock/a0178/01-5d5ce0c3.webp",
         "alt": "2019 GAC Aion S – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/02.webp",
+        "src": "/images/stock/a0178/02-88bd9a05.webp",
         "alt": "2019 GAC Aion S – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/03.webp",
+        "src": "/images/stock/a0178/03-9861c488.webp",
         "alt": "2019 GAC Aion S – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/04.webp",
+        "src": "/images/stock/a0178/04-ec3ae4ad.webp",
         "alt": "2019 GAC Aion S – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/05.webp",
+        "src": "/images/stock/a0178/05-d826e809.webp",
         "alt": "2019 GAC Aion S – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/06.webp",
+        "src": "/images/stock/a0178/06-b30aace1.webp",
         "alt": "2019 GAC Aion S – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/07.webp",
+        "src": "/images/stock/a0178/07-cec96e27.webp",
         "alt": "2019 GAC Aion S – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/08.webp",
+        "src": "/images/stock/a0178/08-67c9ed08.webp",
         "alt": "2019 GAC Aion S – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/09.webp",
+        "src": "/images/stock/a0178/09-e2223f2d.webp",
         "alt": "2019 GAC Aion S – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0178/10.webp",
+        "src": "/images/stock/a0178/10-bc2e90ef.webp",
         "alt": "2019 GAC Aion S – 10",
         "width": 1800,
         "height": 1350,
@@ -2860,70 +2860,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0168/01.webp",
+        "src": "/images/stock/a0168/01-fd11db97.webp",
         "alt": "2019 GAC Aion S – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/02.webp",
+        "src": "/images/stock/a0168/02-b086518f.webp",
         "alt": "2019 GAC Aion S – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/03.webp",
+        "src": "/images/stock/a0168/03-e8743bec.webp",
         "alt": "2019 GAC Aion S – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/04.webp",
+        "src": "/images/stock/a0168/04-8adb2706.webp",
         "alt": "2019 GAC Aion S – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/05.webp",
+        "src": "/images/stock/a0168/05-95541502.webp",
         "alt": "2019 GAC Aion S – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/06.webp",
+        "src": "/images/stock/a0168/06-f828d47c.webp",
         "alt": "2019 GAC Aion S – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/07.webp",
+        "src": "/images/stock/a0168/07-a688ff52.webp",
         "alt": "2019 GAC Aion S – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/08.webp",
+        "src": "/images/stock/a0168/08-86b8728d.webp",
         "alt": "2019 GAC Aion S – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/09.webp",
+        "src": "/images/stock/a0168/09-d3dfbd1f.webp",
         "alt": "2019 GAC Aion S – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0168/10.webp",
+        "src": "/images/stock/a0168/10-8dad09d5.webp",
         "alt": "2019 GAC Aion S – 10",
         "width": 1800,
         "height": 1350,
@@ -2972,70 +2972,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0005/01.webp",
+        "src": "/images/stock/a0005/01-cf1ca228.webp",
         "alt": "2011 Toyota Yaris – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/02.webp",
+        "src": "/images/stock/a0005/02-a52a7108.webp",
         "alt": "2011 Toyota Yaris – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/03.webp",
+        "src": "/images/stock/a0005/03-05a20514.webp",
         "alt": "2011 Toyota Yaris – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/04.webp",
+        "src": "/images/stock/a0005/04-82468d85.webp",
         "alt": "2011 Toyota Yaris – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/05.webp",
+        "src": "/images/stock/a0005/05-43596456.webp",
         "alt": "2011 Toyota Yaris – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/06.webp",
+        "src": "/images/stock/a0005/06-63c051b4.webp",
         "alt": "2011 Toyota Yaris – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/07.webp",
+        "src": "/images/stock/a0005/07-6c55556d.webp",
         "alt": "2011 Toyota Yaris – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/08.webp",
+        "src": "/images/stock/a0005/08-14464db3.webp",
         "alt": "2011 Toyota Yaris – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/09.webp",
+        "src": "/images/stock/a0005/09-cb210408.webp",
         "alt": "2011 Toyota Yaris – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0005/10.webp",
+        "src": "/images/stock/a0005/10-4efcbc0b.webp",
         "alt": "2011 Toyota Yaris – 10",
         "width": 1800,
         "height": 1350,
@@ -3087,70 +3087,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0188/01.webp",
+        "src": "/images/stock/a0188/01-43c3055f.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/02.webp",
+        "src": "/images/stock/a0188/02-f41af122.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/03.webp",
+        "src": "/images/stock/a0188/03-6f722fa7.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/04.webp",
+        "src": "/images/stock/a0188/04-64eb7320.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/05.webp",
+        "src": "/images/stock/a0188/05-2ea6b822.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/06.webp",
+        "src": "/images/stock/a0188/06-ce635210.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/07.webp",
+        "src": "/images/stock/a0188/07-1eb505b5.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/08.webp",
+        "src": "/images/stock/a0188/08-fc5b33e5.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/09.webp",
+        "src": "/images/stock/a0188/09-6f81c714.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0188/10.webp",
+        "src": "/images/stock/a0188/10-07bef3c0.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -3199,70 +3199,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0179/01.webp",
+        "src": "/images/stock/a0179/01-ef8d4def.webp",
         "alt": "2021 BYD Song Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/02.webp",
+        "src": "/images/stock/a0179/02-d2b43ac9.webp",
         "alt": "2021 BYD Song Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/03.webp",
+        "src": "/images/stock/a0179/03-888778e5.webp",
         "alt": "2021 BYD Song Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/04.webp",
+        "src": "/images/stock/a0179/04-171138c9.webp",
         "alt": "2021 BYD Song Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/05.webp",
+        "src": "/images/stock/a0179/05-d407a789.webp",
         "alt": "2021 BYD Song Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/06.webp",
+        "src": "/images/stock/a0179/06-550a0df9.webp",
         "alt": "2021 BYD Song Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/07.webp",
+        "src": "/images/stock/a0179/07-ccc84db7.webp",
         "alt": "2021 BYD Song Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/08.webp",
+        "src": "/images/stock/a0179/08-0a07a34b.webp",
         "alt": "2021 BYD Song Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/09.webp",
+        "src": "/images/stock/a0179/09-e44561fd.webp",
         "alt": "2021 BYD Song Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0179/10.webp",
+        "src": "/images/stock/a0179/10-13956eea.webp",
         "alt": "2021 BYD Song Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -3311,70 +3311,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0174/01.webp",
+        "src": "/images/stock/a0174/01-26fdee00.webp",
         "alt": "2022 BYD Yuan Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/02.webp",
+        "src": "/images/stock/a0174/02-ef0f5836.webp",
         "alt": "2022 BYD Yuan Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/03.webp",
+        "src": "/images/stock/a0174/03-5fdf9f5b.webp",
         "alt": "2022 BYD Yuan Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/04.webp",
+        "src": "/images/stock/a0174/04-ef5af5d8.webp",
         "alt": "2022 BYD Yuan Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/05.webp",
+        "src": "/images/stock/a0174/05-31ff316b.webp",
         "alt": "2022 BYD Yuan Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/06.webp",
+        "src": "/images/stock/a0174/06-d74b5c05.webp",
         "alt": "2022 BYD Yuan Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/07.webp",
+        "src": "/images/stock/a0174/07-fce648a3.webp",
         "alt": "2022 BYD Yuan Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/08.webp",
+        "src": "/images/stock/a0174/08-d88450b6.webp",
         "alt": "2022 BYD Yuan Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/09.webp",
+        "src": "/images/stock/a0174/09-de48e94a.webp",
         "alt": "2022 BYD Yuan Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0174/10.webp",
+        "src": "/images/stock/a0174/10-17b553d9.webp",
         "alt": "2022 BYD Yuan Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -3423,70 +3423,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0147/01.webp",
+        "src": "/images/stock/a0147/01-4a1d5b09.webp",
         "alt": "2024 Baojun Yep Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/02.webp",
+        "src": "/images/stock/a0147/02-61c65b80.webp",
         "alt": "2024 Baojun Yep Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/03.webp",
+        "src": "/images/stock/a0147/03-d3a4988d.webp",
         "alt": "2024 Baojun Yep Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/04.webp",
+        "src": "/images/stock/a0147/04-62cc2e70.webp",
         "alt": "2024 Baojun Yep Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/05.webp",
+        "src": "/images/stock/a0147/05-ea2e989f.webp",
         "alt": "2024 Baojun Yep Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/06.webp",
+        "src": "/images/stock/a0147/06-e1d830ce.webp",
         "alt": "2024 Baojun Yep Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/07.webp",
+        "src": "/images/stock/a0147/07-c52800a8.webp",
         "alt": "2024 Baojun Yep Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/08.webp",
+        "src": "/images/stock/a0147/08-a916aba9.webp",
         "alt": "2024 Baojun Yep Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/09.webp",
+        "src": "/images/stock/a0147/09-9887fdc2.webp",
         "alt": "2024 Baojun Yep Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0147/10.webp",
+        "src": "/images/stock/a0147/10-a5738644.webp",
         "alt": "2024 Baojun Yep Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -3535,70 +3535,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0144/01.webp",
+        "src": "/images/stock/a0144/01-acb93ffb.webp",
         "alt": "2025 BYD Sealion 06 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/02.webp",
+        "src": "/images/stock/a0144/02-8bca81b1.webp",
         "alt": "2025 BYD Sealion 06 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/03.webp",
+        "src": "/images/stock/a0144/03-93afb617.webp",
         "alt": "2025 BYD Sealion 06 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/04.webp",
+        "src": "/images/stock/a0144/04-4a51ee16.webp",
         "alt": "2025 BYD Sealion 06 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/05.webp",
+        "src": "/images/stock/a0144/05-9a31efbc.webp",
         "alt": "2025 BYD Sealion 06 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/06.webp",
+        "src": "/images/stock/a0144/06-dd5c3e4b.webp",
         "alt": "2025 BYD Sealion 06 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/07.webp",
+        "src": "/images/stock/a0144/07-0029bf43.webp",
         "alt": "2025 BYD Sealion 06 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/08.webp",
+        "src": "/images/stock/a0144/08-4b270f8b.webp",
         "alt": "2025 BYD Sealion 06 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/09.webp",
+        "src": "/images/stock/a0144/09-8292bca2.webp",
         "alt": "2025 BYD Sealion 06 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0144/10.webp",
+        "src": "/images/stock/a0144/10-604f6753.webp",
         "alt": "2025 BYD Sealion 06 – 10",
         "width": 1800,
         "height": 1350,
@@ -3647,70 +3647,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0173/01.webp",
+        "src": "/images/stock/a0173/01-acd76dd6.webp",
         "alt": "2025 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/02.webp",
+        "src": "/images/stock/a0173/02-18876c1a.webp",
         "alt": "2025 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/03.webp",
+        "src": "/images/stock/a0173/03-25b546f9.webp",
         "alt": "2025 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/04.webp",
+        "src": "/images/stock/a0173/04-a691d313.webp",
         "alt": "2025 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/05.webp",
+        "src": "/images/stock/a0173/05-319caade.webp",
         "alt": "2025 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/06.webp",
+        "src": "/images/stock/a0173/06-3f2091ff.webp",
         "alt": "2025 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/07.webp",
+        "src": "/images/stock/a0173/07-d532c100.webp",
         "alt": "2025 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/08.webp",
+        "src": "/images/stock/a0173/08-24f9ad09.webp",
         "alt": "2025 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/09.webp",
+        "src": "/images/stock/a0173/09-f2ee0bc3.webp",
         "alt": "2025 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0173/10.webp",
+        "src": "/images/stock/a0173/10-a13140c8.webp",
         "alt": "2025 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -3759,63 +3759,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0038/01.webp",
+        "src": "/images/stock/a0038/01-2bae450f.webp",
         "alt": "2016 Jinbei Grand Haise – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/02.webp",
+        "src": "/images/stock/a0038/02-67a2598c.webp",
         "alt": "2016 Jinbei Grand Haise – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/03.webp",
+        "src": "/images/stock/a0038/03-87e4fc3d.webp",
         "alt": "2016 Jinbei Grand Haise – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/04.webp",
+        "src": "/images/stock/a0038/04-9b5065df.webp",
         "alt": "2016 Jinbei Grand Haise – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/05.webp",
+        "src": "/images/stock/a0038/05-f1f92ee1.webp",
         "alt": "2016 Jinbei Grand Haise – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/06.webp",
+        "src": "/images/stock/a0038/06-d5cd40df.webp",
         "alt": "2016 Jinbei Grand Haise – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/07.webp",
+        "src": "/images/stock/a0038/07-bef9e48f.webp",
         "alt": "2016 Jinbei Grand Haise – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/08.webp",
+        "src": "/images/stock/a0038/08-6b0bacfd.webp",
         "alt": "2016 Jinbei Grand Haise – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0038/09.webp",
+        "src": "/images/stock/a0038/09-4f1d9711.webp",
         "alt": "2016 Jinbei Grand Haise – 9",
         "width": 1800,
         "height": 1350,
@@ -3864,70 +3864,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0161/01.webp",
+        "src": "/images/stock/a0161/01-3f7ed6dd.webp",
         "alt": "2017 Foton View G9 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/02.webp",
+        "src": "/images/stock/a0161/02-1c1512aa.webp",
         "alt": "2017 Foton View G9 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/03.webp",
+        "src": "/images/stock/a0161/03-00290907.webp",
         "alt": "2017 Foton View G9 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/04.webp",
+        "src": "/images/stock/a0161/04-5fe42863.webp",
         "alt": "2017 Foton View G9 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/05.webp",
+        "src": "/images/stock/a0161/05-bb953eba.webp",
         "alt": "2017 Foton View G9 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/06.webp",
+        "src": "/images/stock/a0161/06-9834e020.webp",
         "alt": "2017 Foton View G9 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/07.webp",
+        "src": "/images/stock/a0161/07-01430595.webp",
         "alt": "2017 Foton View G9 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/08.webp",
+        "src": "/images/stock/a0161/08-60bd63ec.webp",
         "alt": "2017 Foton View G9 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/09.webp",
+        "src": "/images/stock/a0161/09-dcb5c88e.webp",
         "alt": "2017 Foton View G9 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0161/10.webp",
+        "src": "/images/stock/a0161/10-b8c29b2b.webp",
         "alt": "2017 Foton View G9 – 10",
         "width": 1800,
         "height": 1350,
@@ -3976,70 +3976,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0184/01.webp",
+        "src": "/images/stock/a0184/01-c8d5a144.webp",
         "alt": "2021 Jetour X90 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/02.webp",
+        "src": "/images/stock/a0184/02-4fb1079a.webp",
         "alt": "2021 Jetour X90 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/03.webp",
+        "src": "/images/stock/a0184/03-71393635.webp",
         "alt": "2021 Jetour X90 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/04.webp",
+        "src": "/images/stock/a0184/04-553611cb.webp",
         "alt": "2021 Jetour X90 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/05.webp",
+        "src": "/images/stock/a0184/05-9ef60ad5.webp",
         "alt": "2021 Jetour X90 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/06.webp",
+        "src": "/images/stock/a0184/06-90379ee0.webp",
         "alt": "2021 Jetour X90 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/07.webp",
+        "src": "/images/stock/a0184/07-c7f44e9a.webp",
         "alt": "2021 Jetour X90 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/08.webp",
+        "src": "/images/stock/a0184/08-db0c8f39.webp",
         "alt": "2021 Jetour X90 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/09.webp",
+        "src": "/images/stock/a0184/09-b3f972db.webp",
         "alt": "2021 Jetour X90 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0184/10.webp",
+        "src": "/images/stock/a0184/10-87d3d8cb.webp",
         "alt": "2021 Jetour X90 – 10",
         "width": 1800,
         "height": 1350,
@@ -4088,70 +4088,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0162/01.webp",
+        "src": "/images/stock/a0162/01-c87b7912.webp",
         "alt": "2025 BYD Sealion 05 EV – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/02.webp",
+        "src": "/images/stock/a0162/02-d279de5e.webp",
         "alt": "2025 BYD Sealion 05 EV – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/03.webp",
+        "src": "/images/stock/a0162/03-9122b8f7.webp",
         "alt": "2025 BYD Sealion 05 EV – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/04.webp",
+        "src": "/images/stock/a0162/04-c8fe79a9.webp",
         "alt": "2025 BYD Sealion 05 EV – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/05.webp",
+        "src": "/images/stock/a0162/05-be5737ea.webp",
         "alt": "2025 BYD Sealion 05 EV – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/06.webp",
+        "src": "/images/stock/a0162/06-3ab1c927.webp",
         "alt": "2025 BYD Sealion 05 EV – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/07.webp",
+        "src": "/images/stock/a0162/07-4940d502.webp",
         "alt": "2025 BYD Sealion 05 EV – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/08.webp",
+        "src": "/images/stock/a0162/08-97fa3511.webp",
         "alt": "2025 BYD Sealion 05 EV – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/09.webp",
+        "src": "/images/stock/a0162/09-801e6975.webp",
         "alt": "2025 BYD Sealion 05 EV – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0162/10.webp",
+        "src": "/images/stock/a0162/10-9c213aad.webp",
         "alt": "2025 BYD Sealion 05 EV – 10",
         "width": 1800,
         "height": 1350,
@@ -4200,70 +4200,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0183/01.webp",
+        "src": "/images/stock/a0183/01-a4751d33.webp",
         "alt": "2024 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/02.webp",
+        "src": "/images/stock/a0183/02-3291ebd1.webp",
         "alt": "2024 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/03.webp",
+        "src": "/images/stock/a0183/03-6e819426.webp",
         "alt": "2024 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/04.webp",
+        "src": "/images/stock/a0183/04-2fc711d7.webp",
         "alt": "2024 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/05.webp",
+        "src": "/images/stock/a0183/05-584e2637.webp",
         "alt": "2024 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/06.webp",
+        "src": "/images/stock/a0183/06-c8ad43eb.webp",
         "alt": "2024 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/07.webp",
+        "src": "/images/stock/a0183/07-0ba77c86.webp",
         "alt": "2024 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/08.webp",
+        "src": "/images/stock/a0183/08-79b67cbb.webp",
         "alt": "2024 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/09.webp",
+        "src": "/images/stock/a0183/09-0772fa5b.webp",
         "alt": "2024 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0183/10.webp",
+        "src": "/images/stock/a0183/10-28e798b2.webp",
         "alt": "2024 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -4312,70 +4312,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0056/01.webp",
+        "src": "/images/stock/a0056/01-91d0a776.webp",
         "alt": "2023 BYD Song Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/02.webp",
+        "src": "/images/stock/a0056/02-0727071c.webp",
         "alt": "2023 BYD Song Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/03.webp",
+        "src": "/images/stock/a0056/03-b9aef78b.webp",
         "alt": "2023 BYD Song Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/04.webp",
+        "src": "/images/stock/a0056/04-f37629b5.webp",
         "alt": "2023 BYD Song Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/05.webp",
+        "src": "/images/stock/a0056/05-e052d73b.webp",
         "alt": "2023 BYD Song Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/06.webp",
+        "src": "/images/stock/a0056/06-ec450a85.webp",
         "alt": "2023 BYD Song Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/07.webp",
+        "src": "/images/stock/a0056/07-730aa7cb.webp",
         "alt": "2023 BYD Song Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/08.webp",
+        "src": "/images/stock/a0056/08-c042de63.webp",
         "alt": "2023 BYD Song Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/09.webp",
+        "src": "/images/stock/a0056/09-63744e93.webp",
         "alt": "2023 BYD Song Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0056/10.webp",
+        "src": "/images/stock/a0056/10-8cbbee4a.webp",
         "alt": "2023 BYD Song Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -4424,70 +4424,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0107/01.webp",
+        "src": "/images/stock/a0107/01-775cace0.webp",
         "alt": "2017 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/02.webp",
+        "src": "/images/stock/a0107/02-23a4ccb7.webp",
         "alt": "2017 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/03.webp",
+        "src": "/images/stock/a0107/03-30fc9b39.webp",
         "alt": "2017 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/04.webp",
+        "src": "/images/stock/a0107/04-6b7de615.webp",
         "alt": "2017 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/05.webp",
+        "src": "/images/stock/a0107/05-dd877643.webp",
         "alt": "2017 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/06.webp",
+        "src": "/images/stock/a0107/06-aa9d868d.webp",
         "alt": "2017 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/07.webp",
+        "src": "/images/stock/a0107/07-47b47854.webp",
         "alt": "2017 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/08.webp",
+        "src": "/images/stock/a0107/08-07b06117.webp",
         "alt": "2017 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/09.webp",
+        "src": "/images/stock/a0107/09-f0888ee7.webp",
         "alt": "2017 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0107/10.webp",
+        "src": "/images/stock/a0107/10-56f96d44.webp",
         "alt": "2017 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -4536,70 +4536,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0097/01.webp",
+        "src": "/images/stock/a0097/01-6ec102b4.webp",
         "alt": "2021 BYD Qin EV – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/02.webp",
+        "src": "/images/stock/a0097/02-a72cd903.webp",
         "alt": "2021 BYD Qin EV – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/03.webp",
+        "src": "/images/stock/a0097/03-4573cb87.webp",
         "alt": "2021 BYD Qin EV – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/04.webp",
+        "src": "/images/stock/a0097/04-f5cec057.webp",
         "alt": "2021 BYD Qin EV – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/05.webp",
+        "src": "/images/stock/a0097/05-f4596ac6.webp",
         "alt": "2021 BYD Qin EV – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/06.webp",
+        "src": "/images/stock/a0097/06-9019509b.webp",
         "alt": "2021 BYD Qin EV – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/07.webp",
+        "src": "/images/stock/a0097/07-c8d8014f.webp",
         "alt": "2021 BYD Qin EV – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/08.webp",
+        "src": "/images/stock/a0097/08-daaa5e4c.webp",
         "alt": "2021 BYD Qin EV – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/09.webp",
+        "src": "/images/stock/a0097/09-f87e1149.webp",
         "alt": "2021 BYD Qin EV – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0097/10.webp",
+        "src": "/images/stock/a0097/10-337395b6.webp",
         "alt": "2021 BYD Qin EV – 10",
         "width": 1800,
         "height": 1350,
@@ -4648,70 +4648,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0087/01.webp",
+        "src": "/images/stock/a0087/01-d7baabe8.webp",
         "alt": "2019 Toyota Levin E+ – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/02.webp",
+        "src": "/images/stock/a0087/02-83c395a2.webp",
         "alt": "2019 Toyota Levin E+ – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/03.webp",
+        "src": "/images/stock/a0087/03-4ab72469.webp",
         "alt": "2019 Toyota Levin E+ – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/04.webp",
+        "src": "/images/stock/a0087/04-199a4e69.webp",
         "alt": "2019 Toyota Levin E+ – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/05.webp",
+        "src": "/images/stock/a0087/05-aac6b9cf.webp",
         "alt": "2019 Toyota Levin E+ – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/06.webp",
+        "src": "/images/stock/a0087/06-738abca9.webp",
         "alt": "2019 Toyota Levin E+ – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/07.webp",
+        "src": "/images/stock/a0087/07-ef9606a1.webp",
         "alt": "2019 Toyota Levin E+ – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/08.webp",
+        "src": "/images/stock/a0087/08-50dfdf68.webp",
         "alt": "2019 Toyota Levin E+ – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/09.webp",
+        "src": "/images/stock/a0087/09-ec828c92.webp",
         "alt": "2019 Toyota Levin E+ – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0087/10.webp",
+        "src": "/images/stock/a0087/10-4502e7ff.webp",
         "alt": "2019 Toyota Levin E+ – 10",
         "width": 1800,
         "height": 1350,
@@ -4760,70 +4760,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0044/01.webp",
+        "src": "/images/stock/a0044/01-7d20d7df.webp",
         "alt": "2015 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/02.webp",
+        "src": "/images/stock/a0044/02-07315fbe.webp",
         "alt": "2015 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/03.webp",
+        "src": "/images/stock/a0044/03-c183bdce.webp",
         "alt": "2015 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/04.webp",
+        "src": "/images/stock/a0044/04-01c6ac64.webp",
         "alt": "2015 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/05.webp",
+        "src": "/images/stock/a0044/05-e0d540a8.webp",
         "alt": "2015 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/06.webp",
+        "src": "/images/stock/a0044/06-873c2005.webp",
         "alt": "2015 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/07.webp",
+        "src": "/images/stock/a0044/07-188a34eb.webp",
         "alt": "2015 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/08.webp",
+        "src": "/images/stock/a0044/08-9fff8440.webp",
         "alt": "2015 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/09.webp",
+        "src": "/images/stock/a0044/09-c0c943ef.webp",
         "alt": "2015 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0044/10.webp",
+        "src": "/images/stock/a0044/10-8834ff04.webp",
         "alt": "2015 Toyota RAV4 – 10",
         "width": 1800,
         "height": 1350,
@@ -4872,77 +4872,77 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0181/01.webp",
+        "src": "/images/stock/a0181/01-9a0b7c85.webp",
         "alt": "2017 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/02.webp",
+        "src": "/images/stock/a0181/02-fd9be17f.webp",
         "alt": "2017 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/03.webp",
+        "src": "/images/stock/a0181/03-85d068ca.webp",
         "alt": "2017 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/04.webp",
+        "src": "/images/stock/a0181/04-db97e3e0.webp",
         "alt": "2017 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/05.webp",
+        "src": "/images/stock/a0181/05-b692e35d.webp",
         "alt": "2017 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/06.webp",
+        "src": "/images/stock/a0181/06-7d54e6b0.webp",
         "alt": "2017 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/07.webp",
+        "src": "/images/stock/a0181/07-0c13feb5.webp",
         "alt": "2017 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/08.webp",
+        "src": "/images/stock/a0181/08-3967e59d.webp",
         "alt": "2017 Toyota Corolla – 8",
         "width": 1280,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/09.webp",
+        "src": "/images/stock/a0181/09-b0ada44b.webp",
         "alt": "2017 Toyota Corolla – 9",
         "width": 1280,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/10.webp",
+        "src": "/images/stock/a0181/10-fe677650.webp",
         "alt": "2017 Toyota Corolla – 10",
         "width": 1280,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0181/11.webp",
+        "src": "/images/stock/a0181/11-d9c4a25d.webp",
         "alt": "2017 Toyota Corolla – 11",
         "width": 1280,
         "height": 1280,
@@ -4991,70 +4991,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0182/01.webp",
+        "src": "/images/stock/a0182/01-7f4cd87a.webp",
         "alt": "2015 Haval H6 Coupe – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/02.webp",
+        "src": "/images/stock/a0182/02-eea388b8.webp",
         "alt": "2015 Haval H6 Coupe – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/03.webp",
+        "src": "/images/stock/a0182/03-1d4bb5a4.webp",
         "alt": "2015 Haval H6 Coupe – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/04.webp",
+        "src": "/images/stock/a0182/04-2c5ca578.webp",
         "alt": "2015 Haval H6 Coupe – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/05.webp",
+        "src": "/images/stock/a0182/05-618d4e0c.webp",
         "alt": "2015 Haval H6 Coupe – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/06.webp",
+        "src": "/images/stock/a0182/06-12bef923.webp",
         "alt": "2015 Haval H6 Coupe – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/07.webp",
+        "src": "/images/stock/a0182/07-9c89bfa2.webp",
         "alt": "2015 Haval H6 Coupe – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/08.webp",
+        "src": "/images/stock/a0182/08-61d71099.webp",
         "alt": "2015 Haval H6 Coupe – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/09.webp",
+        "src": "/images/stock/a0182/09-2e4ccb98.webp",
         "alt": "2015 Haval H6 Coupe – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0182/10.webp",
+        "src": "/images/stock/a0182/10-13ea642f.webp",
         "alt": "2015 Haval H6 Coupe – 10",
         "width": 1800,
         "height": 1350,
@@ -5103,70 +5103,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0158/01.webp",
+        "src": "/images/stock/a0158/01-92c74cf2.webp",
         "alt": "2023 Jetour Traveller – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/02.webp",
+        "src": "/images/stock/a0158/02-ec6b2ce9.webp",
         "alt": "2023 Jetour Traveller – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/03.webp",
+        "src": "/images/stock/a0158/03-01eacb32.webp",
         "alt": "2023 Jetour Traveller – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/04.webp",
+        "src": "/images/stock/a0158/04-7f2b9c3a.webp",
         "alt": "2023 Jetour Traveller – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/05.webp",
+        "src": "/images/stock/a0158/05-a9d07a24.webp",
         "alt": "2023 Jetour Traveller – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/06.webp",
+        "src": "/images/stock/a0158/06-667e18be.webp",
         "alt": "2023 Jetour Traveller – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/07.webp",
+        "src": "/images/stock/a0158/07-211d77c4.webp",
         "alt": "2023 Jetour Traveller – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/08.webp",
+        "src": "/images/stock/a0158/08-42dcad51.webp",
         "alt": "2023 Jetour Traveller – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/09.webp",
+        "src": "/images/stock/a0158/09-647bee6a.webp",
         "alt": "2023 Jetour Traveller – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0158/10.webp",
+        "src": "/images/stock/a0158/10-ffaa52da.webp",
         "alt": "2023 Jetour Traveller – 10",
         "width": 1800,
         "height": 1350,
@@ -5215,70 +5215,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0172/01.webp",
+        "src": "/images/stock/a0172/01-6258a97e.webp",
         "alt": "2015 Mazda CX-5 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/02.webp",
+        "src": "/images/stock/a0172/02-153313f6.webp",
         "alt": "2015 Mazda CX-5 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/03.webp",
+        "src": "/images/stock/a0172/03-be450c5b.webp",
         "alt": "2015 Mazda CX-5 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/04.webp",
+        "src": "/images/stock/a0172/04-1f5f0ddd.webp",
         "alt": "2015 Mazda CX-5 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/05.webp",
+        "src": "/images/stock/a0172/05-b3c2caa6.webp",
         "alt": "2015 Mazda CX-5 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/06.webp",
+        "src": "/images/stock/a0172/06-8fb51192.webp",
         "alt": "2015 Mazda CX-5 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/07.webp",
+        "src": "/images/stock/a0172/07-cf9ed89d.webp",
         "alt": "2015 Mazda CX-5 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/08.webp",
+        "src": "/images/stock/a0172/08-728ba0da.webp",
         "alt": "2015 Mazda CX-5 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/09.webp",
+        "src": "/images/stock/a0172/09-431d54f1.webp",
         "alt": "2015 Mazda CX-5 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0172/10.webp",
+        "src": "/images/stock/a0172/10-e05b7921.webp",
         "alt": "2015 Mazda CX-5 – 10",
         "width": 1800,
         "height": 1350,
@@ -5327,70 +5327,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0146/01.webp",
+        "src": "/images/stock/a0146/01-d6893ee1.webp",
         "alt": "2023 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/02.webp",
+        "src": "/images/stock/a0146/02-c9153632.webp",
         "alt": "2023 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/03.webp",
+        "src": "/images/stock/a0146/03-1cdd8c5e.webp",
         "alt": "2023 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/04.webp",
+        "src": "/images/stock/a0146/04-1f146add.webp",
         "alt": "2023 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/05.webp",
+        "src": "/images/stock/a0146/05-13bf7181.webp",
         "alt": "2023 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/06.webp",
+        "src": "/images/stock/a0146/06-b329addd.webp",
         "alt": "2023 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/07.webp",
+        "src": "/images/stock/a0146/07-b94f5fa9.webp",
         "alt": "2023 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/08.webp",
+        "src": "/images/stock/a0146/08-ab24d696.webp",
         "alt": "2023 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/09.webp",
+        "src": "/images/stock/a0146/09-c8776bc7.webp",
         "alt": "2023 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0146/10.webp",
+        "src": "/images/stock/a0146/10-19ed6bf1.webp",
         "alt": "2023 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -5439,70 +5439,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0164/01.webp",
+        "src": "/images/stock/a0164/01-c5dce845.webp",
         "alt": "2016 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/02.webp",
+        "src": "/images/stock/a0164/02-406b3d77.webp",
         "alt": "2016 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/03.webp",
+        "src": "/images/stock/a0164/03-8469df40.webp",
         "alt": "2016 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/04.webp",
+        "src": "/images/stock/a0164/04-79da804b.webp",
         "alt": "2016 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/05.webp",
+        "src": "/images/stock/a0164/05-2f45ac9a.webp",
         "alt": "2016 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/06.webp",
+        "src": "/images/stock/a0164/06-244e4814.webp",
         "alt": "2016 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/07.webp",
+        "src": "/images/stock/a0164/07-a617e430.webp",
         "alt": "2016 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/08.webp",
+        "src": "/images/stock/a0164/08-912e7bda.webp",
         "alt": "2016 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/09.webp",
+        "src": "/images/stock/a0164/09-a2e797f4.webp",
         "alt": "2016 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0164/10.webp",
+        "src": "/images/stock/a0164/10-c4fe8705.webp",
         "alt": "2016 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -5551,70 +5551,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0199/01.webp",
+        "src": "/images/stock/a0199/01-44200bf3.webp",
         "alt": "2025 Jetour Traveller – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/02.webp",
+        "src": "/images/stock/a0199/02-8b8851cc.webp",
         "alt": "2025 Jetour Traveller – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/03.webp",
+        "src": "/images/stock/a0199/03-01ebe6c5.webp",
         "alt": "2025 Jetour Traveller – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/04.webp",
+        "src": "/images/stock/a0199/04-6a2dabdd.webp",
         "alt": "2025 Jetour Traveller – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/05.webp",
+        "src": "/images/stock/a0199/05-2c0c2dfb.webp",
         "alt": "2025 Jetour Traveller – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/06.webp",
+        "src": "/images/stock/a0199/06-fa08e42d.webp",
         "alt": "2025 Jetour Traveller – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/07.webp",
+        "src": "/images/stock/a0199/07-9be16a8f.webp",
         "alt": "2025 Jetour Traveller – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/08.webp",
+        "src": "/images/stock/a0199/08-6cde5694.webp",
         "alt": "2025 Jetour Traveller – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/09.webp",
+        "src": "/images/stock/a0199/09-4fa085ae.webp",
         "alt": "2025 Jetour Traveller – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0199/10.webp",
+        "src": "/images/stock/a0199/10-afbb09b2.webp",
         "alt": "2025 Jetour Traveller – 10",
         "width": 1800,
         "height": 1350,
@@ -5663,70 +5663,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0166/01.webp",
+        "src": "/images/stock/a0166/01-5ec78bc0.webp",
         "alt": "2024 Jetour Traveller C-DM – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/02.webp",
+        "src": "/images/stock/a0166/02-118a8463.webp",
         "alt": "2024 Jetour Traveller C-DM – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/03.webp",
+        "src": "/images/stock/a0166/03-70eb7c8f.webp",
         "alt": "2024 Jetour Traveller C-DM – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/04.webp",
+        "src": "/images/stock/a0166/04-62df78b5.webp",
         "alt": "2024 Jetour Traveller C-DM – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/05.webp",
+        "src": "/images/stock/a0166/05-df096001.webp",
         "alt": "2024 Jetour Traveller C-DM – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/06.webp",
+        "src": "/images/stock/a0166/06-338b93f2.webp",
         "alt": "2024 Jetour Traveller C-DM – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/07.webp",
+        "src": "/images/stock/a0166/07-a7a4d5e3.webp",
         "alt": "2024 Jetour Traveller C-DM – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/08.webp",
+        "src": "/images/stock/a0166/08-ea88df3e.webp",
         "alt": "2024 Jetour Traveller C-DM – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/09.webp",
+        "src": "/images/stock/a0166/09-e35e7869.webp",
         "alt": "2024 Jetour Traveller C-DM – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0166/10.webp",
+        "src": "/images/stock/a0166/10-561903ce.webp",
         "alt": "2024 Jetour Traveller C-DM – 10",
         "width": 1800,
         "height": 1350,
@@ -5775,70 +5775,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0167/01.webp",
+        "src": "/images/stock/a0167/01-d0de1e9f.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/02.webp",
+        "src": "/images/stock/a0167/02-db601183.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/03.webp",
+        "src": "/images/stock/a0167/03-aa6a37d8.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/04.webp",
+        "src": "/images/stock/a0167/04-10a6df91.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/05.webp",
+        "src": "/images/stock/a0167/05-8a819e19.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/06.webp",
+        "src": "/images/stock/a0167/06-9f3a43f3.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/07.webp",
+        "src": "/images/stock/a0167/07-db3560ef.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/08.webp",
+        "src": "/images/stock/a0167/08-9b806f19.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/09.webp",
+        "src": "/images/stock/a0167/09-d5224280.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0167/10.webp",
+        "src": "/images/stock/a0167/10-615fd13d.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -5887,70 +5887,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0171/01.webp",
+        "src": "/images/stock/a0171/01-01259bb7.webp",
         "alt": "2019 Jetour X70 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/02.webp",
+        "src": "/images/stock/a0171/02-a6ec519d.webp",
         "alt": "2019 Jetour X70 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/03.webp",
+        "src": "/images/stock/a0171/03-4e985a1c.webp",
         "alt": "2019 Jetour X70 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/04.webp",
+        "src": "/images/stock/a0171/04-138fc4f7.webp",
         "alt": "2019 Jetour X70 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/05.webp",
+        "src": "/images/stock/a0171/05-6db237e5.webp",
         "alt": "2019 Jetour X70 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/06.webp",
+        "src": "/images/stock/a0171/06-470fc6d0.webp",
         "alt": "2019 Jetour X70 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/07.webp",
+        "src": "/images/stock/a0171/07-cdf943c6.webp",
         "alt": "2019 Jetour X70 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/08.webp",
+        "src": "/images/stock/a0171/08-99e0a126.webp",
         "alt": "2019 Jetour X70 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/09.webp",
+        "src": "/images/stock/a0171/09-e9f182e8.webp",
         "alt": "2019 Jetour X70 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0171/10.webp",
+        "src": "/images/stock/a0171/10-30e276f0.webp",
         "alt": "2019 Jetour X70 – 10",
         "width": 1800,
         "height": 1350,
@@ -5999,70 +5999,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0165/01.webp",
+        "src": "/images/stock/a0165/01-da2bdaa5.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/02.webp",
+        "src": "/images/stock/a0165/02-8f730153.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/03.webp",
+        "src": "/images/stock/a0165/03-e2d4109d.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/04.webp",
+        "src": "/images/stock/a0165/04-609016ec.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/05.webp",
+        "src": "/images/stock/a0165/05-494bf94d.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/06.webp",
+        "src": "/images/stock/a0165/06-0e30cb0f.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/07.webp",
+        "src": "/images/stock/a0165/07-be3a2d69.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/08.webp",
+        "src": "/images/stock/a0165/08-fc99028a.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/09.webp",
+        "src": "/images/stock/a0165/09-bd49c72a.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0165/10.webp",
+        "src": "/images/stock/a0165/10-b1c9ef5c.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -6111,63 +6111,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0195/01.webp",
+        "src": "/images/stock/a0195/01-9dfca044.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/02.webp",
+        "src": "/images/stock/a0195/02-ff0fde7b.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/03.webp",
+        "src": "/images/stock/a0195/03-3067d785.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/04.webp",
+        "src": "/images/stock/a0195/04-db5cf602.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/05.webp",
+        "src": "/images/stock/a0195/05-b92aad5e.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/06.webp",
+        "src": "/images/stock/a0195/06-e68be755.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/07.webp",
+        "src": "/images/stock/a0195/07-c5e012d6.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/08.webp",
+        "src": "/images/stock/a0195/08-ea9af4cc.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0195/09.webp",
+        "src": "/images/stock/a0195/09-c9eb7e7c.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
@@ -6216,70 +6216,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0170/01.webp",
+        "src": "/images/stock/a0170/01-f6baa5d8.webp",
         "alt": "2013 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/02.webp",
+        "src": "/images/stock/a0170/02-20f3ddd4.webp",
         "alt": "2013 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/03.webp",
+        "src": "/images/stock/a0170/03-088f9e07.webp",
         "alt": "2013 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/04.webp",
+        "src": "/images/stock/a0170/04-86b8b75b.webp",
         "alt": "2013 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/05.webp",
+        "src": "/images/stock/a0170/05-67bce2f8.webp",
         "alt": "2013 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/06.webp",
+        "src": "/images/stock/a0170/06-0b46e565.webp",
         "alt": "2013 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/07.webp",
+        "src": "/images/stock/a0170/07-aa32e911.webp",
         "alt": "2013 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/08.webp",
+        "src": "/images/stock/a0170/08-142034c4.webp",
         "alt": "2013 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/09.webp",
+        "src": "/images/stock/a0170/09-6803d7f3.webp",
         "alt": "2013 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0170/10.webp",
+        "src": "/images/stock/a0170/10-e9eeac42.webp",
         "alt": "2013 Toyota RAV4 – 10",
         "width": 1800,
         "height": 1350,
@@ -6328,70 +6328,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0152/01.webp",
+        "src": "/images/stock/a0152/01-aab1f8e9.webp",
         "alt": "2025 BYD Yuan Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/02.webp",
+        "src": "/images/stock/a0152/02-8a8932c8.webp",
         "alt": "2025 BYD Yuan Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/03.webp",
+        "src": "/images/stock/a0152/03-f2ac0312.webp",
         "alt": "2025 BYD Yuan Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/04.webp",
+        "src": "/images/stock/a0152/04-edefb516.webp",
         "alt": "2025 BYD Yuan Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/05.webp",
+        "src": "/images/stock/a0152/05-b5485f54.webp",
         "alt": "2025 BYD Yuan Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/06.webp",
+        "src": "/images/stock/a0152/06-c10f195b.webp",
         "alt": "2025 BYD Yuan Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/07.webp",
+        "src": "/images/stock/a0152/07-1398e805.webp",
         "alt": "2025 BYD Yuan Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/08.webp",
+        "src": "/images/stock/a0152/08-052cd5a8.webp",
         "alt": "2025 BYD Yuan Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/09.webp",
+        "src": "/images/stock/a0152/09-38434d0e.webp",
         "alt": "2025 BYD Yuan Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0152/10.webp",
+        "src": "/images/stock/a0152/10-6ba2e86e.webp",
         "alt": "2025 BYD Yuan Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -6440,70 +6440,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0148/01.webp",
+        "src": "/images/stock/a0148/01-863b88f8.webp",
         "alt": "2024 Toyota Corolla – 1",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/02.webp",
+        "src": "/images/stock/a0148/02-aba04f9c.webp",
         "alt": "2024 Toyota Corolla – 2",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/03.webp",
+        "src": "/images/stock/a0148/03-67fb48b9.webp",
         "alt": "2024 Toyota Corolla – 3",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/04.webp",
+        "src": "/images/stock/a0148/04-3fcbb5c3.webp",
         "alt": "2024 Toyota Corolla – 4",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/05.webp",
+        "src": "/images/stock/a0148/05-8a1a9ee7.webp",
         "alt": "2024 Toyota Corolla – 5",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/06.webp",
+        "src": "/images/stock/a0148/06-b96cd5a0.webp",
         "alt": "2024 Toyota Corolla – 6",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/07.webp",
+        "src": "/images/stock/a0148/07-b06b52f6.webp",
         "alt": "2024 Toyota Corolla – 7",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/08.webp",
+        "src": "/images/stock/a0148/08-cabf066e.webp",
         "alt": "2024 Toyota Corolla – 8",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/09.webp",
+        "src": "/images/stock/a0148/09-e23fc04a.webp",
         "alt": "2024 Toyota Corolla – 9",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0148/10.webp",
+        "src": "/images/stock/a0148/10-e27e7cab.webp",
         "alt": "2024 Toyota Corolla – 10",
         "width": 1702,
         "height": 1276,
@@ -6552,70 +6552,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0123/01.webp",
+        "src": "/images/stock/a0123/01-8c7a81f7.webp",
         "alt": "2016 Haval H6 Coupe – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/02.webp",
+        "src": "/images/stock/a0123/02-7b7d4718.webp",
         "alt": "2016 Haval H6 Coupe – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/03.webp",
+        "src": "/images/stock/a0123/03-350309cc.webp",
         "alt": "2016 Haval H6 Coupe – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/04.webp",
+        "src": "/images/stock/a0123/04-5380dde4.webp",
         "alt": "2016 Haval H6 Coupe – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/05.webp",
+        "src": "/images/stock/a0123/05-50d42529.webp",
         "alt": "2016 Haval H6 Coupe – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/06.webp",
+        "src": "/images/stock/a0123/06-219fdebb.webp",
         "alt": "2016 Haval H6 Coupe – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/07.webp",
+        "src": "/images/stock/a0123/07-c492870c.webp",
         "alt": "2016 Haval H6 Coupe – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/08.webp",
+        "src": "/images/stock/a0123/08-f8d878ff.webp",
         "alt": "2016 Haval H6 Coupe – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/09.webp",
+        "src": "/images/stock/a0123/09-fd0044bd.webp",
         "alt": "2016 Haval H6 Coupe – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0123/10.webp",
+        "src": "/images/stock/a0123/10-ff8af3b0.webp",
         "alt": "2016 Haval H6 Coupe – 10",
         "width": 1800,
         "height": 1350,
@@ -6664,70 +6664,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a001/01.webp",
+        "src": "/images/stock/a001/01-5fcc96d6.webp",
         "alt": "2025 BYD Sealion 05 EV – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/02.webp",
+        "src": "/images/stock/a001/02-7e3699f7.webp",
         "alt": "2025 BYD Sealion 05 EV – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/03.webp",
+        "src": "/images/stock/a001/03-a3b876a3.webp",
         "alt": "2025 BYD Sealion 05 EV – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/04.webp",
+        "src": "/images/stock/a001/04-3dcd623a.webp",
         "alt": "2025 BYD Sealion 05 EV – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/05.webp",
+        "src": "/images/stock/a001/05-26e24785.webp",
         "alt": "2025 BYD Sealion 05 EV – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/06.webp",
+        "src": "/images/stock/a001/06-894ea0cb.webp",
         "alt": "2025 BYD Sealion 05 EV – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/07.webp",
+        "src": "/images/stock/a001/07-5b3b8d4b.webp",
         "alt": "2025 BYD Sealion 05 EV – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/08.webp",
+        "src": "/images/stock/a001/08-9083fb0f.webp",
         "alt": "2025 BYD Sealion 05 EV – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/09.webp",
+        "src": "/images/stock/a001/09-8875f256.webp",
         "alt": "2025 BYD Sealion 05 EV – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a001/10.webp",
+        "src": "/images/stock/a001/10-bb49d4ef.webp",
         "alt": "2025 BYD Sealion 05 EV – 10",
         "width": 1800,
         "height": 1350,
@@ -6776,70 +6776,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0127/01.webp",
+        "src": "/images/stock/a0127/01-278ed310.webp",
         "alt": "2024 Avatr 07 – 1",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/02.webp",
+        "src": "/images/stock/a0127/02-685648d1.webp",
         "alt": "2024 Avatr 07 – 2",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/03.webp",
+        "src": "/images/stock/a0127/03-77bdce50.webp",
         "alt": "2024 Avatr 07 – 3",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/04.webp",
+        "src": "/images/stock/a0127/04-d26a7aaa.webp",
         "alt": "2024 Avatr 07 – 4",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/05.webp",
+        "src": "/images/stock/a0127/05-cc65f694.webp",
         "alt": "2024 Avatr 07 – 5",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/06.webp",
+        "src": "/images/stock/a0127/06-88b4cb8b.webp",
         "alt": "2024 Avatr 07 – 6",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/07.webp",
+        "src": "/images/stock/a0127/07-1a822137.webp",
         "alt": "2024 Avatr 07 – 7",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/08.webp",
+        "src": "/images/stock/a0127/08-a0486db0.webp",
         "alt": "2024 Avatr 07 – 8",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/09.webp",
+        "src": "/images/stock/a0127/09-7928bb8e.webp",
         "alt": "2024 Avatr 07 – 9",
         "width": 1800,
         "height": 819,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0127/10.webp",
+        "src": "/images/stock/a0127/10-83c60c2e.webp",
         "alt": "2024 Avatr 07 – 10",
         "width": 1800,
         "height": 819,
@@ -6888,70 +6888,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0086/01.webp",
+        "src": "/images/stock/a0086/01-a2217e79.webp",
         "alt": "2016 Hanteng X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/02.webp",
+        "src": "/images/stock/a0086/02-77582ea3.webp",
         "alt": "2016 Hanteng X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/03.webp",
+        "src": "/images/stock/a0086/03-ec379c27.webp",
         "alt": "2016 Hanteng X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/04.webp",
+        "src": "/images/stock/a0086/04-f873ba1a.webp",
         "alt": "2016 Hanteng X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/05.webp",
+        "src": "/images/stock/a0086/05-7677bbe8.webp",
         "alt": "2016 Hanteng X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/06.webp",
+        "src": "/images/stock/a0086/06-13765b87.webp",
         "alt": "2016 Hanteng X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/07.webp",
+        "src": "/images/stock/a0086/07-07981745.webp",
         "alt": "2016 Hanteng X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/08.webp",
+        "src": "/images/stock/a0086/08-ad53902c.webp",
         "alt": "2016 Hanteng X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/09.webp",
+        "src": "/images/stock/a0086/09-6fd76b40.webp",
         "alt": "2016 Hanteng X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0086/10.webp",
+        "src": "/images/stock/a0086/10-c421f242.webp",
         "alt": "2016 Hanteng X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -7000,70 +7000,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0073/01.webp",
+        "src": "/images/stock/a0073/01-87d3e745.webp",
         "alt": "2013 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/02.webp",
+        "src": "/images/stock/a0073/02-5d0fb7a8.webp",
         "alt": "2013 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/03.webp",
+        "src": "/images/stock/a0073/03-09753b7c.webp",
         "alt": "2013 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/04.webp",
+        "src": "/images/stock/a0073/04-782230e2.webp",
         "alt": "2013 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/05.webp",
+        "src": "/images/stock/a0073/05-4aa49ebb.webp",
         "alt": "2013 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/06.webp",
+        "src": "/images/stock/a0073/06-c428f8ac.webp",
         "alt": "2013 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/07.webp",
+        "src": "/images/stock/a0073/07-8dd0dfd2.webp",
         "alt": "2013 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/08.webp",
+        "src": "/images/stock/a0073/08-b964d7e9.webp",
         "alt": "2013 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/09.webp",
+        "src": "/images/stock/a0073/09-cdd39f05.webp",
         "alt": "2013 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0073/10.webp",
+        "src": "/images/stock/a0073/10-d58a7d83.webp",
         "alt": "2013 Toyota RAV4 – 10",
         "width": 1800,
         "height": 1350,
@@ -7112,70 +7112,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n67/01.webp",
+        "src": "/images/stock/n67/01-7a219ec5.webp",
         "alt": "2023 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/02.webp",
+        "src": "/images/stock/n67/02-3d08cc49.webp",
         "alt": "2023 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/03.webp",
+        "src": "/images/stock/n67/03-e669f227.webp",
         "alt": "2023 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/04.webp",
+        "src": "/images/stock/n67/04-e0f444ed.webp",
         "alt": "2023 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/05.webp",
+        "src": "/images/stock/n67/05-4e2a4cb4.webp",
         "alt": "2023 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/06.webp",
+        "src": "/images/stock/n67/06-8f0bfe9b.webp",
         "alt": "2023 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/07.webp",
+        "src": "/images/stock/n67/07-2490289a.webp",
         "alt": "2023 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/08.webp",
+        "src": "/images/stock/n67/08-f7b1612e.webp",
         "alt": "2023 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/09.webp",
+        "src": "/images/stock/n67/09-eb263455.webp",
         "alt": "2023 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n67/10.webp",
+        "src": "/images/stock/n67/10-ce0f66cf.webp",
         "alt": "2023 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -7224,70 +7224,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n68/01.webp",
+        "src": "/images/stock/n68/01-c6161329.webp",
         "alt": "2023 BYD Qin Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/02.webp",
+        "src": "/images/stock/n68/02-6b213224.webp",
         "alt": "2023 BYD Qin Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/03.webp",
+        "src": "/images/stock/n68/03-c0226757.webp",
         "alt": "2023 BYD Qin Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/04.webp",
+        "src": "/images/stock/n68/04-f6d78f8e.webp",
         "alt": "2023 BYD Qin Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/05.webp",
+        "src": "/images/stock/n68/05-952c0031.webp",
         "alt": "2023 BYD Qin Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/06.webp",
+        "src": "/images/stock/n68/06-32b1e6ba.webp",
         "alt": "2023 BYD Qin Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/07.webp",
+        "src": "/images/stock/n68/07-c5d0b91d.webp",
         "alt": "2023 BYD Qin Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/08.webp",
+        "src": "/images/stock/n68/08-d57508c1.webp",
         "alt": "2023 BYD Qin Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/09.webp",
+        "src": "/images/stock/n68/09-3862504b.webp",
         "alt": "2023 BYD Qin Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n68/10.webp",
+        "src": "/images/stock/n68/10-a32f1327.webp",
         "alt": "2023 BYD Qin Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -7336,70 +7336,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n69/01.webp",
+        "src": "/images/stock/n69/01-0d413739.webp",
         "alt": "2020 GAC Aion S – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/02.webp",
+        "src": "/images/stock/n69/02-b6e49907.webp",
         "alt": "2020 GAC Aion S – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/03.webp",
+        "src": "/images/stock/n69/03-b38c63c9.webp",
         "alt": "2020 GAC Aion S – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/04.webp",
+        "src": "/images/stock/n69/04-fa08c3c3.webp",
         "alt": "2020 GAC Aion S – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/05.webp",
+        "src": "/images/stock/n69/05-811972e1.webp",
         "alt": "2020 GAC Aion S – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/06.webp",
+        "src": "/images/stock/n69/06-ff21bbb5.webp",
         "alt": "2020 GAC Aion S – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/07.webp",
+        "src": "/images/stock/n69/07-204e35b6.webp",
         "alt": "2020 GAC Aion S – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/08.webp",
+        "src": "/images/stock/n69/08-a0933dca.webp",
         "alt": "2020 GAC Aion S – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/09.webp",
+        "src": "/images/stock/n69/09-5abf2e91.webp",
         "alt": "2020 GAC Aion S – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n69/10.webp",
+        "src": "/images/stock/n69/10-6c2ca955.webp",
         "alt": "2020 GAC Aion S – 10",
         "width": 1800,
         "height": 1350,
@@ -7448,70 +7448,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0154/01.webp",
+        "src": "/images/stock/a0154/01-bc1a2612.webp",
         "alt": "2015 Kia Sorento – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/02.webp",
+        "src": "/images/stock/a0154/02-e22d7b51.webp",
         "alt": "2015 Kia Sorento – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/03.webp",
+        "src": "/images/stock/a0154/03-c576fd67.webp",
         "alt": "2015 Kia Sorento – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/04.webp",
+        "src": "/images/stock/a0154/04-58c59548.webp",
         "alt": "2015 Kia Sorento – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/05.webp",
+        "src": "/images/stock/a0154/05-6aa119ef.webp",
         "alt": "2015 Kia Sorento – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/06.webp",
+        "src": "/images/stock/a0154/06-33d56e0c.webp",
         "alt": "2015 Kia Sorento – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/07.webp",
+        "src": "/images/stock/a0154/07-a49d12a7.webp",
         "alt": "2015 Kia Sorento – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/08.webp",
+        "src": "/images/stock/a0154/08-220eb913.webp",
         "alt": "2015 Kia Sorento – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/09.webp",
+        "src": "/images/stock/a0154/09-ae2b6faa.webp",
         "alt": "2015 Kia Sorento – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0154/10.webp",
+        "src": "/images/stock/a0154/10-0432a01f.webp",
         "alt": "2015 Kia Sorento – 10",
         "width": 1800,
         "height": 1350,
@@ -7560,70 +7560,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0155/01.webp",
+        "src": "/images/stock/a0155/01-537fd1da.webp",
         "alt": "2024 Deepal SL03 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/02.webp",
+        "src": "/images/stock/a0155/02-3eba3b3c.webp",
         "alt": "2024 Deepal SL03 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/03.webp",
+        "src": "/images/stock/a0155/03-1ae95924.webp",
         "alt": "2024 Deepal SL03 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/04.webp",
+        "src": "/images/stock/a0155/04-91a06c9a.webp",
         "alt": "2024 Deepal SL03 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/05.webp",
+        "src": "/images/stock/a0155/05-8ec6624f.webp",
         "alt": "2024 Deepal SL03 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/06.webp",
+        "src": "/images/stock/a0155/06-bbe0a533.webp",
         "alt": "2024 Deepal SL03 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/07.webp",
+        "src": "/images/stock/a0155/07-34a12785.webp",
         "alt": "2024 Deepal SL03 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/08.webp",
+        "src": "/images/stock/a0155/08-cdad97d4.webp",
         "alt": "2024 Deepal SL03 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/09.webp",
+        "src": "/images/stock/a0155/09-0d0c3e49.webp",
         "alt": "2024 Deepal SL03 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0155/10.webp",
+        "src": "/images/stock/a0155/10-0ab465ee.webp",
         "alt": "2024 Deepal SL03 – 10",
         "width": 1800,
         "height": 1350,
@@ -7672,70 +7672,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0149/01.webp",
+        "src": "/images/stock/a0149/01-2273cd8c.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/02.webp",
+        "src": "/images/stock/a0149/02-32d81282.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/03.webp",
+        "src": "/images/stock/a0149/03-3c8fd6f8.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/04.webp",
+        "src": "/images/stock/a0149/04-4d1de4a9.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/05.webp",
+        "src": "/images/stock/a0149/05-6e495fb2.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/06.webp",
+        "src": "/images/stock/a0149/06-e09c277e.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/07.webp",
+        "src": "/images/stock/a0149/07-21d9e824.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/08.webp",
+        "src": "/images/stock/a0149/08-ff153f68.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/09.webp",
+        "src": "/images/stock/a0149/09-d5c3c635.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0149/10.webp",
+        "src": "/images/stock/a0149/10-d343c458.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1280,
         "height": 960,
@@ -7784,70 +7784,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0142/01.webp",
+        "src": "/images/stock/a0142/01-b5d3e105.webp",
         "alt": "2014 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/02.webp",
+        "src": "/images/stock/a0142/02-bf405264.webp",
         "alt": "2014 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/03.webp",
+        "src": "/images/stock/a0142/03-2c70ec05.webp",
         "alt": "2014 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/04.webp",
+        "src": "/images/stock/a0142/04-57f100ac.webp",
         "alt": "2014 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/05.webp",
+        "src": "/images/stock/a0142/05-d26701e0.webp",
         "alt": "2014 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/06.webp",
+        "src": "/images/stock/a0142/06-9e9dc061.webp",
         "alt": "2014 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/07.webp",
+        "src": "/images/stock/a0142/07-00bb076f.webp",
         "alt": "2014 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/08.webp",
+        "src": "/images/stock/a0142/08-3af22452.webp",
         "alt": "2014 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/09.webp",
+        "src": "/images/stock/a0142/09-cc3b2cbb.webp",
         "alt": "2014 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0142/10.webp",
+        "src": "/images/stock/a0142/10-d7741e1d.webp",
         "alt": "2014 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -7896,70 +7896,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0102/01.webp",
+        "src": "/images/stock/a0102/01-920c7701.webp",
         "alt": "2019 Hyundai ix35 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/02.webp",
+        "src": "/images/stock/a0102/02-01197b4a.webp",
         "alt": "2019 Hyundai ix35 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/03.webp",
+        "src": "/images/stock/a0102/03-6c171708.webp",
         "alt": "2019 Hyundai ix35 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/04.webp",
+        "src": "/images/stock/a0102/04-26a2909c.webp",
         "alt": "2019 Hyundai ix35 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/05.webp",
+        "src": "/images/stock/a0102/05-2db9e034.webp",
         "alt": "2019 Hyundai ix35 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/06.webp",
+        "src": "/images/stock/a0102/06-4c8237b3.webp",
         "alt": "2019 Hyundai ix35 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/07.webp",
+        "src": "/images/stock/a0102/07-93b22c22.webp",
         "alt": "2019 Hyundai ix35 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/08.webp",
+        "src": "/images/stock/a0102/08-d9f1b646.webp",
         "alt": "2019 Hyundai ix35 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/09.webp",
+        "src": "/images/stock/a0102/09-765992c3.webp",
         "alt": "2019 Hyundai ix35 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0102/10.webp",
+        "src": "/images/stock/a0102/10-128b75aa.webp",
         "alt": "2019 Hyundai ix35 – 10",
         "width": 1800,
         "height": 1350,
@@ -8008,70 +8008,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0153/01.webp",
+        "src": "/images/stock/a0153/01-419e8128.webp",
         "alt": "2024 Jetour Shanhai T2 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/02.webp",
+        "src": "/images/stock/a0153/02-3c17ca84.webp",
         "alt": "2024 Jetour Shanhai T2 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/03.webp",
+        "src": "/images/stock/a0153/03-ece2f4d2.webp",
         "alt": "2024 Jetour Shanhai T2 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/04.webp",
+        "src": "/images/stock/a0153/04-948570be.webp",
         "alt": "2024 Jetour Shanhai T2 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/05.webp",
+        "src": "/images/stock/a0153/05-0261f92b.webp",
         "alt": "2024 Jetour Shanhai T2 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/06.webp",
+        "src": "/images/stock/a0153/06-fb448efc.webp",
         "alt": "2024 Jetour Shanhai T2 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/07.webp",
+        "src": "/images/stock/a0153/07-72fe05ab.webp",
         "alt": "2024 Jetour Shanhai T2 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/08.webp",
+        "src": "/images/stock/a0153/08-760309c7.webp",
         "alt": "2024 Jetour Shanhai T2 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/09.webp",
+        "src": "/images/stock/a0153/09-55220cc0.webp",
         "alt": "2024 Jetour Shanhai T2 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0153/10.webp",
+        "src": "/images/stock/a0153/10-2e3d45e6.webp",
         "alt": "2024 Jetour Shanhai T2 – 10",
         "width": 1800,
         "height": 1350,
@@ -8120,70 +8120,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0160/01.webp",
+        "src": "/images/stock/a0160/01-46db5b20.webp",
         "alt": "2023 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/02.webp",
+        "src": "/images/stock/a0160/02-799d6c13.webp",
         "alt": "2023 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/03.webp",
+        "src": "/images/stock/a0160/03-35f653d3.webp",
         "alt": "2023 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/04.webp",
+        "src": "/images/stock/a0160/04-ec74506c.webp",
         "alt": "2023 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/05.webp",
+        "src": "/images/stock/a0160/05-624b8b1f.webp",
         "alt": "2023 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/06.webp",
+        "src": "/images/stock/a0160/06-ffb446b5.webp",
         "alt": "2023 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/07.webp",
+        "src": "/images/stock/a0160/07-3bd5dc37.webp",
         "alt": "2023 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/08.webp",
+        "src": "/images/stock/a0160/08-66c5d48e.webp",
         "alt": "2023 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/09.webp",
+        "src": "/images/stock/a0160/09-4dfb42ec.webp",
         "alt": "2023 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0160/10.webp",
+        "src": "/images/stock/a0160/10-cd16ff9d.webp",
         "alt": "2023 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -8232,70 +8232,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0150/01.webp",
+        "src": "/images/stock/a0150/01-d8e10444.webp",
         "alt": "2021 Neta U – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/02.webp",
+        "src": "/images/stock/a0150/02-65feed52.webp",
         "alt": "2021 Neta U – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/03.webp",
+        "src": "/images/stock/a0150/03-8c73894b.webp",
         "alt": "2021 Neta U – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/04.webp",
+        "src": "/images/stock/a0150/04-0cdee10c.webp",
         "alt": "2021 Neta U – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/05.webp",
+        "src": "/images/stock/a0150/05-496d89ff.webp",
         "alt": "2021 Neta U – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/06.webp",
+        "src": "/images/stock/a0150/06-e8c8b3f2.webp",
         "alt": "2021 Neta U – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/07.webp",
+        "src": "/images/stock/a0150/07-b8dd729e.webp",
         "alt": "2021 Neta U – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/08.webp",
+        "src": "/images/stock/a0150/08-3add4f62.webp",
         "alt": "2021 Neta U – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/09.webp",
+        "src": "/images/stock/a0150/09-28fb2af8.webp",
         "alt": "2021 Neta U – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0150/10.webp",
+        "src": "/images/stock/a0150/10-dfeb231e.webp",
         "alt": "2021 Neta U – 10",
         "width": 1800,
         "height": 1350,
@@ -8344,70 +8344,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0031/01.webp",
+        "src": "/images/stock/a0031/01-aac75375.webp",
         "alt": "2012 Toyota Highlander – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/02.webp",
+        "src": "/images/stock/a0031/02-34ee2938.webp",
         "alt": "2012 Toyota Highlander – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/03.webp",
+        "src": "/images/stock/a0031/03-eae43577.webp",
         "alt": "2012 Toyota Highlander – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/04.webp",
+        "src": "/images/stock/a0031/04-9f324f6e.webp",
         "alt": "2012 Toyota Highlander – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/05.webp",
+        "src": "/images/stock/a0031/05-b85ee1f0.webp",
         "alt": "2012 Toyota Highlander – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/06.webp",
+        "src": "/images/stock/a0031/06-cdfb74c7.webp",
         "alt": "2012 Toyota Highlander – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/07.webp",
+        "src": "/images/stock/a0031/07-b068410c.webp",
         "alt": "2012 Toyota Highlander – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/08.webp",
+        "src": "/images/stock/a0031/08-9406adb1.webp",
         "alt": "2012 Toyota Highlander – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/09.webp",
+        "src": "/images/stock/a0031/09-386d1852.webp",
         "alt": "2012 Toyota Highlander – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0031/10.webp",
+        "src": "/images/stock/a0031/10-b3af2732.webp",
         "alt": "2012 Toyota Highlander – 10",
         "width": 1800,
         "height": 1350,
@@ -8456,70 +8456,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0071/01.webp",
+        "src": "/images/stock/a0071/01-a87d9278.webp",
         "alt": "2022 Toyota Corolla – 1",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/02.webp",
+        "src": "/images/stock/a0071/02-fdec2610.webp",
         "alt": "2022 Toyota Corolla – 2",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/03.webp",
+        "src": "/images/stock/a0071/03-7784875f.webp",
         "alt": "2022 Toyota Corolla – 3",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/04.webp",
+        "src": "/images/stock/a0071/04-a93593c1.webp",
         "alt": "2022 Toyota Corolla – 4",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/05.webp",
+        "src": "/images/stock/a0071/05-9da29d36.webp",
         "alt": "2022 Toyota Corolla – 5",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/06.webp",
+        "src": "/images/stock/a0071/06-3acacfd6.webp",
         "alt": "2022 Toyota Corolla – 6",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/07.webp",
+        "src": "/images/stock/a0071/07-501ec377.webp",
         "alt": "2022 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/08.webp",
+        "src": "/images/stock/a0071/08-f06e3d74.webp",
         "alt": "2022 Toyota Corolla – 8",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/09.webp",
+        "src": "/images/stock/a0071/09-90dd1a89.webp",
         "alt": "2022 Toyota Corolla – 9",
         "width": 1800,
         "height": 2400,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0071/10.webp",
+        "src": "/images/stock/a0071/10-d60e2868.webp",
         "alt": "2022 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -8609,70 +8609,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n81/01.webp",
+        "src": "/images/stock/n81/01-6af7502b.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/02.webp",
+        "src": "/images/stock/n81/02-e078d5a9.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/03.webp",
+        "src": "/images/stock/n81/03-eb63c824.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/04.webp",
+        "src": "/images/stock/n81/04-b66f2187.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/05.webp",
+        "src": "/images/stock/n81/05-bb70d4c1.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/06.webp",
+        "src": "/images/stock/n81/06-3f38e7de.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/07.webp",
+        "src": "/images/stock/n81/07-c18092e7.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/08.webp",
+        "src": "/images/stock/n81/08-a7af3f47.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/09.webp",
+        "src": "/images/stock/n81/09-1e9bd3d0.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n81/10.webp",
+        "src": "/images/stock/n81/10-a6ec80bc.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -8721,70 +8721,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n82/01.webp",
+        "src": "/images/stock/n82/01-93c01283.webp",
         "alt": "2022 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/02.webp",
+        "src": "/images/stock/n82/02-add66a7f.webp",
         "alt": "2022 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/03.webp",
+        "src": "/images/stock/n82/03-236c0a0a.webp",
         "alt": "2022 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/04.webp",
+        "src": "/images/stock/n82/04-5558213b.webp",
         "alt": "2022 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/05.webp",
+        "src": "/images/stock/n82/05-930b953e.webp",
         "alt": "2022 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/06.webp",
+        "src": "/images/stock/n82/06-75cdf8a7.webp",
         "alt": "2022 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/07.webp",
+        "src": "/images/stock/n82/07-6bb73aa8.webp",
         "alt": "2022 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/08.webp",
+        "src": "/images/stock/n82/08-a8b4def0.webp",
         "alt": "2022 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/09.webp",
+        "src": "/images/stock/n82/09-bb411e89.webp",
         "alt": "2022 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n82/10.webp",
+        "src": "/images/stock/n82/10-fc3bbef1.webp",
         "alt": "2022 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -8833,70 +8833,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n83/01.webp",
+        "src": "/images/stock/n83/01-44f1d0d4.webp",
         "alt": "2022 Toyota Levin – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/02.webp",
+        "src": "/images/stock/n83/02-32d706f1.webp",
         "alt": "2022 Toyota Levin – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/03.webp",
+        "src": "/images/stock/n83/03-a09853d3.webp",
         "alt": "2022 Toyota Levin – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/04.webp",
+        "src": "/images/stock/n83/04-63730103.webp",
         "alt": "2022 Toyota Levin – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/05.webp",
+        "src": "/images/stock/n83/05-d5c1f07e.webp",
         "alt": "2022 Toyota Levin – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/06.webp",
+        "src": "/images/stock/n83/06-19d0851e.webp",
         "alt": "2022 Toyota Levin – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/07.webp",
+        "src": "/images/stock/n83/07-1550e437.webp",
         "alt": "2022 Toyota Levin – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/08.webp",
+        "src": "/images/stock/n83/08-489dae37.webp",
         "alt": "2022 Toyota Levin – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/09.webp",
+        "src": "/images/stock/n83/09-69c71e3d.webp",
         "alt": "2022 Toyota Levin – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n83/10.webp",
+        "src": "/images/stock/n83/10-2543e4ae.webp",
         "alt": "2022 Toyota Levin – 10",
         "width": 1800,
         "height": 1350,
@@ -8945,70 +8945,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0085/01.webp",
+        "src": "/images/stock/a0085/01-166c8d24.webp",
         "alt": "2017 Zotye SR9 – 1",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/02.webp",
+        "src": "/images/stock/a0085/02-fa9169a8.webp",
         "alt": "2017 Zotye SR9 – 2",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/03.webp",
+        "src": "/images/stock/a0085/03-93339636.webp",
         "alt": "2017 Zotye SR9 – 3",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/04.webp",
+        "src": "/images/stock/a0085/04-be653186.webp",
         "alt": "2017 Zotye SR9 – 4",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/05.webp",
+        "src": "/images/stock/a0085/05-6dc57d3e.webp",
         "alt": "2017 Zotye SR9 – 5",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/06.webp",
+        "src": "/images/stock/a0085/06-74692e33.webp",
         "alt": "2017 Zotye SR9 – 6",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/07.webp",
+        "src": "/images/stock/a0085/07-7eeb2145.webp",
         "alt": "2017 Zotye SR9 – 7",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/08.webp",
+        "src": "/images/stock/a0085/08-e8f6ea3f.webp",
         "alt": "2017 Zotye SR9 – 8",
         "width": 1364,
         "height": 1024,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/09.webp",
+        "src": "/images/stock/a0085/09-3928f54d.webp",
         "alt": "2017 Zotye SR9 – 9",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0085/10.webp",
+        "src": "/images/stock/a0085/10-af3814e7.webp",
         "alt": "2017 Zotye SR9 – 10",
         "width": 1706,
         "height": 1279,
@@ -9057,70 +9057,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0169/01.webp",
+        "src": "/images/stock/a0169/01-3866e190.webp",
         "alt": "2022 ORA Good Cat – 1",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/02.webp",
+        "src": "/images/stock/a0169/02-5e0c2ed1.webp",
         "alt": "2022 ORA Good Cat – 2",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/03.webp",
+        "src": "/images/stock/a0169/03-748df5ad.webp",
         "alt": "2022 ORA Good Cat – 3",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/04.webp",
+        "src": "/images/stock/a0169/04-817f1e5a.webp",
         "alt": "2022 ORA Good Cat – 4",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/05.webp",
+        "src": "/images/stock/a0169/05-82711028.webp",
         "alt": "2022 ORA Good Cat – 5",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/06.webp",
+        "src": "/images/stock/a0169/06-98e06846.webp",
         "alt": "2022 ORA Good Cat – 6",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/07.webp",
+        "src": "/images/stock/a0169/07-c45d4b00.webp",
         "alt": "2022 ORA Good Cat – 7",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/08.webp",
+        "src": "/images/stock/a0169/08-ef27b739.webp",
         "alt": "2022 ORA Good Cat – 8",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/09.webp",
+        "src": "/images/stock/a0169/09-ad29cef5.webp",
         "alt": "2022 ORA Good Cat – 9",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0169/10.webp",
+        "src": "/images/stock/a0169/10-ee09c9f4.webp",
         "alt": "2022 ORA Good Cat – 10",
         "width": 1706,
         "height": 1279,
@@ -9169,70 +9169,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0108/01.webp",
+        "src": "/images/stock/a0108/01-2c8e2fcb.webp",
         "alt": "2022 Chery Tiggo 8 – 1",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/02.webp",
+        "src": "/images/stock/a0108/02-eda18386.webp",
         "alt": "2022 Chery Tiggo 8 – 2",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/03.webp",
+        "src": "/images/stock/a0108/03-4b61680a.webp",
         "alt": "2022 Chery Tiggo 8 – 3",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/04.webp",
+        "src": "/images/stock/a0108/04-bf921b85.webp",
         "alt": "2022 Chery Tiggo 8 – 4",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/05.webp",
+        "src": "/images/stock/a0108/05-09b84582.webp",
         "alt": "2022 Chery Tiggo 8 – 5",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/06.webp",
+        "src": "/images/stock/a0108/06-279cbb05.webp",
         "alt": "2022 Chery Tiggo 8 – 6",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/07.webp",
+        "src": "/images/stock/a0108/07-479b992f.webp",
         "alt": "2022 Chery Tiggo 8 – 7",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/08.webp",
+        "src": "/images/stock/a0108/08-0435723a.webp",
         "alt": "2022 Chery Tiggo 8 – 8",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/09.webp",
+        "src": "/images/stock/a0108/09-6e38cefb.webp",
         "alt": "2022 Chery Tiggo 8 – 9",
         "width": 1706,
         "height": 1279,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0108/10.webp",
+        "src": "/images/stock/a0108/10-f6213e89.webp",
         "alt": "2022 Chery Tiggo 8 – 10",
         "width": 1706,
         "height": 1279,
@@ -9281,70 +9281,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0077/01.webp",
+        "src": "/images/stock/a0077/01-8ff23eba.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/02.webp",
+        "src": "/images/stock/a0077/02-9b514e98.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/03.webp",
+        "src": "/images/stock/a0077/03-e828a9c4.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/04.webp",
+        "src": "/images/stock/a0077/04-ee9a07eb.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/05.webp",
+        "src": "/images/stock/a0077/05-d5a04aaa.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/06.webp",
+        "src": "/images/stock/a0077/06-becb9500.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/07.webp",
+        "src": "/images/stock/a0077/07-75fbdebe.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/08.webp",
+        "src": "/images/stock/a0077/08-ff655a6f.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/09.webp",
+        "src": "/images/stock/a0077/09-90bfcaed.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0077/10.webp",
+        "src": "/images/stock/a0077/10-0e373d68.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -9393,70 +9393,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0026/01.webp",
+        "src": "/images/stock/a0026/01-2a31fa2d.webp",
         "alt": "2020 Great Wall Poer – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/02.webp",
+        "src": "/images/stock/a0026/02-e80011af.webp",
         "alt": "2020 Great Wall Poer – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/03.webp",
+        "src": "/images/stock/a0026/03-8c80b930.webp",
         "alt": "2020 Great Wall Poer – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/04.webp",
+        "src": "/images/stock/a0026/04-e7aaf770.webp",
         "alt": "2020 Great Wall Poer – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/05.webp",
+        "src": "/images/stock/a0026/05-5b5b5347.webp",
         "alt": "2020 Great Wall Poer – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/06.webp",
+        "src": "/images/stock/a0026/06-8d86bed0.webp",
         "alt": "2020 Great Wall Poer – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/07.webp",
+        "src": "/images/stock/a0026/07-c570ef26.webp",
         "alt": "2020 Great Wall Poer – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/08.webp",
+        "src": "/images/stock/a0026/08-253825e3.webp",
         "alt": "2020 Great Wall Poer – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/09.webp",
+        "src": "/images/stock/a0026/09-7b513a9d.webp",
         "alt": "2020 Great Wall Poer – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0026/10.webp",
+        "src": "/images/stock/a0026/10-b96ee62a.webp",
         "alt": "2020 Great Wall Poer – 10",
         "width": 1632,
         "height": 1224,
@@ -9505,70 +9505,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a009/01.webp",
+        "src": "/images/stock/a009/01-760a7644.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/02.webp",
+        "src": "/images/stock/a009/02-14f53bcd.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/03.webp",
+        "src": "/images/stock/a009/03-5ee7259c.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/04.webp",
+        "src": "/images/stock/a009/04-458d5097.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/05.webp",
+        "src": "/images/stock/a009/05-173d102f.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/06.webp",
+        "src": "/images/stock/a009/06-89a48b0d.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/07.webp",
+        "src": "/images/stock/a009/07-f4ec83e8.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/08.webp",
+        "src": "/images/stock/a009/08-76b7b3d0.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/09.webp",
+        "src": "/images/stock/a009/09-4d7bec71.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a009/10.webp",
+        "src": "/images/stock/a009/10-659c7054.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -9617,70 +9617,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0021/01.webp",
+        "src": "/images/stock/a0021/01-c4d98242.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/02.webp",
+        "src": "/images/stock/a0021/02-f37ec804.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/03.webp",
+        "src": "/images/stock/a0021/03-de0873ec.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/04.webp",
+        "src": "/images/stock/a0021/04-03d21261.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/05.webp",
+        "src": "/images/stock/a0021/05-82740db0.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/06.webp",
+        "src": "/images/stock/a0021/06-01390f1a.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/07.webp",
+        "src": "/images/stock/a0021/07-744f2026.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/08.webp",
+        "src": "/images/stock/a0021/08-8ec4630b.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/09.webp",
+        "src": "/images/stock/a0021/09-1bdc3bdd.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0021/10.webp",
+        "src": "/images/stock/a0021/10-a5f74d8e.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -9729,70 +9729,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n91/01.webp",
+        "src": "/images/stock/n91/01-368c1ff3.webp",
         "alt": "2023 Volkswagen T-Cross – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/02.webp",
+        "src": "/images/stock/n91/02-01547879.webp",
         "alt": "2023 Volkswagen T-Cross – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/03.webp",
+        "src": "/images/stock/n91/03-95665af8.webp",
         "alt": "2023 Volkswagen T-Cross – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/04.webp",
+        "src": "/images/stock/n91/04-c13041d0.webp",
         "alt": "2023 Volkswagen T-Cross – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/05.webp",
+        "src": "/images/stock/n91/05-38f3d065.webp",
         "alt": "2023 Volkswagen T-Cross – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/06.webp",
+        "src": "/images/stock/n91/06-9b6f1476.webp",
         "alt": "2023 Volkswagen T-Cross – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/07.webp",
+        "src": "/images/stock/n91/07-8983d1d3.webp",
         "alt": "2023 Volkswagen T-Cross – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/08.webp",
+        "src": "/images/stock/n91/08-56af5f62.webp",
         "alt": "2023 Volkswagen T-Cross – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/09.webp",
+        "src": "/images/stock/n91/09-2cab8683.webp",
         "alt": "2023 Volkswagen T-Cross – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n91/10.webp",
+        "src": "/images/stock/n91/10-a51bd977.webp",
         "alt": "2023 Volkswagen T-Cross – 10",
         "width": 1800,
         "height": 1350,
@@ -9841,70 +9841,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n92/01.webp",
+        "src": "/images/stock/n92/01-2d8b6967.webp",
         "alt": "2021 Volkswagen Tacqua – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/02.webp",
+        "src": "/images/stock/n92/02-23416754.webp",
         "alt": "2021 Volkswagen Tacqua – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/03.webp",
+        "src": "/images/stock/n92/03-f6cba1e1.webp",
         "alt": "2021 Volkswagen Tacqua – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/04.webp",
+        "src": "/images/stock/n92/04-105c4f64.webp",
         "alt": "2021 Volkswagen Tacqua – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/05.webp",
+        "src": "/images/stock/n92/05-1a4d6ce9.webp",
         "alt": "2021 Volkswagen Tacqua – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/06.webp",
+        "src": "/images/stock/n92/06-f970a3bd.webp",
         "alt": "2021 Volkswagen Tacqua – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/07.webp",
+        "src": "/images/stock/n92/07-7021a440.webp",
         "alt": "2021 Volkswagen Tacqua – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/08.webp",
+        "src": "/images/stock/n92/08-0098f810.webp",
         "alt": "2021 Volkswagen Tacqua – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/09.webp",
+        "src": "/images/stock/n92/09-307e5856.webp",
         "alt": "2021 Volkswagen Tacqua – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n92/10.webp",
+        "src": "/images/stock/n92/10-1676fb9d.webp",
         "alt": "2021 Volkswagen Tacqua – 10",
         "width": 1632,
         "height": 1224,
@@ -9953,70 +9953,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n93/01.webp",
+        "src": "/images/stock/n93/01-76f2c3a4.webp",
         "alt": "2023 Volkswagen Tacqua – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/02.webp",
+        "src": "/images/stock/n93/02-1387bd3f.webp",
         "alt": "2023 Volkswagen Tacqua – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/03.webp",
+        "src": "/images/stock/n93/03-33da2330.webp",
         "alt": "2023 Volkswagen Tacqua – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/04.webp",
+        "src": "/images/stock/n93/04-e77be2ed.webp",
         "alt": "2023 Volkswagen Tacqua – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/05.webp",
+        "src": "/images/stock/n93/05-b3825d51.webp",
         "alt": "2023 Volkswagen Tacqua – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/06.webp",
+        "src": "/images/stock/n93/06-c22e6c0b.webp",
         "alt": "2023 Volkswagen Tacqua – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/07.webp",
+        "src": "/images/stock/n93/07-167ed7e0.webp",
         "alt": "2023 Volkswagen Tacqua – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/08.webp",
+        "src": "/images/stock/n93/08-34778c6b.webp",
         "alt": "2023 Volkswagen Tacqua – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/09.webp",
+        "src": "/images/stock/n93/09-64d8c5d5.webp",
         "alt": "2023 Volkswagen Tacqua – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n93/10.webp",
+        "src": "/images/stock/n93/10-8b156b7f.webp",
         "alt": "2023 Volkswagen Tacqua – 10",
         "width": 1632,
         "height": 1224,
@@ -10065,70 +10065,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0128/01.webp",
+        "src": "/images/stock/a0128/01-3fdd83d2.webp",
         "alt": "2022 Toyota Frontlander – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/02.webp",
+        "src": "/images/stock/a0128/02-69fe39fd.webp",
         "alt": "2022 Toyota Frontlander – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/03.webp",
+        "src": "/images/stock/a0128/03-99662abf.webp",
         "alt": "2022 Toyota Frontlander – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/04.webp",
+        "src": "/images/stock/a0128/04-f9e7b1eb.webp",
         "alt": "2022 Toyota Frontlander – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/05.webp",
+        "src": "/images/stock/a0128/05-14272b16.webp",
         "alt": "2022 Toyota Frontlander – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/06.webp",
+        "src": "/images/stock/a0128/06-37d8befd.webp",
         "alt": "2022 Toyota Frontlander – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/07.webp",
+        "src": "/images/stock/a0128/07-f5b5ec55.webp",
         "alt": "2022 Toyota Frontlander – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/08.webp",
+        "src": "/images/stock/a0128/08-8befa139.webp",
         "alt": "2022 Toyota Frontlander – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/09.webp",
+        "src": "/images/stock/a0128/09-4042691b.webp",
         "alt": "2022 Toyota Frontlander – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0128/10.webp",
+        "src": "/images/stock/a0128/10-6f26e456.webp",
         "alt": "2022 Toyota Frontlander – 10",
         "width": 1632,
         "height": 1224,
@@ -10177,70 +10177,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0111/01.webp",
+        "src": "/images/stock/a0111/01-d4ab5ed0.webp",
         "alt": "2021 Toyota Corolla – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/02.webp",
+        "src": "/images/stock/a0111/02-d57541a6.webp",
         "alt": "2021 Toyota Corolla – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/03.webp",
+        "src": "/images/stock/a0111/03-10c97f0e.webp",
         "alt": "2021 Toyota Corolla – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/04.webp",
+        "src": "/images/stock/a0111/04-d82fc156.webp",
         "alt": "2021 Toyota Corolla – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/05.webp",
+        "src": "/images/stock/a0111/05-0a898161.webp",
         "alt": "2021 Toyota Corolla – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/06.webp",
+        "src": "/images/stock/a0111/06-2b7d0a63.webp",
         "alt": "2021 Toyota Corolla – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/07.webp",
+        "src": "/images/stock/a0111/07-059172cf.webp",
         "alt": "2021 Toyota Corolla – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/08.webp",
+        "src": "/images/stock/a0111/08-082f3829.webp",
         "alt": "2021 Toyota Corolla – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/09.webp",
+        "src": "/images/stock/a0111/09-2be51c4a.webp",
         "alt": "2021 Toyota Corolla – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0111/10.webp",
+        "src": "/images/stock/a0111/10-8d46b634.webp",
         "alt": "2021 Toyota Corolla – 10",
         "width": 1632,
         "height": 1224,
@@ -10289,70 +10289,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0118/01.webp",
+        "src": "/images/stock/a0118/01-afac8c17.webp",
         "alt": "2021 Changan CS75 Plus – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/02.webp",
+        "src": "/images/stock/a0118/02-44665358.webp",
         "alt": "2021 Changan CS75 Plus – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/03.webp",
+        "src": "/images/stock/a0118/03-db2635c5.webp",
         "alt": "2021 Changan CS75 Plus – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/04.webp",
+        "src": "/images/stock/a0118/04-d65a145e.webp",
         "alt": "2021 Changan CS75 Plus – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/05.webp",
+        "src": "/images/stock/a0118/05-1aab9887.webp",
         "alt": "2021 Changan CS75 Plus – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/06.webp",
+        "src": "/images/stock/a0118/06-bc0ef929.webp",
         "alt": "2021 Changan CS75 Plus – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/07.webp",
+        "src": "/images/stock/a0118/07-40610df1.webp",
         "alt": "2021 Changan CS75 Plus – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/08.webp",
+        "src": "/images/stock/a0118/08-dcef5e10.webp",
         "alt": "2021 Changan CS75 Plus – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/09.webp",
+        "src": "/images/stock/a0118/09-176e1304.webp",
         "alt": "2021 Changan CS75 Plus – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0118/10.webp",
+        "src": "/images/stock/a0118/10-2159a385.webp",
         "alt": "2021 Changan CS75 Plus – 10",
         "width": 1632,
         "height": 1224,
@@ -10401,70 +10401,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0131/01.webp",
+        "src": "/images/stock/a0131/01-6aac0659.webp",
         "alt": "2024 Jetour X90 Plus – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/02.webp",
+        "src": "/images/stock/a0131/02-eb7db749.webp",
         "alt": "2024 Jetour X90 Plus – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/03.webp",
+        "src": "/images/stock/a0131/03-17a2b431.webp",
         "alt": "2024 Jetour X90 Plus – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/04.webp",
+        "src": "/images/stock/a0131/04-6b579c7e.webp",
         "alt": "2024 Jetour X90 Plus – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/05.webp",
+        "src": "/images/stock/a0131/05-3ee4dcb3.webp",
         "alt": "2024 Jetour X90 Plus – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/06.webp",
+        "src": "/images/stock/a0131/06-8876a718.webp",
         "alt": "2024 Jetour X90 Plus – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/07.webp",
+        "src": "/images/stock/a0131/07-20ab49fe.webp",
         "alt": "2024 Jetour X90 Plus – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/08.webp",
+        "src": "/images/stock/a0131/08-fd193d46.webp",
         "alt": "2024 Jetour X90 Plus – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/09.webp",
+        "src": "/images/stock/a0131/09-92b58e9a.webp",
         "alt": "2024 Jetour X90 Plus – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0131/10.webp",
+        "src": "/images/stock/a0131/10-faff55b2.webp",
         "alt": "2024 Jetour X90 Plus – 10",
         "width": 1632,
         "height": 1224,
@@ -10513,70 +10513,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0120/01.webp",
+        "src": "/images/stock/a0120/01-2947461b.webp",
         "alt": "2017 Honda Avancier – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/02.webp",
+        "src": "/images/stock/a0120/02-86a2336f.webp",
         "alt": "2017 Honda Avancier – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/03.webp",
+        "src": "/images/stock/a0120/03-9583e964.webp",
         "alt": "2017 Honda Avancier – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/04.webp",
+        "src": "/images/stock/a0120/04-e7c5ce5b.webp",
         "alt": "2017 Honda Avancier – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/05.webp",
+        "src": "/images/stock/a0120/05-ebe916de.webp",
         "alt": "2017 Honda Avancier – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/06.webp",
+        "src": "/images/stock/a0120/06-ec6e5c54.webp",
         "alt": "2017 Honda Avancier – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/07.webp",
+        "src": "/images/stock/a0120/07-823aa333.webp",
         "alt": "2017 Honda Avancier – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/08.webp",
+        "src": "/images/stock/a0120/08-c07852bc.webp",
         "alt": "2017 Honda Avancier – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/09.webp",
+        "src": "/images/stock/a0120/09-409c20f8.webp",
         "alt": "2017 Honda Avancier – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0120/10.webp",
+        "src": "/images/stock/a0120/10-7f196b66.webp",
         "alt": "2017 Honda Avancier – 10",
         "width": 1800,
         "height": 1350,
@@ -10625,70 +10625,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0187/01.webp",
+        "src": "/images/stock/a0187/01-911012a3.webp",
         "alt": "2012 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/02.webp",
+        "src": "/images/stock/a0187/02-34e01fc1.webp",
         "alt": "2012 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/03.webp",
+        "src": "/images/stock/a0187/03-cd464baf.webp",
         "alt": "2012 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/04.webp",
+        "src": "/images/stock/a0187/04-06c82823.webp",
         "alt": "2012 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/05.webp",
+        "src": "/images/stock/a0187/05-60129f2a.webp",
         "alt": "2012 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/06.webp",
+        "src": "/images/stock/a0187/06-0f5e860f.webp",
         "alt": "2012 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/07.webp",
+        "src": "/images/stock/a0187/07-ac029d1f.webp",
         "alt": "2012 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/08.webp",
+        "src": "/images/stock/a0187/08-31de8880.webp",
         "alt": "2012 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/09.webp",
+        "src": "/images/stock/a0187/09-9d65f1f3.webp",
         "alt": "2012 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0187/10.webp",
+        "src": "/images/stock/a0187/10-e270c543.webp",
         "alt": "2012 Toyota RAV4 – 10",
         "width": 1800,
         "height": 1350,
@@ -10740,56 +10740,56 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0189/01.webp",
+        "src": "/images/stock/a0189/01-d6ab012f.webp",
         "alt": "2019 Hyundai Lafesta – 1",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/02.webp",
+        "src": "/images/stock/a0189/02-ae25a8f8.webp",
         "alt": "2019 Hyundai Lafesta – 2",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/03.webp",
+        "src": "/images/stock/a0189/03-12b0ee01.webp",
         "alt": "2019 Hyundai Lafesta – 3",
         "width": 1707,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/04.webp",
+        "src": "/images/stock/a0189/04-59a61b05.webp",
         "alt": "2019 Hyundai Lafesta – 4",
         "width": 1707,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/05.webp",
+        "src": "/images/stock/a0189/05-6d617036.webp",
         "alt": "2019 Hyundai Lafesta – 5",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/06.webp",
+        "src": "/images/stock/a0189/06-6d775272.webp",
         "alt": "2019 Hyundai Lafesta – 6",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/07.webp",
+        "src": "/images/stock/a0189/07-117f724e.webp",
         "alt": "2019 Hyundai Lafesta – 7",
         "width": 1702,
         "height": 1276,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0189/08.webp",
+        "src": "/images/stock/a0189/08-eb3a4d8f.webp",
         "alt": "2019 Hyundai Lafesta – 8",
         "width": 1702,
         "height": 1276,
@@ -10841,70 +10841,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0109/01.webp",
+        "src": "/images/stock/a0109/01-527638b4.webp",
         "alt": "2019 Kia Sportage – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/02.webp",
+        "src": "/images/stock/a0109/02-d41b18a8.webp",
         "alt": "2019 Kia Sportage – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/03.webp",
+        "src": "/images/stock/a0109/03-8dae31dd.webp",
         "alt": "2019 Kia Sportage – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/04.webp",
+        "src": "/images/stock/a0109/04-034ccd68.webp",
         "alt": "2019 Kia Sportage – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/05.webp",
+        "src": "/images/stock/a0109/05-b6499a12.webp",
         "alt": "2019 Kia Sportage – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/06.webp",
+        "src": "/images/stock/a0109/06-a2b02adc.webp",
         "alt": "2019 Kia Sportage – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/07.webp",
+        "src": "/images/stock/a0109/07-0af056fc.webp",
         "alt": "2019 Kia Sportage – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/08.webp",
+        "src": "/images/stock/a0109/08-22585e9a.webp",
         "alt": "2019 Kia Sportage – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/09.webp",
+        "src": "/images/stock/a0109/09-669401a0.webp",
         "alt": "2019 Kia Sportage – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0109/10.webp",
+        "src": "/images/stock/a0109/10-2a1e9573.webp",
         "alt": "2019 Kia Sportage – 10",
         "width": 1800,
         "height": 1350,
@@ -10956,70 +10956,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0175/01.webp",
+        "src": "/images/stock/a0175/01-63e2536f.webp",
         "alt": "2021 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/02.webp",
+        "src": "/images/stock/a0175/02-7c066315.webp",
         "alt": "2021 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/03.webp",
+        "src": "/images/stock/a0175/03-45a1c414.webp",
         "alt": "2021 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/04.webp",
+        "src": "/images/stock/a0175/04-cb6c7427.webp",
         "alt": "2021 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/05.webp",
+        "src": "/images/stock/a0175/05-a00776e0.webp",
         "alt": "2021 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/06.webp",
+        "src": "/images/stock/a0175/06-b0018146.webp",
         "alt": "2021 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/07.webp",
+        "src": "/images/stock/a0175/07-f1487212.webp",
         "alt": "2021 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/08.webp",
+        "src": "/images/stock/a0175/08-93024af4.webp",
         "alt": "2021 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/09.webp",
+        "src": "/images/stock/a0175/09-738057b7.webp",
         "alt": "2021 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0175/10.webp",
+        "src": "/images/stock/a0175/10-14e0da79.webp",
         "alt": "2021 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -11071,63 +11071,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0138/01.webp",
+        "src": "/images/stock/a0138/01-4c90887c.webp",
         "alt": "2020 Leapmotor T03 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/02.webp",
+        "src": "/images/stock/a0138/02-c892f706.webp",
         "alt": "2020 Leapmotor T03 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/03.webp",
+        "src": "/images/stock/a0138/03-e62a7449.webp",
         "alt": "2020 Leapmotor T03 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/04.webp",
+        "src": "/images/stock/a0138/04-7af16b49.webp",
         "alt": "2020 Leapmotor T03 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/05.webp",
+        "src": "/images/stock/a0138/05-27002651.webp",
         "alt": "2020 Leapmotor T03 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/06.webp",
+        "src": "/images/stock/a0138/06-be8141a3.webp",
         "alt": "2020 Leapmotor T03 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/07.webp",
+        "src": "/images/stock/a0138/07-b7f067ba.webp",
         "alt": "2020 Leapmotor T03 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/08.webp",
+        "src": "/images/stock/a0138/08-99d1efc6.webp",
         "alt": "2020 Leapmotor T03 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0138/09.webp",
+        "src": "/images/stock/a0138/09-2a5ae166.webp",
         "alt": "2020 Leapmotor T03 – 9",
         "width": 1800,
         "height": 1350,
@@ -11179,70 +11179,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0133/01.webp",
+        "src": "/images/stock/a0133/01-10210b12.webp",
         "alt": "2013 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/02.webp",
+        "src": "/images/stock/a0133/02-37536c8c.webp",
         "alt": "2013 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/03.webp",
+        "src": "/images/stock/a0133/03-9a6f4cd0.webp",
         "alt": "2013 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/04.webp",
+        "src": "/images/stock/a0133/04-50afb01d.webp",
         "alt": "2013 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/05.webp",
+        "src": "/images/stock/a0133/05-3685fa20.webp",
         "alt": "2013 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/06.webp",
+        "src": "/images/stock/a0133/06-f1b47747.webp",
         "alt": "2013 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/07.webp",
+        "src": "/images/stock/a0133/07-e87bcdc7.webp",
         "alt": "2013 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/08.webp",
+        "src": "/images/stock/a0133/08-2e7f7a56.webp",
         "alt": "2013 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/09.webp",
+        "src": "/images/stock/a0133/09-e6eb2b95.webp",
         "alt": "2013 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0133/10.webp",
+        "src": "/images/stock/a0133/10-b8056c52.webp",
         "alt": "2013 Toyota RAV4 – 10",
         "width": 810,
         "height": 1800,
@@ -11294,70 +11294,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0135/01.webp",
+        "src": "/images/stock/a0135/01-89b77074.webp",
         "alt": "2017 Zotye SR9 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/02.webp",
+        "src": "/images/stock/a0135/02-89259eef.webp",
         "alt": "2017 Zotye SR9 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/03.webp",
+        "src": "/images/stock/a0135/03-94a559a6.webp",
         "alt": "2017 Zotye SR9 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/04.webp",
+        "src": "/images/stock/a0135/04-8b73dccd.webp",
         "alt": "2017 Zotye SR9 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/05.webp",
+        "src": "/images/stock/a0135/05-f390dd58.webp",
         "alt": "2017 Zotye SR9 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/06.webp",
+        "src": "/images/stock/a0135/06-cae5a8d5.webp",
         "alt": "2017 Zotye SR9 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/07.webp",
+        "src": "/images/stock/a0135/07-047b9497.webp",
         "alt": "2017 Zotye SR9 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/08.webp",
+        "src": "/images/stock/a0135/08-3e2f8861.webp",
         "alt": "2017 Zotye SR9 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/09.webp",
+        "src": "/images/stock/a0135/09-d940937d.webp",
         "alt": "2017 Zotye SR9 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0135/10.webp",
+        "src": "/images/stock/a0135/10-5d988458.webp",
         "alt": "2017 Zotye SR9 – 10",
         "width": 1800,
         "height": 1350,
@@ -11409,70 +11409,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0106/01.webp",
+        "src": "/images/stock/a0106/01-5c3ed89a.webp",
         "alt": "2018 Mitsubishi Outlander – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/02.webp",
+        "src": "/images/stock/a0106/02-9a9ea270.webp",
         "alt": "2018 Mitsubishi Outlander – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/03.webp",
+        "src": "/images/stock/a0106/03-000b0fb4.webp",
         "alt": "2018 Mitsubishi Outlander – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/04.webp",
+        "src": "/images/stock/a0106/04-41d41fa5.webp",
         "alt": "2018 Mitsubishi Outlander – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/05.webp",
+        "src": "/images/stock/a0106/05-7b11fafe.webp",
         "alt": "2018 Mitsubishi Outlander – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/06.webp",
+        "src": "/images/stock/a0106/06-247bf590.webp",
         "alt": "2018 Mitsubishi Outlander – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/07.webp",
+        "src": "/images/stock/a0106/07-5f845046.webp",
         "alt": "2018 Mitsubishi Outlander – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/08.webp",
+        "src": "/images/stock/a0106/08-58a35c1c.webp",
         "alt": "2018 Mitsubishi Outlander – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/09.webp",
+        "src": "/images/stock/a0106/09-c62f4dcd.webp",
         "alt": "2018 Mitsubishi Outlander – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0106/10.webp",
+        "src": "/images/stock/a0106/10-f615bd9e.webp",
         "alt": "2018 Mitsubishi Outlander – 10",
         "width": 1632,
         "height": 1224,
@@ -11524,70 +11524,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0114/01.webp",
+        "src": "/images/stock/a0114/01-0b1951a7.webp",
         "alt": "2018 Zotye T600 – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/02.webp",
+        "src": "/images/stock/a0114/02-0874c69b.webp",
         "alt": "2018 Zotye T600 – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/03.webp",
+        "src": "/images/stock/a0114/03-f65c73a5.webp",
         "alt": "2018 Zotye T600 – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/04.webp",
+        "src": "/images/stock/a0114/04-5fe85ccb.webp",
         "alt": "2018 Zotye T600 – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/05.webp",
+        "src": "/images/stock/a0114/05-654dab3e.webp",
         "alt": "2018 Zotye T600 – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/06.webp",
+        "src": "/images/stock/a0114/06-293a2510.webp",
         "alt": "2018 Zotye T600 – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/07.webp",
+        "src": "/images/stock/a0114/07-9760aad3.webp",
         "alt": "2018 Zotye T600 – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/08.webp",
+        "src": "/images/stock/a0114/08-30e56ffb.webp",
         "alt": "2018 Zotye T600 – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/09.webp",
+        "src": "/images/stock/a0114/09-1140b71f.webp",
         "alt": "2018 Zotye T600 – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0114/10.webp",
+        "src": "/images/stock/a0114/10-f60582f9.webp",
         "alt": "2018 Zotye T600 – 10",
         "width": 1632,
         "height": 1224,
@@ -11639,70 +11639,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0110/01.webp",
+        "src": "/images/stock/a0110/01-1ba64fe5.webp",
         "alt": "2021 Jetour X70 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/02.webp",
+        "src": "/images/stock/a0110/02-00fc4d94.webp",
         "alt": "2021 Jetour X70 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/03.webp",
+        "src": "/images/stock/a0110/03-108a1585.webp",
         "alt": "2021 Jetour X70 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/04.webp",
+        "src": "/images/stock/a0110/04-2312bbb9.webp",
         "alt": "2021 Jetour X70 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/05.webp",
+        "src": "/images/stock/a0110/05-35603bfd.webp",
         "alt": "2021 Jetour X70 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/06.webp",
+        "src": "/images/stock/a0110/06-ba1e1c0c.webp",
         "alt": "2021 Jetour X70 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/07.webp",
+        "src": "/images/stock/a0110/07-b66560d6.webp",
         "alt": "2021 Jetour X70 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/08.webp",
+        "src": "/images/stock/a0110/08-6acdaf75.webp",
         "alt": "2021 Jetour X70 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/09.webp",
+        "src": "/images/stock/a0110/09-cb970140.webp",
         "alt": "2021 Jetour X70 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0110/10.webp",
+        "src": "/images/stock/a0110/10-bc5362e5.webp",
         "alt": "2021 Jetour X70 – 10",
         "width": 1800,
         "height": 1350,
@@ -11754,70 +11754,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0130/01.webp",
+        "src": "/images/stock/a0130/01-12e95841.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/02.webp",
+        "src": "/images/stock/a0130/02-ea5edba2.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/03.webp",
+        "src": "/images/stock/a0130/03-11b84f9e.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/04.webp",
+        "src": "/images/stock/a0130/04-5a105a2c.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/05.webp",
+        "src": "/images/stock/a0130/05-bf393037.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/06.webp",
+        "src": "/images/stock/a0130/06-3dfc78ca.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/07.webp",
+        "src": "/images/stock/a0130/07-db925218.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/08.webp",
+        "src": "/images/stock/a0130/08-8af30d96.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/09.webp",
+        "src": "/images/stock/a0130/09-5bb2fa67.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0130/10.webp",
+        "src": "/images/stock/a0130/10-b2e57e0a.webp",
         "alt": "2016 Landwind X7 – 10",
         "width": 1800,
         "height": 1350,
@@ -11869,70 +11869,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0129/01.webp",
+        "src": "/images/stock/a0129/01-93ec1e53.webp",
         "alt": "2018 Chevrolet Equinox – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/02.webp",
+        "src": "/images/stock/a0129/02-d5510d3d.webp",
         "alt": "2018 Chevrolet Equinox – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/03.webp",
+        "src": "/images/stock/a0129/03-8b6cfb56.webp",
         "alt": "2018 Chevrolet Equinox – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/04.webp",
+        "src": "/images/stock/a0129/04-40fbcbbc.webp",
         "alt": "2018 Chevrolet Equinox – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/05.webp",
+        "src": "/images/stock/a0129/05-76293e43.webp",
         "alt": "2018 Chevrolet Equinox – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/06.webp",
+        "src": "/images/stock/a0129/06-3fd1f280.webp",
         "alt": "2018 Chevrolet Equinox – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/07.webp",
+        "src": "/images/stock/a0129/07-91ea357f.webp",
         "alt": "2018 Chevrolet Equinox – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/08.webp",
+        "src": "/images/stock/a0129/08-48ce7257.webp",
         "alt": "2018 Chevrolet Equinox – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/09.webp",
+        "src": "/images/stock/a0129/09-1fd4005b.webp",
         "alt": "2018 Chevrolet Equinox – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0129/10.webp",
+        "src": "/images/stock/a0129/10-60aefcd4.webp",
         "alt": "2018 Chevrolet Equinox – 10",
         "width": 1632,
         "height": 1224,
@@ -11984,63 +11984,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0156/01.webp",
+        "src": "/images/stock/a0156/01-00af5ec2.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/02.webp",
+        "src": "/images/stock/a0156/02-58bb9896.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/03.webp",
+        "src": "/images/stock/a0156/03-f4c126ca.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/04.webp",
+        "src": "/images/stock/a0156/04-b06582b3.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/05.webp",
+        "src": "/images/stock/a0156/05-383306d8.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/06.webp",
+        "src": "/images/stock/a0156/06-a9ec2837.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/07.webp",
+        "src": "/images/stock/a0156/07-0d4f2d3a.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/08.webp",
+        "src": "/images/stock/a0156/08-67882b84.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0156/09.webp",
+        "src": "/images/stock/a0156/09-9436cc1b.webp",
         "alt": "2022 Chery Tiggo 8 Plus – 9",
         "width": 1632,
         "height": 1224,
@@ -12092,63 +12092,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0068/01.webp",
+        "src": "/images/stock/a0068/01-e7f54ed2.webp",
         "alt": "2019 Great Wall Poer – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/02.webp",
+        "src": "/images/stock/a0068/02-b8fc6869.webp",
         "alt": "2019 Great Wall Poer – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/03.webp",
+        "src": "/images/stock/a0068/03-257d0d79.webp",
         "alt": "2019 Great Wall Poer – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/04.webp",
+        "src": "/images/stock/a0068/04-100b0d5f.webp",
         "alt": "2019 Great Wall Poer – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/05.webp",
+        "src": "/images/stock/a0068/05-28f46d4c.webp",
         "alt": "2019 Great Wall Poer – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/06.webp",
+        "src": "/images/stock/a0068/06-76da726a.webp",
         "alt": "2019 Great Wall Poer – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/07.webp",
+        "src": "/images/stock/a0068/07-21d2bab8.webp",
         "alt": "2019 Great Wall Poer – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/08.webp",
+        "src": "/images/stock/a0068/08-5d4ddac4.webp",
         "alt": "2019 Great Wall Poer – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0068/09.webp",
+        "src": "/images/stock/a0068/09-be880fe7.webp",
         "alt": "2019 Great Wall Poer – 9",
         "width": 1800,
         "height": 1350,
@@ -12200,70 +12200,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0049/01.webp",
+        "src": "/images/stock/a0049/01-0a57c18a.webp",
         "alt": "2023 Jetour X70 Plus – 1",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/02.webp",
+        "src": "/images/stock/a0049/02-d292fc2d.webp",
         "alt": "2023 Jetour X70 Plus – 2",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/03.webp",
+        "src": "/images/stock/a0049/03-dac39e53.webp",
         "alt": "2023 Jetour X70 Plus – 3",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/04.webp",
+        "src": "/images/stock/a0049/04-877c0221.webp",
         "alt": "2023 Jetour X70 Plus – 4",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/05.webp",
+        "src": "/images/stock/a0049/05-9e08cd22.webp",
         "alt": "2023 Jetour X70 Plus – 5",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/06.webp",
+        "src": "/images/stock/a0049/06-e1084bc9.webp",
         "alt": "2023 Jetour X70 Plus – 6",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/07.webp",
+        "src": "/images/stock/a0049/07-bd938e13.webp",
         "alt": "2023 Jetour X70 Plus – 7",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/08.webp",
+        "src": "/images/stock/a0049/08-60da437d.webp",
         "alt": "2023 Jetour X70 Plus – 8",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/09.webp",
+        "src": "/images/stock/a0049/09-f7ce6201.webp",
         "alt": "2023 Jetour X70 Plus – 9",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0049/10.webp",
+        "src": "/images/stock/a0049/10-40323ef0.webp",
         "alt": "2023 Jetour X70 Plus – 10",
         "width": 1280,
         "height": 960,
@@ -12315,70 +12315,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0020/01.webp",
+        "src": "/images/stock/a0020/01-b7972afd.webp",
         "alt": "2021 Jetour X70 Plus – 1",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/02.webp",
+        "src": "/images/stock/a0020/02-a44c1390.webp",
         "alt": "2021 Jetour X70 Plus – 2",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/03.webp",
+        "src": "/images/stock/a0020/03-102c3223.webp",
         "alt": "2021 Jetour X70 Plus – 3",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/04.webp",
+        "src": "/images/stock/a0020/04-c55d4eb1.webp",
         "alt": "2021 Jetour X70 Plus – 4",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/05.webp",
+        "src": "/images/stock/a0020/05-e7bed804.webp",
         "alt": "2021 Jetour X70 Plus – 5",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/06.webp",
+        "src": "/images/stock/a0020/06-8ac160cf.webp",
         "alt": "2021 Jetour X70 Plus – 6",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/07.webp",
+        "src": "/images/stock/a0020/07-17f68eed.webp",
         "alt": "2021 Jetour X70 Plus – 7",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/08.webp",
+        "src": "/images/stock/a0020/08-257e407b.webp",
         "alt": "2021 Jetour X70 Plus – 8",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/09.webp",
+        "src": "/images/stock/a0020/09-4df6f883.webp",
         "alt": "2021 Jetour X70 Plus – 9",
         "width": 1632,
         "height": 1224,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0020/10.webp",
+        "src": "/images/stock/a0020/10-fb7ba5cd.webp",
         "alt": "2021 Jetour X70 Plus – 10",
         "width": 1632,
         "height": 1224,
@@ -12430,42 +12430,42 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0046/01.webp",
+        "src": "/images/stock/a0046/01-98c575f6.webp",
         "alt": "2022 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0046/02.webp",
+        "src": "/images/stock/a0046/02-39bff5ab.webp",
         "alt": "2022 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0046/03.webp",
+        "src": "/images/stock/a0046/03-06ad40b5.webp",
         "alt": "2022 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0046/04.webp",
+        "src": "/images/stock/a0046/04-1f1b9f63.webp",
         "alt": "2022 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0046/05.webp",
+        "src": "/images/stock/a0046/05-1ccd040e.webp",
         "alt": "2022 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0046/06.webp",
+        "src": "/images/stock/a0046/06-ad11738c.webp",
         "alt": "2022 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
@@ -12517,70 +12517,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0040/01.webp",
+        "src": "/images/stock/a0040/01-ca74cfd9.webp",
         "alt": "2016 Landwind X5 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/02.webp",
+        "src": "/images/stock/a0040/02-d0b05655.webp",
         "alt": "2016 Landwind X5 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/03.webp",
+        "src": "/images/stock/a0040/03-241c62ec.webp",
         "alt": "2016 Landwind X5 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/04.webp",
+        "src": "/images/stock/a0040/04-340ebb79.webp",
         "alt": "2016 Landwind X5 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/05.webp",
+        "src": "/images/stock/a0040/05-c8e3805e.webp",
         "alt": "2016 Landwind X5 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/06.webp",
+        "src": "/images/stock/a0040/06-d7168418.webp",
         "alt": "2016 Landwind X5 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/07.webp",
+        "src": "/images/stock/a0040/07-fd17b35a.webp",
         "alt": "2016 Landwind X5 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/08.webp",
+        "src": "/images/stock/a0040/08-8f0603a5.webp",
         "alt": "2016 Landwind X5 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/09.webp",
+        "src": "/images/stock/a0040/09-e450d7a0.webp",
         "alt": "2016 Landwind X5 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0040/10.webp",
+        "src": "/images/stock/a0040/10-dd7db2b7.webp",
         "alt": "2016 Landwind X5 – 10",
         "width": 1800,
         "height": 1350,
@@ -12632,63 +12632,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0017/01.webp",
+        "src": "/images/stock/a0017/01-50bd8726.webp",
         "alt": "2021 Geely Vision X3 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/02.webp",
+        "src": "/images/stock/a0017/02-684fac47.webp",
         "alt": "2021 Geely Vision X3 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/03.webp",
+        "src": "/images/stock/a0017/03-c1520603.webp",
         "alt": "2021 Geely Vision X3 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/04.webp",
+        "src": "/images/stock/a0017/04-434d9bcb.webp",
         "alt": "2021 Geely Vision X3 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/05.webp",
+        "src": "/images/stock/a0017/05-9693f5a3.webp",
         "alt": "2021 Geely Vision X3 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/06.webp",
+        "src": "/images/stock/a0017/06-507090cf.webp",
         "alt": "2021 Geely Vision X3 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/07.webp",
+        "src": "/images/stock/a0017/07-66a28734.webp",
         "alt": "2021 Geely Vision X3 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/08.webp",
+        "src": "/images/stock/a0017/08-09c54c8a.webp",
         "alt": "2021 Geely Vision X3 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0017/09.webp",
+        "src": "/images/stock/a0017/09-6fd16fc5.webp",
         "alt": "2021 Geely Vision X3 – 9",
         "width": 1800,
         "height": 1350,
@@ -12740,63 +12740,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0037/01.webp",
+        "src": "/images/stock/a0037/01-a7ca5b9e.webp",
         "alt": "2023 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/02.webp",
+        "src": "/images/stock/a0037/02-6636801c.webp",
         "alt": "2023 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/03.webp",
+        "src": "/images/stock/a0037/03-6032e147.webp",
         "alt": "2023 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/04.webp",
+        "src": "/images/stock/a0037/04-ccbba28a.webp",
         "alt": "2023 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/05.webp",
+        "src": "/images/stock/a0037/05-1a7628a4.webp",
         "alt": "2023 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/06.webp",
+        "src": "/images/stock/a0037/06-8e7704fe.webp",
         "alt": "2023 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/07.webp",
+        "src": "/images/stock/a0037/07-ed62bbdb.webp",
         "alt": "2023 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/08.webp",
+        "src": "/images/stock/a0037/08-fcbe449b.webp",
         "alt": "2023 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0037/09.webp",
+        "src": "/images/stock/a0037/09-a6900cfb.webp",
         "alt": "2023 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
@@ -12848,70 +12848,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0055/01.webp",
+        "src": "/images/stock/a0055/01-b9e58cc2.webp",
         "alt": "2018 Kia K3 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/02.webp",
+        "src": "/images/stock/a0055/02-ca4ac0e9.webp",
         "alt": "2018 Kia K3 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/03.webp",
+        "src": "/images/stock/a0055/03-ec82ed24.webp",
         "alt": "2018 Kia K3 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/04.webp",
+        "src": "/images/stock/a0055/04-601cd50c.webp",
         "alt": "2018 Kia K3 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/05.webp",
+        "src": "/images/stock/a0055/05-a7cba5a5.webp",
         "alt": "2018 Kia K3 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/06.webp",
+        "src": "/images/stock/a0055/06-b8830d5f.webp",
         "alt": "2018 Kia K3 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/07.webp",
+        "src": "/images/stock/a0055/07-bd33e7b1.webp",
         "alt": "2018 Kia K3 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/08.webp",
+        "src": "/images/stock/a0055/08-c2e6f28e.webp",
         "alt": "2018 Kia K3 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/09.webp",
+        "src": "/images/stock/a0055/09-3afeb06f.webp",
         "alt": "2018 Kia K3 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0055/10.webp",
+        "src": "/images/stock/a0055/10-6e1f4add.webp",
         "alt": "2018 Kia K3 – 10",
         "width": 1800,
         "height": 1350,
@@ -12963,70 +12963,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0092/01.webp",
+        "src": "/images/stock/a0092/01-54e4485f.webp",
         "alt": "2022 Nissan Teana – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/02.webp",
+        "src": "/images/stock/a0092/02-8595b70a.webp",
         "alt": "2022 Nissan Teana – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/03.webp",
+        "src": "/images/stock/a0092/03-aceb88df.webp",
         "alt": "2022 Nissan Teana – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/04.webp",
+        "src": "/images/stock/a0092/04-3e25f632.webp",
         "alt": "2022 Nissan Teana – 4",
         "width": 1707,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/05.webp",
+        "src": "/images/stock/a0092/05-955e2670.webp",
         "alt": "2022 Nissan Teana – 5",
         "width": 1707,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/06.webp",
+        "src": "/images/stock/a0092/06-10584146.webp",
         "alt": "2022 Nissan Teana – 6",
         "width": 1707,
         "height": 1280,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/07.webp",
+        "src": "/images/stock/a0092/07-9c2b629c.webp",
         "alt": "2022 Nissan Teana – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/08.webp",
+        "src": "/images/stock/a0092/08-911dc5e4.webp",
         "alt": "2022 Nissan Teana – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/09.webp",
+        "src": "/images/stock/a0092/09-beb8f262.webp",
         "alt": "2022 Nissan Teana – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0092/10.webp",
+        "src": "/images/stock/a0092/10-bbc3d394.webp",
         "alt": "2022 Nissan Teana – 10",
         "width": 1707,
         "height": 1280,
@@ -13078,70 +13078,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0052/01.webp",
+        "src": "/images/stock/a0052/01-be0acd1c.webp",
         "alt": "2022 Jetour X70 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/02.webp",
+        "src": "/images/stock/a0052/02-ce6b50d5.webp",
         "alt": "2022 Jetour X70 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/03.webp",
+        "src": "/images/stock/a0052/03-7a20a6cd.webp",
         "alt": "2022 Jetour X70 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/04.webp",
+        "src": "/images/stock/a0052/04-8e827e61.webp",
         "alt": "2022 Jetour X70 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/05.webp",
+        "src": "/images/stock/a0052/05-291423be.webp",
         "alt": "2022 Jetour X70 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/06.webp",
+        "src": "/images/stock/a0052/06-e996a68a.webp",
         "alt": "2022 Jetour X70 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/07.webp",
+        "src": "/images/stock/a0052/07-abe303f3.webp",
         "alt": "2022 Jetour X70 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/08.webp",
+        "src": "/images/stock/a0052/08-218510f3.webp",
         "alt": "2022 Jetour X70 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/09.webp",
+        "src": "/images/stock/a0052/09-d7e07fde.webp",
         "alt": "2022 Jetour X70 Plus – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0052/10.webp",
+        "src": "/images/stock/a0052/10-397edbda.webp",
         "alt": "2022 Jetour X70 Plus – 10",
         "width": 1800,
         "height": 1350,
@@ -13193,63 +13193,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0050/01.webp",
+        "src": "/images/stock/a0050/01-2d61c271.webp",
         "alt": "2023 BYD Qin Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/02.webp",
+        "src": "/images/stock/a0050/02-8fe5ee95.webp",
         "alt": "2023 BYD Qin Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/03.webp",
+        "src": "/images/stock/a0050/03-f7a92136.webp",
         "alt": "2023 BYD Qin Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/04.webp",
+        "src": "/images/stock/a0050/04-64c09621.webp",
         "alt": "2023 BYD Qin Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/05.webp",
+        "src": "/images/stock/a0050/05-d04565a8.webp",
         "alt": "2023 BYD Qin Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/06.webp",
+        "src": "/images/stock/a0050/06-69ccd105.webp",
         "alt": "2023 BYD Qin Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/07.webp",
+        "src": "/images/stock/a0050/07-d73bee82.webp",
         "alt": "2023 BYD Qin Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/08.webp",
+        "src": "/images/stock/a0050/08-6fa89522.webp",
         "alt": "2023 BYD Qin Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0050/09.webp",
+        "src": "/images/stock/a0050/09-db2307e5.webp",
         "alt": "2023 BYD Qin Plus – 9",
         "width": 1800,
         "height": 1350,
@@ -13301,63 +13301,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0075/01.webp",
+        "src": "/images/stock/a0075/01-bd60705c.webp",
         "alt": "2023 BYD Qin Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/02.webp",
+        "src": "/images/stock/a0075/02-1db65f61.webp",
         "alt": "2023 BYD Qin Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/03.webp",
+        "src": "/images/stock/a0075/03-8b08666a.webp",
         "alt": "2023 BYD Qin Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/04.webp",
+        "src": "/images/stock/a0075/04-74b8235d.webp",
         "alt": "2023 BYD Qin Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/05.webp",
+        "src": "/images/stock/a0075/05-698cb755.webp",
         "alt": "2023 BYD Qin Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/06.webp",
+        "src": "/images/stock/a0075/06-c8dfc605.webp",
         "alt": "2023 BYD Qin Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/07.webp",
+        "src": "/images/stock/a0075/07-7a3aae49.webp",
         "alt": "2023 BYD Qin Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/08.webp",
+        "src": "/images/stock/a0075/08-5fb40280.webp",
         "alt": "2023 BYD Qin Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0075/09.webp",
+        "src": "/images/stock/a0075/09-c1e6dc6d.webp",
         "alt": "2023 BYD Qin Plus – 9",
         "width": 1800,
         "height": 1350,
@@ -13409,70 +13409,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0062/01.webp",
+        "src": "/images/stock/a0062/01-3f131f22.webp",
         "alt": "2023 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/02.webp",
+        "src": "/images/stock/a0062/02-86361784.webp",
         "alt": "2023 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/03.webp",
+        "src": "/images/stock/a0062/03-1dff3eac.webp",
         "alt": "2023 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/04.webp",
+        "src": "/images/stock/a0062/04-0b377431.webp",
         "alt": "2023 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/05.webp",
+        "src": "/images/stock/a0062/05-052a9bb3.webp",
         "alt": "2023 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/06.webp",
+        "src": "/images/stock/a0062/06-01d01971.webp",
         "alt": "2023 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/07.webp",
+        "src": "/images/stock/a0062/07-baa8415e.webp",
         "alt": "2023 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/08.webp",
+        "src": "/images/stock/a0062/08-1031829c.webp",
         "alt": "2023 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/09.webp",
+        "src": "/images/stock/a0062/09-6f23c7b1.webp",
         "alt": "2023 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0062/10.webp",
+        "src": "/images/stock/a0062/10-0d1d2717.webp",
         "alt": "2023 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -13524,70 +13524,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0014/01.webp",
+        "src": "/images/stock/a0014/01-38cd0833.webp",
         "alt": "2013 Toyota Camry – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/02.webp",
+        "src": "/images/stock/a0014/02-a97e8eb7.webp",
         "alt": "2013 Toyota Camry – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/03.webp",
+        "src": "/images/stock/a0014/03-c7e18fd8.webp",
         "alt": "2013 Toyota Camry – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/04.webp",
+        "src": "/images/stock/a0014/04-7eb91640.webp",
         "alt": "2013 Toyota Camry – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/05.webp",
+        "src": "/images/stock/a0014/05-e81cbb15.webp",
         "alt": "2013 Toyota Camry – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/06.webp",
+        "src": "/images/stock/a0014/06-aa9149ab.webp",
         "alt": "2013 Toyota Camry – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/07.webp",
+        "src": "/images/stock/a0014/07-d95a7133.webp",
         "alt": "2013 Toyota Camry – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/08.webp",
+        "src": "/images/stock/a0014/08-b88db1c7.webp",
         "alt": "2013 Toyota Camry – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/09.webp",
+        "src": "/images/stock/a0014/09-83c83d38.webp",
         "alt": "2013 Toyota Camry – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0014/10.webp",
+        "src": "/images/stock/a0014/10-035c4e57.webp",
         "alt": "2013 Toyota Camry – 10",
         "width": 1800,
         "height": 1350,
@@ -13639,70 +13639,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0016/01.webp",
+        "src": "/images/stock/a0016/01-b3e0ced8.webp",
         "alt": "2019 Haval H6 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/02.webp",
+        "src": "/images/stock/a0016/02-eb017fd5.webp",
         "alt": "2019 Haval H6 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/03.webp",
+        "src": "/images/stock/a0016/03-f4720829.webp",
         "alt": "2019 Haval H6 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/04.webp",
+        "src": "/images/stock/a0016/04-aa302128.webp",
         "alt": "2019 Haval H6 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/05.webp",
+        "src": "/images/stock/a0016/05-e4fc47fc.webp",
         "alt": "2019 Haval H6 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/06.webp",
+        "src": "/images/stock/a0016/06-9279a3bc.webp",
         "alt": "2019 Haval H6 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/07.webp",
+        "src": "/images/stock/a0016/07-cdf1478b.webp",
         "alt": "2019 Haval H6 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/08.webp",
+        "src": "/images/stock/a0016/08-3ebfafb4.webp",
         "alt": "2019 Haval H6 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/09.webp",
+        "src": "/images/stock/a0016/09-899a5630.webp",
         "alt": "2019 Haval H6 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0016/10.webp",
+        "src": "/images/stock/a0016/10-f52ff60c.webp",
         "alt": "2019 Haval H6 – 10",
         "width": 1800,
         "height": 1350,
@@ -13754,63 +13754,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0057/01.webp",
+        "src": "/images/stock/a0057/01-6d148b84.webp",
         "alt": "2022 GAC Aion Y – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/02.webp",
+        "src": "/images/stock/a0057/02-8b0b11ec.webp",
         "alt": "2022 GAC Aion Y – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/03.webp",
+        "src": "/images/stock/a0057/03-c19eb3a5.webp",
         "alt": "2022 GAC Aion Y – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/04.webp",
+        "src": "/images/stock/a0057/04-1db199fe.webp",
         "alt": "2022 GAC Aion Y – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/05.webp",
+        "src": "/images/stock/a0057/05-7ee18407.webp",
         "alt": "2022 GAC Aion Y – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/06.webp",
+        "src": "/images/stock/a0057/06-8d888cc7.webp",
         "alt": "2022 GAC Aion Y – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/07.webp",
+        "src": "/images/stock/a0057/07-0ee903af.webp",
         "alt": "2022 GAC Aion Y – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/08.webp",
+        "src": "/images/stock/a0057/08-1ceee9bd.webp",
         "alt": "2022 GAC Aion Y – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0057/09.webp",
+        "src": "/images/stock/a0057/09-5eca54a0.webp",
         "alt": "2022 GAC Aion Y – 9",
         "width": 1800,
         "height": 1350,
@@ -13862,63 +13862,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0036/01.webp",
+        "src": "/images/stock/a0036/01-9c44f5b8.webp",
         "alt": "2022 GAC Aion Y – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/02.webp",
+        "src": "/images/stock/a0036/02-ab7855bc.webp",
         "alt": "2022 GAC Aion Y – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/03.webp",
+        "src": "/images/stock/a0036/03-659c7a5a.webp",
         "alt": "2022 GAC Aion Y – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/04.webp",
+        "src": "/images/stock/a0036/04-691eb419.webp",
         "alt": "2022 GAC Aion Y – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/05.webp",
+        "src": "/images/stock/a0036/05-243ada98.webp",
         "alt": "2022 GAC Aion Y – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/06.webp",
+        "src": "/images/stock/a0036/06-273b645f.webp",
         "alt": "2022 GAC Aion Y – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/07.webp",
+        "src": "/images/stock/a0036/07-aab21168.webp",
         "alt": "2022 GAC Aion Y – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/08.webp",
+        "src": "/images/stock/a0036/08-2f1987af.webp",
         "alt": "2022 GAC Aion Y – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0036/09.webp",
+        "src": "/images/stock/a0036/09-7ee43b38.webp",
         "alt": "2022 GAC Aion Y – 9",
         "width": 1800,
         "height": 1350,
@@ -13970,63 +13970,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0083/01.webp",
+        "src": "/images/stock/a0083/01-4d09290d.webp",
         "alt": "2018 Haval H6 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/02.webp",
+        "src": "/images/stock/a0083/02-bc8a6c8e.webp",
         "alt": "2018 Haval H6 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/03.webp",
+        "src": "/images/stock/a0083/03-ab229993.webp",
         "alt": "2018 Haval H6 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/04.webp",
+        "src": "/images/stock/a0083/04-90853787.webp",
         "alt": "2018 Haval H6 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/05.webp",
+        "src": "/images/stock/a0083/05-1dc373b1.webp",
         "alt": "2018 Haval H6 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/06.webp",
+        "src": "/images/stock/a0083/06-e0d8ebf1.webp",
         "alt": "2018 Haval H6 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/07.webp",
+        "src": "/images/stock/a0083/07-d3aac9dd.webp",
         "alt": "2018 Haval H6 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/08.webp",
+        "src": "/images/stock/a0083/08-9577ae1f.webp",
         "alt": "2018 Haval H6 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0083/09.webp",
+        "src": "/images/stock/a0083/09-37e27df5.webp",
         "alt": "2018 Haval H6 – 9",
         "width": 1800,
         "height": 1350,
@@ -14078,63 +14078,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0084/01.webp",
+        "src": "/images/stock/a0084/01-6ba312c5.webp",
         "alt": "2018 Haval H6 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/02.webp",
+        "src": "/images/stock/a0084/02-ee833b12.webp",
         "alt": "2018 Haval H6 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/03.webp",
+        "src": "/images/stock/a0084/03-97ec06d2.webp",
         "alt": "2018 Haval H6 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/04.webp",
+        "src": "/images/stock/a0084/04-15ca98fb.webp",
         "alt": "2018 Haval H6 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/05.webp",
+        "src": "/images/stock/a0084/05-cfaa0b72.webp",
         "alt": "2018 Haval H6 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/06.webp",
+        "src": "/images/stock/a0084/06-2dceb4ad.webp",
         "alt": "2018 Haval H6 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/07.webp",
+        "src": "/images/stock/a0084/07-6150d8a9.webp",
         "alt": "2018 Haval H6 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/08.webp",
+        "src": "/images/stock/a0084/08-2e6cf586.webp",
         "alt": "2018 Haval H6 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0084/09.webp",
+        "src": "/images/stock/a0084/09-9de827a1.webp",
         "alt": "2018 Haval H6 – 9",
         "width": 1800,
         "height": 1350,
@@ -14186,63 +14186,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0053/01.webp",
+        "src": "/images/stock/a0053/01-465b3e9e.webp",
         "alt": "2019 Honda Inspire – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/02.webp",
+        "src": "/images/stock/a0053/02-bc407fec.webp",
         "alt": "2019 Honda Inspire – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/03.webp",
+        "src": "/images/stock/a0053/03-2fac817b.webp",
         "alt": "2019 Honda Inspire – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/04.webp",
+        "src": "/images/stock/a0053/04-93356899.webp",
         "alt": "2019 Honda Inspire – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/05.webp",
+        "src": "/images/stock/a0053/05-8c9e8823.webp",
         "alt": "2019 Honda Inspire – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/06.webp",
+        "src": "/images/stock/a0053/06-9b7967f4.webp",
         "alt": "2019 Honda Inspire – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/07.webp",
+        "src": "/images/stock/a0053/07-b4eaac9d.webp",
         "alt": "2019 Honda Inspire – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/08.webp",
+        "src": "/images/stock/a0053/08-4c02786a.webp",
         "alt": "2019 Honda Inspire – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0053/09.webp",
+        "src": "/images/stock/a0053/09-0f0b9977.webp",
         "alt": "2019 Honda Inspire – 9",
         "width": 1800,
         "height": 1350,
@@ -14294,63 +14294,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0033/01.webp",
+        "src": "/images/stock/a0033/01-213a819b.webp",
         "alt": "2022 Changan CS75 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/02.webp",
+        "src": "/images/stock/a0033/02-14cb240a.webp",
         "alt": "2022 Changan CS75 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/03.webp",
+        "src": "/images/stock/a0033/03-8ca44351.webp",
         "alt": "2022 Changan CS75 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/04.webp",
+        "src": "/images/stock/a0033/04-3afaf784.webp",
         "alt": "2022 Changan CS75 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/05.webp",
+        "src": "/images/stock/a0033/05-e35c26d5.webp",
         "alt": "2022 Changan CS75 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/06.webp",
+        "src": "/images/stock/a0033/06-2e65425f.webp",
         "alt": "2022 Changan CS75 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/07.webp",
+        "src": "/images/stock/a0033/07-b0c07d81.webp",
         "alt": "2022 Changan CS75 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/08.webp",
+        "src": "/images/stock/a0033/08-ddf90d5e.webp",
         "alt": "2022 Changan CS75 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0033/09.webp",
+        "src": "/images/stock/a0033/09-ffe0a7d9.webp",
         "alt": "2022 Changan CS75 Plus – 9",
         "width": 1800,
         "height": 1350,
@@ -14402,63 +14402,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0032/01.webp",
+        "src": "/images/stock/a0032/01-b0ceb964.webp",
         "alt": "2013 Toyota Venza – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/02.webp",
+        "src": "/images/stock/a0032/02-30560acb.webp",
         "alt": "2013 Toyota Venza – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/03.webp",
+        "src": "/images/stock/a0032/03-fd66beb5.webp",
         "alt": "2013 Toyota Venza – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/04.webp",
+        "src": "/images/stock/a0032/04-f3d4d4d1.webp",
         "alt": "2013 Toyota Venza – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/05.webp",
+        "src": "/images/stock/a0032/05-9fa7f5e9.webp",
         "alt": "2013 Toyota Venza – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/06.webp",
+        "src": "/images/stock/a0032/06-f2f95fd0.webp",
         "alt": "2013 Toyota Venza – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/07.webp",
+        "src": "/images/stock/a0032/07-209dc3e6.webp",
         "alt": "2013 Toyota Venza – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/08.webp",
+        "src": "/images/stock/a0032/08-4f94cbd5.webp",
         "alt": "2013 Toyota Venza – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0032/09.webp",
+        "src": "/images/stock/a0032/09-be8b5468.webp",
         "alt": "2013 Toyota Venza – 9",
         "width": 1800,
         "height": 1350,
@@ -14510,70 +14510,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0035/01.webp",
+        "src": "/images/stock/a0035/01-1308657f.webp",
         "alt": "2017 Zotye Damai X7 – 1",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/02.webp",
+        "src": "/images/stock/a0035/02-a0734540.webp",
         "alt": "2017 Zotye Damai X7 – 2",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/03.webp",
+        "src": "/images/stock/a0035/03-a08a9b91.webp",
         "alt": "2017 Zotye Damai X7 – 3",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/04.webp",
+        "src": "/images/stock/a0035/04-a8a5db70.webp",
         "alt": "2017 Zotye Damai X7 – 4",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/05.webp",
+        "src": "/images/stock/a0035/05-874a949e.webp",
         "alt": "2017 Zotye Damai X7 – 5",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/06.webp",
+        "src": "/images/stock/a0035/06-79b63fd4.webp",
         "alt": "2017 Zotye Damai X7 – 6",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/07.webp",
+        "src": "/images/stock/a0035/07-c64ce717.webp",
         "alt": "2017 Zotye Damai X7 – 7",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/08.webp",
+        "src": "/images/stock/a0035/08-5a857c8c.webp",
         "alt": "2017 Zotye Damai X7 – 8",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/09.webp",
+        "src": "/images/stock/a0035/09-4f2bf54d.webp",
         "alt": "2017 Zotye Damai X7 – 9",
         "width": 1280,
         "height": 960,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0035/10.webp",
+        "src": "/images/stock/a0035/10-59581002.webp",
         "alt": "2017 Zotye Damai X7 – 10",
         "width": 1280,
         "height": 960,
@@ -14669,70 +14669,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0078/01.webp",
+        "src": "/images/stock/a0078/01-fe9f42f8.webp",
         "alt": "2017 Leopaard CS10 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/02.webp",
+        "src": "/images/stock/a0078/02-f9662512.webp",
         "alt": "2017 Leopaard CS10 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/03.webp",
+        "src": "/images/stock/a0078/03-2607b28a.webp",
         "alt": "2017 Leopaard CS10 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/04.webp",
+        "src": "/images/stock/a0078/04-c5445a3b.webp",
         "alt": "2017 Leopaard CS10 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/05.webp",
+        "src": "/images/stock/a0078/05-751581d6.webp",
         "alt": "2017 Leopaard CS10 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/06.webp",
+        "src": "/images/stock/a0078/06-df21177c.webp",
         "alt": "2017 Leopaard CS10 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/07.webp",
+        "src": "/images/stock/a0078/07-f366c538.webp",
         "alt": "2017 Leopaard CS10 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/08.webp",
+        "src": "/images/stock/a0078/08-1bd265d7.webp",
         "alt": "2017 Leopaard CS10 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/09.webp",
+        "src": "/images/stock/a0078/09-a473ec6d.webp",
         "alt": "2017 Leopaard CS10 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0078/10.webp",
+        "src": "/images/stock/a0078/10-c018d7c9.webp",
         "alt": "2017 Leopaard CS10 – 10",
         "width": 1800,
         "height": 1350,
@@ -14784,70 +14784,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0074/01.webp",
+        "src": "/images/stock/a0074/01-dd780227.webp",
         "alt": "2023 Toyota Corolla – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/02.webp",
+        "src": "/images/stock/a0074/02-5778e50a.webp",
         "alt": "2023 Toyota Corolla – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/03.webp",
+        "src": "/images/stock/a0074/03-2cbaf254.webp",
         "alt": "2023 Toyota Corolla – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/04.webp",
+        "src": "/images/stock/a0074/04-c3dab9a1.webp",
         "alt": "2023 Toyota Corolla – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/05.webp",
+        "src": "/images/stock/a0074/05-927e3939.webp",
         "alt": "2023 Toyota Corolla – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/06.webp",
+        "src": "/images/stock/a0074/06-84a48241.webp",
         "alt": "2023 Toyota Corolla – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/07.webp",
+        "src": "/images/stock/a0074/07-b6dadf11.webp",
         "alt": "2023 Toyota Corolla – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/08.webp",
+        "src": "/images/stock/a0074/08-c055c833.webp",
         "alt": "2023 Toyota Corolla – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/09.webp",
+        "src": "/images/stock/a0074/09-a085e2f6.webp",
         "alt": "2023 Toyota Corolla – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0074/10.webp",
+        "src": "/images/stock/a0074/10-9bbda8a4.webp",
         "alt": "2023 Toyota Corolla – 10",
         "width": 1800,
         "height": 1350,
@@ -14943,63 +14943,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0091/01.webp",
+        "src": "/images/stock/a0091/01-63622124.webp",
         "alt": "2023 Volkswagen T-Cross – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/02.webp",
+        "src": "/images/stock/a0091/02-7de66a9e.webp",
         "alt": "2023 Volkswagen T-Cross – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/03.webp",
+        "src": "/images/stock/a0091/03-4240a69c.webp",
         "alt": "2023 Volkswagen T-Cross – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/04.webp",
+        "src": "/images/stock/a0091/04-f2e8e824.webp",
         "alt": "2023 Volkswagen T-Cross – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/05.webp",
+        "src": "/images/stock/a0091/05-36c8d984.webp",
         "alt": "2023 Volkswagen T-Cross – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/06.webp",
+        "src": "/images/stock/a0091/06-b76ca76f.webp",
         "alt": "2023 Volkswagen T-Cross – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/07.webp",
+        "src": "/images/stock/a0091/07-9b1a4ddc.webp",
         "alt": "2023 Volkswagen T-Cross – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/08.webp",
+        "src": "/images/stock/a0091/08-a7a5e947.webp",
         "alt": "2023 Volkswagen T-Cross – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0091/09.webp",
+        "src": "/images/stock/a0091/09-51b26ddd.webp",
         "alt": "2023 Volkswagen T-Cross – 9",
         "width": 1800,
         "height": 1350,
@@ -15051,63 +15051,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0070/01.webp",
+        "src": "/images/stock/a0070/01-e1d791fa.webp",
         "alt": "2013 Toyota RAV4 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/02.webp",
+        "src": "/images/stock/a0070/02-daebb265.webp",
         "alt": "2013 Toyota RAV4 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/03.webp",
+        "src": "/images/stock/a0070/03-28608758.webp",
         "alt": "2013 Toyota RAV4 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/04.webp",
+        "src": "/images/stock/a0070/04-09210b87.webp",
         "alt": "2013 Toyota RAV4 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/05.webp",
+        "src": "/images/stock/a0070/05-9d0c08f4.webp",
         "alt": "2013 Toyota RAV4 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/06.webp",
+        "src": "/images/stock/a0070/06-126a975d.webp",
         "alt": "2013 Toyota RAV4 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/07.webp",
+        "src": "/images/stock/a0070/07-855235ac.webp",
         "alt": "2013 Toyota RAV4 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/08.webp",
+        "src": "/images/stock/a0070/08-a76cc808.webp",
         "alt": "2013 Toyota RAV4 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0070/09.webp",
+        "src": "/images/stock/a0070/09-ba05f5ad.webp",
         "alt": "2013 Toyota RAV4 – 9",
         "width": 1800,
         "height": 1350,
@@ -15159,63 +15159,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0065/01.webp",
+        "src": "/images/stock/a0065/01-71c65728.webp",
         "alt": "2017 Zotye SR7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/02.webp",
+        "src": "/images/stock/a0065/02-6c041e1a.webp",
         "alt": "2017 Zotye SR7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/03.webp",
+        "src": "/images/stock/a0065/03-0fa149ad.webp",
         "alt": "2017 Zotye SR7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/04.webp",
+        "src": "/images/stock/a0065/04-58ef237a.webp",
         "alt": "2017 Zotye SR7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/05.webp",
+        "src": "/images/stock/a0065/05-d027f156.webp",
         "alt": "2017 Zotye SR7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/06.webp",
+        "src": "/images/stock/a0065/06-c5489f52.webp",
         "alt": "2017 Zotye SR7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/07.webp",
+        "src": "/images/stock/a0065/07-c06af65f.webp",
         "alt": "2017 Zotye SR7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/08.webp",
+        "src": "/images/stock/a0065/08-b670b013.webp",
         "alt": "2017 Zotye SR7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0065/09.webp",
+        "src": "/images/stock/a0065/09-3c3e568e.webp",
         "alt": "2017 Zotye SR7 – 9",
         "width": 1800,
         "height": 1350,
@@ -15267,63 +15267,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0081/01.webp",
+        "src": "/images/stock/a0081/01-88e657d0.webp",
         "alt": "2015 Zotye Damai X5 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/02.webp",
+        "src": "/images/stock/a0081/02-bd1960f7.webp",
         "alt": "2015 Zotye Damai X5 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/03.webp",
+        "src": "/images/stock/a0081/03-b1824cbd.webp",
         "alt": "2015 Zotye Damai X5 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/04.webp",
+        "src": "/images/stock/a0081/04-c4fa3e24.webp",
         "alt": "2015 Zotye Damai X5 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/05.webp",
+        "src": "/images/stock/a0081/05-ca53c3f4.webp",
         "alt": "2015 Zotye Damai X5 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/06.webp",
+        "src": "/images/stock/a0081/06-92bfdd0b.webp",
         "alt": "2015 Zotye Damai X5 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/07.webp",
+        "src": "/images/stock/a0081/07-e2624a55.webp",
         "alt": "2015 Zotye Damai X5 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/08.webp",
+        "src": "/images/stock/a0081/08-7a26bee3.webp",
         "alt": "2015 Zotye Damai X5 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0081/09.webp",
+        "src": "/images/stock/a0081/09-7d60c11a.webp",
         "alt": "2015 Zotye Damai X5 – 9",
         "width": 1800,
         "height": 1350,
@@ -15375,63 +15375,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0076/01.webp",
+        "src": "/images/stock/a0076/01-51e783fb.webp",
         "alt": "2013 Nissan Livina – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/02.webp",
+        "src": "/images/stock/a0076/02-9f930a67.webp",
         "alt": "2013 Nissan Livina – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/03.webp",
+        "src": "/images/stock/a0076/03-cc5ebbd7.webp",
         "alt": "2013 Nissan Livina – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/04.webp",
+        "src": "/images/stock/a0076/04-b843d3d3.webp",
         "alt": "2013 Nissan Livina – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/05.webp",
+        "src": "/images/stock/a0076/05-48a00598.webp",
         "alt": "2013 Nissan Livina – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/06.webp",
+        "src": "/images/stock/a0076/06-deef13cf.webp",
         "alt": "2013 Nissan Livina – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/07.webp",
+        "src": "/images/stock/a0076/07-afd1785e.webp",
         "alt": "2013 Nissan Livina – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/08.webp",
+        "src": "/images/stock/a0076/08-ef7a2feb.webp",
         "alt": "2013 Nissan Livina – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0076/09.webp",
+        "src": "/images/stock/a0076/09-00cad5e2.webp",
         "alt": "2013 Nissan Livina – 9",
         "width": 1800,
         "height": 1350,
@@ -15483,63 +15483,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0090/01.webp",
+        "src": "/images/stock/a0090/01-fd751b5d.webp",
         "alt": "2016 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/02.webp",
+        "src": "/images/stock/a0090/02-38f1542a.webp",
         "alt": "2016 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/03.webp",
+        "src": "/images/stock/a0090/03-3653ae4f.webp",
         "alt": "2016 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/04.webp",
+        "src": "/images/stock/a0090/04-421d28ea.webp",
         "alt": "2016 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/05.webp",
+        "src": "/images/stock/a0090/05-6c490ee7.webp",
         "alt": "2016 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/06.webp",
+        "src": "/images/stock/a0090/06-a1ed1894.webp",
         "alt": "2016 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/07.webp",
+        "src": "/images/stock/a0090/07-5ffbb499.webp",
         "alt": "2016 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/08.webp",
+        "src": "/images/stock/a0090/08-ab7729e8.webp",
         "alt": "2016 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0090/09.webp",
+        "src": "/images/stock/a0090/09-42c1b687.webp",
         "alt": "2016 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
@@ -15591,63 +15591,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0030/01.webp",
+        "src": "/images/stock/a0030/01-cd70a2c7.webp",
         "alt": "2017 Zotye SR9 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/02.webp",
+        "src": "/images/stock/a0030/02-ebb7998b.webp",
         "alt": "2017 Zotye SR9 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/03.webp",
+        "src": "/images/stock/a0030/03-233dbba6.webp",
         "alt": "2017 Zotye SR9 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/04.webp",
+        "src": "/images/stock/a0030/04-2b9ebd31.webp",
         "alt": "2017 Zotye SR9 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/05.webp",
+        "src": "/images/stock/a0030/05-bbbad520.webp",
         "alt": "2017 Zotye SR9 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/06.webp",
+        "src": "/images/stock/a0030/06-060437e7.webp",
         "alt": "2017 Zotye SR9 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/07.webp",
+        "src": "/images/stock/a0030/07-2a046120.webp",
         "alt": "2017 Zotye SR9 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/08.webp",
+        "src": "/images/stock/a0030/08-79e02782.webp",
         "alt": "2017 Zotye SR9 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0030/09.webp",
+        "src": "/images/stock/a0030/09-8e93122e.webp",
         "alt": "2017 Zotye SR9 – 9",
         "width": 1800,
         "height": 1350,
@@ -15699,63 +15699,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0027/01.webp",
+        "src": "/images/stock/a0027/01-0b47ad4f.webp",
         "alt": "2016 Zotye T600 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/02.webp",
+        "src": "/images/stock/a0027/02-acc00252.webp",
         "alt": "2016 Zotye T600 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/03.webp",
+        "src": "/images/stock/a0027/03-5e673b39.webp",
         "alt": "2016 Zotye T600 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/04.webp",
+        "src": "/images/stock/a0027/04-0e229518.webp",
         "alt": "2016 Zotye T600 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/05.webp",
+        "src": "/images/stock/a0027/05-1b4a7bb5.webp",
         "alt": "2016 Zotye T600 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/06.webp",
+        "src": "/images/stock/a0027/06-6f4836f8.webp",
         "alt": "2016 Zotye T600 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/07.webp",
+        "src": "/images/stock/a0027/07-a0e472b3.webp",
         "alt": "2016 Zotye T600 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/08.webp",
+        "src": "/images/stock/a0027/08-d6c5206c.webp",
         "alt": "2016 Zotye T600 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0027/09.webp",
+        "src": "/images/stock/a0027/09-8eb0a053.webp",
         "alt": "2016 Zotye T600 – 9",
         "width": 1800,
         "height": 1350,
@@ -15807,63 +15807,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0012/01.webp",
+        "src": "/images/stock/a0012/01-e8bce796.webp",
         "alt": "2016 Haval H6 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/02.webp",
+        "src": "/images/stock/a0012/02-fd682fb3.webp",
         "alt": "2016 Haval H6 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/03.webp",
+        "src": "/images/stock/a0012/03-94057f8b.webp",
         "alt": "2016 Haval H6 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/04.webp",
+        "src": "/images/stock/a0012/04-1005ea1b.webp",
         "alt": "2016 Haval H6 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/05.webp",
+        "src": "/images/stock/a0012/05-117b4a88.webp",
         "alt": "2016 Haval H6 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/06.webp",
+        "src": "/images/stock/a0012/06-d5bf2d76.webp",
         "alt": "2016 Haval H6 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/07.webp",
+        "src": "/images/stock/a0012/07-83e0c1d3.webp",
         "alt": "2016 Haval H6 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/08.webp",
+        "src": "/images/stock/a0012/08-6fbbf1ba.webp",
         "alt": "2016 Haval H6 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0012/09.webp",
+        "src": "/images/stock/a0012/09-fecbf067.webp",
         "alt": "2016 Haval H6 – 9",
         "width": 1800,
         "height": 1350,
@@ -15915,63 +15915,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0028/01.webp",
+        "src": "/images/stock/a0028/01-8a130a96.webp",
         "alt": "2017 Landwind X7 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/02.webp",
+        "src": "/images/stock/a0028/02-8ef3b9bd.webp",
         "alt": "2017 Landwind X7 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/03.webp",
+        "src": "/images/stock/a0028/03-c462b919.webp",
         "alt": "2017 Landwind X7 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/04.webp",
+        "src": "/images/stock/a0028/04-3a74ac0b.webp",
         "alt": "2017 Landwind X7 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/05.webp",
+        "src": "/images/stock/a0028/05-7b933db1.webp",
         "alt": "2017 Landwind X7 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/06.webp",
+        "src": "/images/stock/a0028/06-d35c77e5.webp",
         "alt": "2017 Landwind X7 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/07.webp",
+        "src": "/images/stock/a0028/07-2c19b9fe.webp",
         "alt": "2017 Landwind X7 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/08.webp",
+        "src": "/images/stock/a0028/08-8f97fb64.webp",
         "alt": "2017 Landwind X7 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0028/09.webp",
+        "src": "/images/stock/a0028/09-6f28f866.webp",
         "alt": "2017 Landwind X7 – 9",
         "width": 1800,
         "height": 1350,
@@ -16023,63 +16023,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n149/01.webp",
+        "src": "/images/stock/n149/01-7bf28e6d.webp",
         "alt": "2014 Buick GL8 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/02.webp",
+        "src": "/images/stock/n149/02-5ad324f3.webp",
         "alt": "2014 Buick GL8 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/03.webp",
+        "src": "/images/stock/n149/03-e96ae7d9.webp",
         "alt": "2014 Buick GL8 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/04.webp",
+        "src": "/images/stock/n149/04-b6e558f9.webp",
         "alt": "2014 Buick GL8 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/05.webp",
+        "src": "/images/stock/n149/05-25bb7dcf.webp",
         "alt": "2014 Buick GL8 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/06.webp",
+        "src": "/images/stock/n149/06-31eaef1e.webp",
         "alt": "2014 Buick GL8 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/07.webp",
+        "src": "/images/stock/n149/07-50b40b67.webp",
         "alt": "2014 Buick GL8 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/08.webp",
+        "src": "/images/stock/n149/08-80e8eb29.webp",
         "alt": "2014 Buick GL8 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n149/09.webp",
+        "src": "/images/stock/n149/09-f9d7d108.webp",
         "alt": "2014 Buick GL8 – 9",
         "width": 1800,
         "height": 1350,
@@ -16131,63 +16131,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0003/01.webp",
+        "src": "/images/stock/a0003/01-fdce5af4.webp",
         "alt": "2017 JAC Refine S3 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/02.webp",
+        "src": "/images/stock/a0003/02-e3e74944.webp",
         "alt": "2017 JAC Refine S3 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/03.webp",
+        "src": "/images/stock/a0003/03-61bc049a.webp",
         "alt": "2017 JAC Refine S3 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/04.webp",
+        "src": "/images/stock/a0003/04-9504bcd3.webp",
         "alt": "2017 JAC Refine S3 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/05.webp",
+        "src": "/images/stock/a0003/05-8df5cdfc.webp",
         "alt": "2017 JAC Refine S3 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/06.webp",
+        "src": "/images/stock/a0003/06-a2b6a7a9.webp",
         "alt": "2017 JAC Refine S3 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/07.webp",
+        "src": "/images/stock/a0003/07-55282141.webp",
         "alt": "2017 JAC Refine S3 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/08.webp",
+        "src": "/images/stock/a0003/08-d5ed9e15.webp",
         "alt": "2017 JAC Refine S3 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0003/09.webp",
+        "src": "/images/stock/a0003/09-604c711a.webp",
         "alt": "2017 JAC Refine S3 – 9",
         "width": 1800,
         "height": 1350,
@@ -16239,63 +16239,63 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/a0059/01.webp",
+        "src": "/images/stock/a0059/01-4958431f.webp",
         "alt": "2020 Changan CS75 Plus – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/02.webp",
+        "src": "/images/stock/a0059/02-60747fcb.webp",
         "alt": "2020 Changan CS75 Plus – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/03.webp",
+        "src": "/images/stock/a0059/03-6a0f9dd3.webp",
         "alt": "2020 Changan CS75 Plus – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/04.webp",
+        "src": "/images/stock/a0059/04-ef901484.webp",
         "alt": "2020 Changan CS75 Plus – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/05.webp",
+        "src": "/images/stock/a0059/05-5556b063.webp",
         "alt": "2020 Changan CS75 Plus – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/06.webp",
+        "src": "/images/stock/a0059/06-725f94cc.webp",
         "alt": "2020 Changan CS75 Plus – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/07.webp",
+        "src": "/images/stock/a0059/07-a6ef37c2.webp",
         "alt": "2020 Changan CS75 Plus – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/08.webp",
+        "src": "/images/stock/a0059/08-1a64186b.webp",
         "alt": "2020 Changan CS75 Plus – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/a0059/09.webp",
+        "src": "/images/stock/a0059/09-6c978f4c.webp",
         "alt": "2020 Changan CS75 Plus – 9",
         "width": 1800,
         "height": 1350,
@@ -16860,70 +16860,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n164/01.webp",
+        "src": "/images/stock/n164/01-1644e042.webp",
         "alt": "2025 BYD Yuan UP – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/02.webp",
+        "src": "/images/stock/n164/02-af82646d.webp",
         "alt": "2025 BYD Yuan UP – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/03.webp",
+        "src": "/images/stock/n164/03-9a9d5ad3.webp",
         "alt": "2025 BYD Yuan UP – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/04.webp",
+        "src": "/images/stock/n164/04-b17e135e.webp",
         "alt": "2025 BYD Yuan UP – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/05.webp",
+        "src": "/images/stock/n164/05-44a5094a.webp",
         "alt": "2025 BYD Yuan UP – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/06.webp",
+        "src": "/images/stock/n164/06-d32710f0.webp",
         "alt": "2025 BYD Yuan UP – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/07.webp",
+        "src": "/images/stock/n164/07-9fa2ef67.webp",
         "alt": "2025 BYD Yuan UP – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/08.webp",
+        "src": "/images/stock/n164/08-200071af.webp",
         "alt": "2025 BYD Yuan UP – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/09.webp",
+        "src": "/images/stock/n164/09-38162dcd.webp",
         "alt": "2025 BYD Yuan UP – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n164/10.webp",
+        "src": "/images/stock/n164/10-59e96997.webp",
         "alt": "2025 BYD Yuan UP – 10",
         "width": 1800,
         "height": 1350,
@@ -16967,70 +16967,70 @@ export const stockCars: Vehicle[] = [
     "specGroups": [],
     "images": [
       {
-        "src": "/images/stock/n165/01.webp",
+        "src": "/images/stock/n165/01-89ac829a.webp",
         "alt": "2024 Chery iCAR 03 – 1",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/02.webp",
+        "src": "/images/stock/n165/02-986ef28f.webp",
         "alt": "2024 Chery iCAR 03 – 2",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/03.webp",
+        "src": "/images/stock/n165/03-bf004665.webp",
         "alt": "2024 Chery iCAR 03 – 3",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/04.webp",
+        "src": "/images/stock/n165/04-06c4a2a0.webp",
         "alt": "2024 Chery iCAR 03 – 4",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/05.webp",
+        "src": "/images/stock/n165/05-1883c73f.webp",
         "alt": "2024 Chery iCAR 03 – 5",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/06.webp",
+        "src": "/images/stock/n165/06-0fc11636.webp",
         "alt": "2024 Chery iCAR 03 – 6",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/07.webp",
+        "src": "/images/stock/n165/07-b5c0c501.webp",
         "alt": "2024 Chery iCAR 03 – 7",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/08.webp",
+        "src": "/images/stock/n165/08-923b09a9.webp",
         "alt": "2024 Chery iCAR 03 – 8",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/09.webp",
+        "src": "/images/stock/n165/09-19cb5289.webp",
         "alt": "2024 Chery iCAR 03 – 9",
         "width": 1800,
         "height": 1350,
         "kind": "official"
       },
       {
-        "src": "/images/stock/n165/10.webp",
+        "src": "/images/stock/n165/10-09585ce4.webp",
         "alt": "2024 Chery iCAR 03 – 10",
         "width": 1800,
         "height": 1350,
