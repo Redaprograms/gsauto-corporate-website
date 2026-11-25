@@ -132,6 +132,7 @@ export const SERIES: Record<string, SeriesInfo> = {
   "众泰|SR9": { model: "SR9", bodyType: "suv" },
   "欧拉|好猫": { model: "Good Cat", bodyType: "hatchback" },
   "奇瑞|瑞虎8": { model: "Tiggo 8", bodyType: "suv" },
+  "奇瑞|iCAR 03": { model: "iCAR 03", bodyType: "suv" },
   "长城|炮": { model: "Poer", bodyType: "pickup" },
   "本田|冠道": { model: "Avancier", bodyType: "suv" },
   "本田|英仕派": { model: "Inspire", bodyType: "sedan" },

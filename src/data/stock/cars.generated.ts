@@ -2,7 +2,7 @@
 // change the spreadsheet (or scripts/cars/dictionary.ts) and run the import again.
 import type { Vehicle } from "@/types/vehicle";
 
-export const stockUpdatedAt = "2026-11-23";
+export const stockUpdatedAt = "2026-11-25";
 
 export const stockCars: Vehicle[] = [
   {
@@ -94,7 +94,7 @@ export const stockCars: Vehicle[] = [
       "amount": 83000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0080",
@@ -114,7 +114,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -206,7 +206,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0137",
@@ -226,7 +226,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -318,7 +318,7 @@ export const stockCars: Vehicle[] = [
       "amount": 36000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0105",
@@ -338,7 +338,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -430,7 +430,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0163",
@@ -450,7 +450,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -542,7 +542,7 @@ export const stockCars: Vehicle[] = [
       "amount": 82000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0191",
@@ -562,7 +562,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -654,7 +654,7 @@ export const stockCars: Vehicle[] = [
       "amount": 75000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0185",
@@ -674,7 +674,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -766,7 +766,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0126",
@@ -786,7 +786,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -807,7 +807,7 @@ export const stockCars: Vehicle[] = [
       "amount": 41000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0177",
@@ -827,7 +827,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -919,7 +919,7 @@ export const stockCars: Vehicle[] = [
       "amount": 91000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0192",
@@ -939,7 +939,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1031,7 +1031,7 @@ export const stockCars: Vehicle[] = [
       "amount": 46000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0112",
@@ -1051,7 +1051,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1072,7 +1072,7 @@ export const stockCars: Vehicle[] = [
       "amount": 92000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0136",
@@ -1092,7 +1092,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1113,7 +1113,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0051",
@@ -1133,7 +1133,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1225,7 +1225,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0151",
@@ -1245,7 +1245,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1337,7 +1337,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0115",
@@ -1357,7 +1357,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1449,7 +1449,7 @@ export const stockCars: Vehicle[] = [
       "amount": 85000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0139",
@@ -1469,7 +1469,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1561,7 +1561,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0180",
@@ -1581,7 +1581,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1673,7 +1673,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0176",
@@ -1693,7 +1693,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1785,7 +1785,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0045",
@@ -1805,7 +1805,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1897,7 +1897,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0193",
@@ -1917,7 +1917,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -1995,7 +1995,7 @@ export const stockCars: Vehicle[] = [
       "amount": 57000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0143",
@@ -2015,7 +2015,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2107,7 +2107,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0103",
@@ -2127,7 +2127,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2219,7 +2219,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0132",
@@ -2239,7 +2239,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2260,7 +2260,7 @@ export const stockCars: Vehicle[] = [
       "amount": 120000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0194",
@@ -2280,7 +2280,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2372,7 +2372,7 @@ export const stockCars: Vehicle[] = [
       "amount": 40000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0034",
@@ -2392,7 +2392,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2484,7 +2484,7 @@ export const stockCars: Vehicle[] = [
       "amount": 98800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0157",
@@ -2504,7 +2504,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2596,7 +2596,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0069",
@@ -2619,7 +2619,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2711,7 +2711,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0023",
@@ -2731,7 +2731,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2823,7 +2823,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0178",
@@ -2843,7 +2843,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -2935,7 +2935,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0168",
@@ -2955,7 +2955,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3047,7 +3047,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0005",
@@ -3070,7 +3070,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3162,7 +3162,7 @@ export const stockCars: Vehicle[] = [
       "amount": 57000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0188",
@@ -3182,7 +3182,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3274,7 +3274,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0179",
@@ -3294,7 +3294,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3386,7 +3386,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0174",
@@ -3406,7 +3406,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3498,7 +3498,7 @@ export const stockCars: Vehicle[] = [
       "amount": 70000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0147",
@@ -3518,7 +3518,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3610,7 +3610,7 @@ export const stockCars: Vehicle[] = [
       "amount": 136000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0144",
@@ -3630,7 +3630,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3722,7 +3722,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0173",
@@ -3742,7 +3742,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3827,7 +3827,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0038",
@@ -3847,7 +3847,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -3939,7 +3939,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0161",
@@ -3959,7 +3959,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4051,7 +4051,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0184",
@@ -4071,7 +4071,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4163,7 +4163,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0162",
@@ -4183,7 +4183,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4275,7 +4275,7 @@ export const stockCars: Vehicle[] = [
       "amount": 81800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0183",
@@ -4295,7 +4295,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4387,7 +4387,7 @@ export const stockCars: Vehicle[] = [
       "amount": 99800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0056",
@@ -4407,7 +4407,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4499,7 +4499,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0107",
@@ -4519,7 +4519,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4611,7 +4611,7 @@ export const stockCars: Vehicle[] = [
       "amount": 43000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0097",
@@ -4631,7 +4631,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4723,7 +4723,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0087",
@@ -4743,7 +4743,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4835,7 +4835,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0044",
@@ -4855,7 +4855,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -4954,7 +4954,7 @@ export const stockCars: Vehicle[] = [
       "amount": 38000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0181",
@@ -4974,7 +4974,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5066,7 +5066,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0182",
@@ -5086,7 +5086,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5178,7 +5178,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0158",
@@ -5198,7 +5198,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5290,7 +5290,7 @@ export const stockCars: Vehicle[] = [
       "amount": 36000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0172",
@@ -5310,7 +5310,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5402,7 +5402,7 @@ export const stockCars: Vehicle[] = [
       "amount": 90000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0146",
@@ -5422,7 +5422,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5514,7 +5514,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0164",
@@ -5534,7 +5534,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5626,7 +5626,7 @@ export const stockCars: Vehicle[] = [
       "amount": 135000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0199",
@@ -5646,7 +5646,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5738,7 +5738,7 @@ export const stockCars: Vehicle[] = [
       "amount": 120000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0166",
@@ -5758,7 +5758,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5850,7 +5850,7 @@ export const stockCars: Vehicle[] = [
       "amount": 54000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0167",
@@ -5870,7 +5870,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -5962,7 +5962,7 @@ export const stockCars: Vehicle[] = [
       "amount": 37000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0171",
@@ -5982,7 +5982,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6074,7 +6074,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0165",
@@ -6094,7 +6094,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6179,7 +6179,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0195",
@@ -6199,7 +6199,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6291,7 +6291,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0170",
@@ -6311,7 +6311,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6403,7 +6403,7 @@ export const stockCars: Vehicle[] = [
       "amount": 99800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0152",
@@ -6423,7 +6423,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6515,7 +6515,7 @@ export const stockCars: Vehicle[] = [
       "amount": 76000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0148",
@@ -6535,7 +6535,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6627,7 +6627,7 @@ export const stockCars: Vehicle[] = [
       "amount": 25800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0123",
@@ -6647,7 +6647,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6739,7 +6739,7 @@ export const stockCars: Vehicle[] = [
       "amount": 109000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A001",
@@ -6759,7 +6759,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6851,7 +6851,7 @@ export const stockCars: Vehicle[] = [
       "amount": 132000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0127",
@@ -6871,7 +6871,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -6963,7 +6963,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0086",
@@ -6983,7 +6983,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7075,7 +7075,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0073",
@@ -7095,7 +7095,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7187,7 +7187,7 @@ export const stockCars: Vehicle[] = [
       "amount": 55000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N67",
@@ -7207,7 +7207,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7299,7 +7299,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N68",
@@ -7319,7 +7319,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7411,7 +7411,7 @@ export const stockCars: Vehicle[] = [
       "amount": 38000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N69",
@@ -7431,7 +7431,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7523,7 +7523,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0154",
@@ -7543,7 +7543,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7635,7 +7635,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86600,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0155",
@@ -7655,7 +7655,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7747,7 +7747,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0149",
@@ -7767,7 +7767,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7859,7 +7859,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0142",
@@ -7879,7 +7879,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -7971,7 +7971,7 @@ export const stockCars: Vehicle[] = [
       "amount": 59000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0102",
@@ -7991,7 +7991,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8083,7 +8083,7 @@ export const stockCars: Vehicle[] = [
       "amount": 130000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0153",
@@ -8103,7 +8103,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8195,7 +8195,7 @@ export const stockCars: Vehicle[] = [
       "amount": 67000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0160",
@@ -8215,7 +8215,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8307,7 +8307,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0150",
@@ -8327,7 +8327,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8419,7 +8419,7 @@ export const stockCars: Vehicle[] = [
       "amount": 46000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0031",
@@ -8439,7 +8439,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8531,7 +8531,7 @@ export const stockCars: Vehicle[] = [
       "amount": 62000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0071",
@@ -8551,7 +8551,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8572,7 +8572,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N80",
@@ -8592,7 +8592,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8684,7 +8684,7 @@ export const stockCars: Vehicle[] = [
       "amount": 56800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N81",
@@ -8704,7 +8704,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8796,7 +8796,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N82",
@@ -8816,7 +8816,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -8908,7 +8908,7 @@ export const stockCars: Vehicle[] = [
       "amount": 56800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N83",
@@ -8928,7 +8928,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9020,7 +9020,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0085",
@@ -9040,7 +9040,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9132,7 +9132,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0169",
@@ -9152,7 +9152,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9244,7 +9244,7 @@ export const stockCars: Vehicle[] = [
       "amount": 55000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0108",
@@ -9264,7 +9264,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9356,7 +9356,7 @@ export const stockCars: Vehicle[] = [
       "amount": 31000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0077",
@@ -9376,7 +9376,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9468,7 +9468,7 @@ export const stockCars: Vehicle[] = [
       "amount": 88000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0026",
@@ -9488,7 +9488,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9580,7 +9580,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A009",
@@ -9600,7 +9600,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9692,7 +9692,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0021",
@@ -9712,7 +9712,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9804,7 +9804,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N91",
@@ -9824,7 +9824,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9916,7 +9916,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N92",
@@ -9936,7 +9936,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -9951,13 +9951,84 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n93/01.webp",
+        "alt": "2023 Volkswagen Tacqua – 1",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/02.webp",
+        "alt": "2023 Volkswagen Tacqua – 2",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/03.webp",
+        "alt": "2023 Volkswagen Tacqua – 3",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/04.webp",
+        "alt": "2023 Volkswagen Tacqua – 4",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/05.webp",
+        "alt": "2023 Volkswagen Tacqua – 5",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/06.webp",
+        "alt": "2023 Volkswagen Tacqua – 6",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/07.webp",
+        "alt": "2023 Volkswagen Tacqua – 7",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/08.webp",
+        "alt": "2023 Volkswagen Tacqua – 8",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/09.webp",
+        "alt": "2023 Volkswagen Tacqua – 9",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n93/10.webp",
+        "alt": "2023 Volkswagen Tacqua – 10",
+        "width": 1632,
+        "height": 1224,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 68000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N93",
@@ -9977,7 +10048,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10069,7 +10140,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0128",
@@ -10089,7 +10160,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10181,7 +10252,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0111",
@@ -10201,7 +10272,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10293,7 +10364,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0118",
@@ -10313,7 +10384,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10405,7 +10476,7 @@ export const stockCars: Vehicle[] = [
       "amount": 71000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0131",
@@ -10425,7 +10496,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10517,7 +10588,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89100,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0120",
@@ -10537,7 +10608,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10629,7 +10700,7 @@ export const stockCars: Vehicle[] = [
       "amount": 37000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0187",
@@ -10652,7 +10723,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10730,7 +10801,7 @@ export const stockCars: Vehicle[] = [
       "amount": 52000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0189",
@@ -10753,7 +10824,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10845,7 +10916,7 @@ export const stockCars: Vehicle[] = [
       "amount": 51000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0109",
@@ -10868,7 +10939,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -10960,7 +11031,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0175",
@@ -10983,7 +11054,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11068,7 +11139,7 @@ export const stockCars: Vehicle[] = [
       "amount": 43000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0138",
@@ -11091,7 +11162,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11183,7 +11254,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0133",
@@ -11206,7 +11277,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11298,7 +11369,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0135",
@@ -11321,7 +11392,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11413,7 +11484,7 @@ export const stockCars: Vehicle[] = [
       "amount": 52000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0106",
@@ -11436,7 +11507,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11528,7 +11599,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0114",
@@ -11551,7 +11622,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11643,7 +11714,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0110",
@@ -11666,7 +11737,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11758,7 +11829,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0130",
@@ -11781,7 +11852,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11873,7 +11944,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0129",
@@ -11896,7 +11967,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -11981,7 +12052,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0156",
@@ -12004,7 +12075,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12089,7 +12160,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0068",
@@ -12112,7 +12183,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12204,7 +12275,7 @@ export const stockCars: Vehicle[] = [
       "amount": 78000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0049",
@@ -12227,7 +12298,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12319,7 +12390,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0020",
@@ -12342,7 +12413,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12406,7 +12477,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0046",
@@ -12429,7 +12500,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12521,7 +12592,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0040",
@@ -12544,7 +12615,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12629,7 +12700,7 @@ export const stockCars: Vehicle[] = [
       "amount": 44000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0017",
@@ -12652,7 +12723,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12737,7 +12808,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0037",
@@ -12760,7 +12831,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12852,7 +12923,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0055",
@@ -12875,7 +12946,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -12967,7 +13038,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0092",
@@ -12990,7 +13061,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13082,7 +13153,7 @@ export const stockCars: Vehicle[] = [
       "amount": 83800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0052",
@@ -13105,7 +13176,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13190,7 +13261,7 @@ export const stockCars: Vehicle[] = [
       "amount": 59800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0050",
@@ -13213,7 +13284,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13298,7 +13369,7 @@ export const stockCars: Vehicle[] = [
       "amount": 49800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0075",
@@ -13321,7 +13392,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13413,7 +13484,7 @@ export const stockCars: Vehicle[] = [
       "amount": 73000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0062",
@@ -13436,7 +13507,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13528,7 +13599,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0014",
@@ -13551,7 +13622,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13643,7 +13714,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0016",
@@ -13666,7 +13737,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13751,7 +13822,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0057",
@@ -13774,7 +13845,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13859,7 +13930,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0036",
@@ -13882,7 +13953,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -13967,7 +14038,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0083",
@@ -13990,7 +14061,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14075,7 +14146,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0084",
@@ -14098,7 +14169,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14183,7 +14254,7 @@ export const stockCars: Vehicle[] = [
       "amount": 80000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0053",
@@ -14206,7 +14277,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14291,7 +14362,7 @@ export const stockCars: Vehicle[] = [
       "amount": 85000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0033",
@@ -14314,7 +14385,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14399,7 +14470,7 @@ export const stockCars: Vehicle[] = [
       "amount": 62000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0032",
@@ -14422,7 +14493,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14514,7 +14585,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0035",
@@ -14537,7 +14608,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14558,7 +14629,7 @@ export const stockCars: Vehicle[] = [
       "amount": 29800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0011",
@@ -14581,7 +14652,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14673,7 +14744,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0078",
@@ -14696,7 +14767,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14788,7 +14859,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0074",
@@ -14811,7 +14882,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14832,7 +14903,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0018",
@@ -14855,7 +14926,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -14940,7 +15011,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65700,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0091",
@@ -14963,7 +15034,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15048,7 +15119,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0070",
@@ -15071,7 +15142,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15156,7 +15227,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0065",
@@ -15179,7 +15250,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15264,7 +15335,7 @@ export const stockCars: Vehicle[] = [
       "amount": 22000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0081",
@@ -15287,7 +15358,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15372,7 +15443,7 @@ export const stockCars: Vehicle[] = [
       "amount": 19900,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0076",
@@ -15395,7 +15466,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15480,7 +15551,7 @@ export const stockCars: Vehicle[] = [
       "amount": 39800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0090",
@@ -15503,7 +15574,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15588,7 +15659,7 @@ export const stockCars: Vehicle[] = [
       "amount": 33800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0030",
@@ -15611,7 +15682,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15696,7 +15767,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0027",
@@ -15719,7 +15790,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15804,7 +15875,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0012",
@@ -15827,7 +15898,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -15912,7 +15983,7 @@ export const stockCars: Vehicle[] = [
       "amount": 32000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0028",
@@ -15935,7 +16006,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16020,7 +16091,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N149",
@@ -16043,7 +16114,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16128,7 +16199,7 @@ export const stockCars: Vehicle[] = [
       "amount": 23800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0003",
@@ -16151,7 +16222,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16236,7 +16307,7 @@ export const stockCars: Vehicle[] = [
       "amount": 64000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0059",
@@ -16259,7 +16330,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16280,7 +16351,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0058",
@@ -16303,7 +16374,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16324,7 +16395,7 @@ export const stockCars: Vehicle[] = [
       "amount": 110300,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0048",
@@ -16347,7 +16418,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16368,7 +16439,7 @@ export const stockCars: Vehicle[] = [
       "amount": 70000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0063",
@@ -16391,7 +16462,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16412,7 +16483,7 @@ export const stockCars: Vehicle[] = [
       "amount": 150000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0066",
@@ -16435,7 +16506,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16456,7 +16527,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N156",
@@ -16479,7 +16550,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16500,7 +16571,7 @@ export const stockCars: Vehicle[] = [
       "amount": 40000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0029",
@@ -16523,7 +16594,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16544,7 +16615,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0082",
@@ -16564,7 +16635,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16585,7 +16656,7 @@ export const stockCars: Vehicle[] = [
       "amount": 29500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N159",
@@ -16608,7 +16679,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16629,7 +16700,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "A0089",
@@ -16649,7 +16720,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16670,7 +16741,7 @@ export const stockCars: Vehicle[] = [
       "amount": 34900,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N161",
@@ -16690,7 +16761,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16711,7 +16782,7 @@ export const stockCars: Vehicle[] = [
       "amount": 31700,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N162",
@@ -16731,7 +16802,7 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
     }
   },
   {
@@ -16752,7 +16823,7 @@ export const stockCars: Vehicle[] = [
       "amount": 34300,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-25"
     },
     "stock": {
       "id": "N163",
@@ -16772,7 +16843,221 @@ export const stockCars: Vehicle[] = [
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-11-23"
+      "retrievedAt": "2026-11-25"
+    }
+  },
+  {
+    "slug": "byd-yuan-up-2025-n164",
+    "brand": "BYD",
+    "model": "Yuan UP",
+    "variant": null,
+    "bodyType": "suv",
+    "powertrain": "bev",
+    "powertrainBasis": "model-designation",
+    "modelYear": 2025,
+    "seats": null,
+    "keySpecs": [],
+    "specGroups": [],
+    "images": [
+      {
+        "src": "/images/stock/n164/01.webp",
+        "alt": "2025 BYD Yuan UP – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/02.webp",
+        "alt": "2025 BYD Yuan UP – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/03.webp",
+        "alt": "2025 BYD Yuan UP – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/04.webp",
+        "alt": "2025 BYD Yuan UP – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/05.webp",
+        "alt": "2025 BYD Yuan UP – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/06.webp",
+        "alt": "2025 BYD Yuan UP – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/07.webp",
+        "alt": "2025 BYD Yuan UP – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/08.webp",
+        "alt": "2025 BYD Yuan UP – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/09.webp",
+        "alt": "2025 BYD Yuan UP – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n164/10.webp",
+        "alt": "2025 BYD Yuan UP – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
+    "availability": "in-stock",
+    "price": null,
+    "stock": {
+      "id": "N164",
+      "condition": "used",
+      "mileageKm": 8600,
+      "registered": null,
+      "manufactured": null,
+      "engine": null,
+      "emission": null,
+      "transmission": "single-speed",
+      "drive": null,
+      "trim": "",
+      "originalName": "比亚迪 元UP 2025款",
+      "reserved": false,
+      "msrpCny": null,
+      "location": null
+    },
+    "source": {
+      "origin": "inventory",
+      "retrievedAt": "2026-11-25"
+    }
+  },
+  {
+    "slug": "chery-icar-03-2024-n165",
+    "brand": "Chery",
+    "model": "iCAR 03",
+    "variant": null,
+    "bodyType": "suv",
+    "powertrain": "bev",
+    "powertrainBasis": "model-designation",
+    "modelYear": 2024,
+    "seats": null,
+    "keySpecs": [],
+    "specGroups": [],
+    "images": [
+      {
+        "src": "/images/stock/n165/01.webp",
+        "alt": "2024 Chery iCAR 03 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/02.webp",
+        "alt": "2024 Chery iCAR 03 – 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/03.webp",
+        "alt": "2024 Chery iCAR 03 – 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/04.webp",
+        "alt": "2024 Chery iCAR 03 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/05.webp",
+        "alt": "2024 Chery iCAR 03 – 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/06.webp",
+        "alt": "2024 Chery iCAR 03 – 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/07.webp",
+        "alt": "2024 Chery iCAR 03 – 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/08.webp",
+        "alt": "2024 Chery iCAR 03 – 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/09.webp",
+        "alt": "2024 Chery iCAR 03 – 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/n165/10.webp",
+        "alt": "2024 Chery iCAR 03 – 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
+    "availability": "in-stock",
+    "price": null,
+    "stock": {
+      "id": "N165",
+      "condition": "used",
+      "mileageKm": 15800,
+      "registered": null,
+      "manufactured": "2024-03",
+      "engine": null,
+      "emission": null,
+      "transmission": "single-speed",
+      "drive": null,
+      "trim": "",
+      "originalName": "奇瑞 iCAR 03 2024款",
+      "reserved": false,
+      "msrpCny": null,
+      "location": null
+    },
+    "source": {
+      "origin": "inventory",
+      "retrievedAt": "2026-11-25"
     }
   }
 ];
