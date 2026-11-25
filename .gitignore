@@ -36,4 +36,6 @@ next-env.d.ts
 # The website only uses the public fields copied into src/data/stock/.
 /Car-inventory.xlsx
 /*.xlsx
+# Raw photo exports from the stock system (zips); processed copies go to inventory/photos.
+/车型图*/
 ~$*.xlsx

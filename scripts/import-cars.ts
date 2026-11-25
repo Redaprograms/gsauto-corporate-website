@@ -19,7 +19,9 @@
  * - status 在厅 / 在库 = available, 已订 / 预订 = reserved, 已售 / 下架 = not shown;
  * - a new brand or model series must first be added to scripts/cars/dictionary.ts.
  */
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { readSheet } from "read-excel-file/node";
 import sharp from "sharp";
@@ -251,21 +253,35 @@ async function processPhotos(id: string, alt: string, cache: PhotoCache): Promis
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
   const images: VehicleImage[] = [];
+  let failed = false;
   for (const file of files) {
     const n = String(images.length + 1).padStart(2, "0");
+    let source = path.join(dir, file);
+    let temporary: string | null = null;
     try {
+      // iPhone HEIC photos: sharp's prebuilt binaries cannot decode them, so on
+      // macOS convert a copy to JPEG with the built-in `sips` tool first.
+      if (/\.hei[cf]$/i.test(file) && process.platform === "darwin") {
+        temporary = path.join(os.tmpdir(), `gsauto-${process.pid}-${id}-${n}.jpg`);
+        execFileSync("sips", ["-s", "format", "jpeg", source, "--out", temporary], { stdio: "ignore" });
+        source = temporary;
+      }
       // rotate() applies the phone's orientation; metadata (GPS, camera) is not copied.
-      const info = await sharp(path.join(dir, file))
+      const info = await sharp(source)
         .rotate()
         .resize({ width: MAX_PHOTO_WIDTH, withoutEnlargement: true })
         .webp({ quality: 80 })
         .toFile(path.join(outDir, `${n}.webp`));
       images.push({ src: `/images/stock/${slugDir}/${n}.webp`, alt: `${alt} – ${images.length + 1}`, width: info.width, height: info.height, kind: "official" });
     } catch (error) {
+      failed = true;
       warn(`${id}: could not read photo "${file}" (${(error as Error).message.split("\n")[0]}). Save it as JPG and run the import again.`);
+    } finally {
+      if (temporary) fs.rmSync(temporary, { force: true });
     }
   }
-  cache[id] = { signature, images };
+  // A failed photo is retried (and reported again) on the next import.
+  cache[id] = { signature: failed ? `${signature}|failed` : signature, images };
   return images;
 }
 
