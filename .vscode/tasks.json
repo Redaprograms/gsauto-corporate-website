@@ -1,0 +1,25 @@
+{
+  // GSAUTO website: run these from VS Code with Terminal > Run Task...
+  // (or Cmd+Shift+B for the first one). Then open http://localhost:3002.
+  // Running a task again asks to restart it: choose "Terminate Task".
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Website: update from Excel and start",
+      "detail": "Read the stock list and car photos, rebuild, then run the site at http://localhost:3002",
+      "type": "shell",
+      "command": "npm run site",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "panel": "dedicated", "reveal": "always", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: start (no rebuild)",
+      "detail": "Just run the last build at http://localhost:3002",
+      "type": "shell",
+      "command": "npm run start -- -p 3002",
+      "presentation": { "panel": "dedicated", "reveal": "always", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

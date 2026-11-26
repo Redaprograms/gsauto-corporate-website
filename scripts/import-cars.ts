@@ -205,6 +205,17 @@ function placeOf(value: string, id: string): { zh: string; en: string } | null {
 
 type Status = "available" | "reserved" | "hidden";
 
+/** Body type from words in the name, for models not in the dictionary yet. */
+function guessBodyType(name: string): SeriesInfo["bodyType"] {
+  if (/皮卡|pickup|双排|单排/i.test(name)) return "pickup";
+  if (/MPV|商务|七座|7座/i.test(name)) return "mpv";
+  if (/面包|客车|货车|van|厢/i.test(name)) return "van";
+  if (/轿车|三厢|sedan/i.test(name)) return "sedan";
+  if (/两厢|hatch/i.test(name)) return "hatchback";
+  if (/跑车|coupe|轿跑/i.test(name)) return "sports";
+  return "suv";
+}
+
 function statusOf(value: string): Status | null {
   const v = value.toLowerCase();
   if (/已售|售出|出库|下架|隐藏|sold|hidden/.test(v)) return "hidden";
@@ -366,15 +377,20 @@ async function main() {
       continue;
     }
 
-    const brand = BRANDS[brandZh];
     const parts = name.match(/^(.*?)\s*(\d{4})款\s*(.*)$/);
     const seriesZh = (parts?.[1] ?? name).trim();
     const trimZh = (parts?.[3] ?? "").trim();
-    const series = brand ? findSeries(brandZh, brand, seriesZh) : undefined;
-    if (!brand || !series) {
-      warn(`${id}: ${!brand ? `brand "${brandZh}"` : `model "${seriesZh}"`} is not in scripts/cars/dictionary.ts yet, car skipped.`);
-      skipped++;
-      continue;
+    // A brand or model missing from the dictionary is still shown, as written
+    // in the stock list (not translated); the note says what to add.
+    let brand = BRANDS[brandZh];
+    if (!brand) {
+      brand = brandZh;
+      warn(`${id}: brand "${brandZh}" is not in scripts/cars/dictionary.ts yet, shown as written (not translated).`);
+    }
+    let series = BRANDS[brandZh] ? findSeries(brandZh, brand, seriesZh) : undefined;
+    if (!series) {
+      series = { model: seriesZh || name, bodyType: guessBodyType(name) };
+      warn(`${id}: model "${seriesZh || name}" is not in scripts/cars/dictionary.ts yet, shown as written; body type guessed as "${series.bodyType}".`);
     }
 
     const year = num(get(row, "year")) ?? (parts?.[2] ? Number(parts[2]) : null);

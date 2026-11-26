@@ -10,6 +10,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "site": "npm run cars:import && next build && next start -p 3002",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --test --experimental-strip-types \"tests/**/*.test.ts\"",

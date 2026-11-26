@@ -52,11 +52,14 @@ function list(v: string | string[] | undefined): string[] {
 }
 
 export function brandKey(brand: string): string {
-  return brand
+  const key = brand
     .normalize("NFKD")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
+  // Names without Latin letters (e.g. a brand written only in Chinese) still
+  // need a web-safe key.
+  return key || `b${Array.from(brand, (c) => c.codePointAt(0)!.toString(36)).join("")}`;
 }
 
 /** Parse and sanitize search params. Unknown values are dropped. */

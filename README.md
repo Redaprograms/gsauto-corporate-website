@@ -17,6 +17,15 @@ npm run dev
 
 The local development URL is `http://localhost:3000`.
 
+## Running the site from VS Code
+
+Open the `gsauto-corporate-website` folder itself in VS Code (`File > Open Folder…`), not its parent folder, so VS Code finds the tasks.
+
+- **`Cmd+Shift+B`** runs **Website: update from Excel and start** (`npm run site`): it reads the stock list and the car photos, rebuilds the site, and serves it at `http://localhost:3002`. Wait for "Ready" in the terminal, then open the address. Use it after any change.
+- `Terminal > Run Task… > Website: start (no rebuild)` serves the last build without reading anything new.
+- If the site is already running, VS Code asks what to do: choose **Terminate Task** and it restarts.
+- Stop the site by clicking in its terminal and pressing **Control+C** (not Command+C), or with the bin icon of the terminal panel. "Address already in use" means the site is already running on port 3002.
+
 ## Validation
 
 ```bash
@@ -29,19 +38,51 @@ npm run build
 npm run check
 ```
 
-## Yard stock (stock list spreadsheet)
+## Yard stock: managed from the Excel file
 
-The cars come from the stock list exported from the dealer system: the newest `.xlsx` file in the project root whose name contains 车辆库存 or `inventory` (the import prints which file it read). Its 车源地 (Origin) column, when filled, is shown as the car's location; otherwise the car is shown at the Guangzhou yard. To add, change or remove cars:
+The cars on the website come from the stock list `车辆库存_广盛二手车城_2026-11-23_v2.xlsx` in the project folder (the import reads the newest `.xlsx` whose name contains 车辆库存 or `inventory`, and prints which one). **Each row is one car.** The spreadsheet is private: it is never committed (see `.gitignore`).
 
-1. Edit the spreadsheet: add a row, change a row, or delete it (status 已售 or 下架 also hides a car; 已订 shows it as Reserved).
-2. Put photos in `inventory/photos/<Stock ID>/` (see the README there).
-3. Run `npm run cars:import`, check the notes it prints, then rebuild and deploy.
+### Changing the stock
 
-The import (`scripts/import-cars.ts`) writes `src/data/stock/cars.generated.ts` and resized, metadata-free photos to `public/images/stock/`. It copies public fields only: floor prices, negotiation room, purchase dates, appraisers, plates and VINs are never read. For that reason the spreadsheet itself is not committed (see `.gitignore`).
+1. Edit the Excel file and save it:
+   - **Add a car**: add a row above the totals row (合计 / 平均). Copying an existing car's row and changing it is the easiest way.
+   - **Change a car**: edit its row (price, mileage, status…).
+   - **Remove a car**: delete its row, or set its status to 已售 (sold) or 下架 (hidden).
+2. Press `Cmd+Shift+B` in VS Code (choose **Terminate Task** if the site is running).
+3. Read the terminal: it lists any row it could not use, and why. The site keeps working with the other cars.
 
-Chinese brand, model and trim names are translated with `scripts/cars/dictionary.ts`. A car whose brand or model series is missing there is skipped until it is added; a missing trim is shown with an English trim built from the engine and gearbox. Cars without a stock ID, or with an ID already used by another car, get a temporary ID (`N` + row number) until one is added.
+### What a row needs
 
-Prices are the online price (网络标价) in yuan, shown as the price at the car's location (EXW) with an approximate conversion to the visitor's currency.
+| Column | Needed? | Notes |
+| --- | --- | --- |
+| 品牌 Brand | **Required** | e.g. 比亚迪 |
+| 车型 / 配置 Model & Trim | **Required** | Model, year, trim: e.g. `元UP 2024款 401KM 活力版` |
+| 年款 Model Year | **Required** | e.g. 2024 |
+| 表显里程 Mileage (万公里) | **Required** | 1.5 = 15,000 km |
+| 库存状态 Status | **Required** | 在厅 / 在库 = on sale, 已订 = shown as Reserved, 已售 / 下架 = not shown |
+| 车辆编号 Stock ID | Recommended | Without one (or if used twice) the car gets a temporary ID, `N` + row number, and its web address changes once an ID is added |
+| 网络标价 Online Price (万元) | Recommended | Empty: "Price on request". Shown in yuan at the car's location (EXW) with an approximate conversion to the visitor's currency |
+| 上牌日期, 出厂日期, 排量, 排放标准 / 能源, 新车指导价, 车源地 | Optional | Shown when filled. 车源地 (Origin) is the car's location, otherwise the Guangzhou yard |
+| VIN, 车牌, 销售底价, 议价空间, 采购日期, 评估师 | **Never shown** | The import never reads these columns |
+
+Brand, model and trim names are translated with `scripts/cars/dictionary.ts`. A brand or model that is not there yet is still shown, as written in the spreadsheet (not translated), and the terminal says so: add it to the dictionary for the translation. A trim that is not there is shown in English built from the engine and gearbox. Anything written in the brand and model columns is public, so never put people's names there.
+
+### Car photos
+
+Put a car's photos in `inventory/photos/<Stock ID>/`, for example `inventory/photos/A0100/`, then press `Cmd+Shift+B`. The folder name must be exactly the stock ID; the import creates a folder for every car.
+
+- JPG, PNG and iPhone HEIC all work. Photos are resized for the web and their location (GPS) data is removed.
+- They show in name order (`01.jpg`, `02.jpg`…); a photo named `cover.jpg` is shown first.
+- Deleting or replacing a photo updates the website the same way. Each website copy is named after its content, so visitors never see an old photo.
+- A car without photos shows "Photography coming soon". To show another car's photos of the same model meanwhile, put a `same-as.txt` file containing that car's stock ID in the folder: they are labelled "Representative image" until the car's own photos are added.
+- Not automatic, so check before adding: leave out the photo of the nameplate with the VIN (车辆识别代号), people, and screenshots or images with text on them. Plates are not blurred.
+- When a car with a temporary ID (`N…`) gets a real stock ID, rename its photo folder to the new ID.
+
+Original photo exports (zips) are kept outside the project, in `Documents/GSAUTO 原始照片`.
+
+### Behind the scenes
+
+`npm run cars:import` (run by `Cmd+Shift+B`) is `scripts/import-cars.ts`. It writes `src/data/stock/cars.generated.ts` and the website photos in `public/images/stock/`. Both are generated: never edit them by hand.
 
 ## Updating vehicles
 
