@@ -15316,7 +15316,36 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0018/01-df127609.webp",
+        "alt": "2017 Great Wall Wingle 5 – 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0018/02-9e05b8d5.webp",
+        "alt": "2017 Great Wall Wingle 5 – 2",
+        "width": 1707,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0018/03-93436f2c.webp",
+        "alt": "2017 Great Wall Wingle 5 – 3",
+        "width": 1707,
+        "height": 1280,
+        "kind": "official"
+      },
+      {
+        "src": "/images/stock/a0018/04-6937ce8d.webp",
+        "alt": "2017 Great Wall Wingle 5 – 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "official"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 45000,
