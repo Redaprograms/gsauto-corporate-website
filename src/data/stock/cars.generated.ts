@@ -801,7 +801,78 @@ export const stockCars: Vehicle[] = [
     "seats": 6,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0171/01-01259bb7.webp",
+        "alt": "2020 Jetour X70 – representative photo 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/02-a6ec519d.webp",
+        "alt": "2020 Jetour X70 – representative photo 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/03-4e985a1c.webp",
+        "alt": "2020 Jetour X70 – representative photo 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/04-138fc4f7.webp",
+        "alt": "2020 Jetour X70 – representative photo 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/05-6db237e5.webp",
+        "alt": "2020 Jetour X70 – representative photo 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/06-470fc6d0.webp",
+        "alt": "2020 Jetour X70 – representative photo 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/07-cdf943c6.webp",
+        "alt": "2020 Jetour X70 – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/08-99e0a126.webp",
+        "alt": "2020 Jetour X70 – representative photo 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/09-e9f182e8.webp",
+        "alt": "2020 Jetour X70 – representative photo 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0171/10-30e276f0.webp",
+        "alt": "2020 Jetour X70 – representative photo 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 41000,
@@ -1066,7 +1137,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0056/01-91d0a776.webp",
+        "alt": "2023 BYD Song Plus – representative photo 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/02-0727071c.webp",
+        "alt": "2023 BYD Song Plus – representative photo 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/03-b9aef78b.webp",
+        "alt": "2023 BYD Song Plus – representative photo 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/04-f37629b5.webp",
+        "alt": "2023 BYD Song Plus – representative photo 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/05-e052d73b.webp",
+        "alt": "2023 BYD Song Plus – representative photo 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/06-ec450a85.webp",
+        "alt": "2023 BYD Song Plus – representative photo 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/07-730aa7cb.webp",
+        "alt": "2023 BYD Song Plus – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/08-c042de63.webp",
+        "alt": "2023 BYD Song Plus – representative photo 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/09-63744e93.webp",
+        "alt": "2023 BYD Song Plus – representative photo 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/10-8cbbee4a.webp",
+        "alt": "2023 BYD Song Plus – representative photo 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 92000,
@@ -1107,7 +1249,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0056/01-91d0a776.webp",
+        "alt": "2023 BYD Song Plus – representative photo 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/02-0727071c.webp",
+        "alt": "2023 BYD Song Plus – representative photo 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/03-b9aef78b.webp",
+        "alt": "2023 BYD Song Plus – representative photo 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/04-f37629b5.webp",
+        "alt": "2023 BYD Song Plus – representative photo 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/05-e052d73b.webp",
+        "alt": "2023 BYD Song Plus – representative photo 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/06-ec450a85.webp",
+        "alt": "2023 BYD Song Plus – representative photo 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/07-730aa7cb.webp",
+        "alt": "2023 BYD Song Plus – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/08-c042de63.webp",
+        "alt": "2023 BYD Song Plus – representative photo 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/09-63744e93.webp",
+        "alt": "2023 BYD Song Plus – representative photo 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0056/10-8cbbee4a.webp",
+        "alt": "2023 BYD Song Plus – representative photo 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 105000,
@@ -2254,7 +2467,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0158/01-92c74cf2.webp",
+        "alt": "2023 Jetour Traveller – representative photo 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/02-ec6b2ce9.webp",
+        "alt": "2023 Jetour Traveller – representative photo 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/03-01eacb32.webp",
+        "alt": "2023 Jetour Traveller – representative photo 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/04-7f2b9c3a.webp",
+        "alt": "2023 Jetour Traveller – representative photo 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/05-a9d07a24.webp",
+        "alt": "2023 Jetour Traveller – representative photo 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/06-667e18be.webp",
+        "alt": "2023 Jetour Traveller – representative photo 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/07-211d77c4.webp",
+        "alt": "2023 Jetour Traveller – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/08-42dcad51.webp",
+        "alt": "2023 Jetour Traveller – representative photo 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/09-647bee6a.webp",
+        "alt": "2023 Jetour Traveller – representative photo 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0158/10-ffaa52da.webp",
+        "alt": "2023 Jetour Traveller – representative photo 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 120000,
@@ -8566,7 +8850,78 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/a0071/01-a87d9278.webp",
+        "alt": "2022 Toyota Corolla – representative photo 1",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/02-fdec2610.webp",
+        "alt": "2022 Toyota Corolla – representative photo 2",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/03-7784875f.webp",
+        "alt": "2022 Toyota Corolla – representative photo 3",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/04-a93593c1.webp",
+        "alt": "2022 Toyota Corolla – representative photo 4",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/05-9da29d36.webp",
+        "alt": "2022 Toyota Corolla – representative photo 5",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/06-3acacfd6.webp",
+        "alt": "2022 Toyota Corolla – representative photo 6",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/07-501ec377.webp",
+        "alt": "2022 Toyota Corolla – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/08-f06e3d74.webp",
+        "alt": "2022 Toyota Corolla – representative photo 8",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/09-90dd1a89.webp",
+        "alt": "2022 Toyota Corolla – representative photo 9",
+        "width": 1800,
+        "height": 2400,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/a0071/10-d60e2868.webp",
+        "alt": "2022 Toyota Corolla – representative photo 10",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 60000,
@@ -14623,7 +14978,71 @@ export const stockCars: Vehicle[] = [
     "seats": null,
     "keySpecs": [],
     "specGroups": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/images/stock/n161/01-7de3bab1.webp",
+        "alt": "2015 Landwind X7 – representative photo 1",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/02-56a42a1d.webp",
+        "alt": "2015 Landwind X7 – representative photo 2",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/03-63e0d06e.webp",
+        "alt": "2015 Landwind X7 – representative photo 3",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/04-a4093d5a.webp",
+        "alt": "2015 Landwind X7 – representative photo 4",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/05-80ec4f89.webp",
+        "alt": "2015 Landwind X7 – representative photo 5",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/06-94de3001.webp",
+        "alt": "2015 Landwind X7 – representative photo 6",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/07-f2596e90.webp",
+        "alt": "2015 Landwind X7 – representative photo 7",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/08-570e9fe4.webp",
+        "alt": "2015 Landwind X7 – representative photo 8",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      },
+      {
+        "src": "/images/stock/n161/09-651dc456.webp",
+        "alt": "2015 Landwind X7 – representative photo 9",
+        "width": 1800,
+        "height": 1350,
+        "kind": "representative"
+      }
+    ],
     "availability": "in-stock",
     "price": {
       "amount": 29800,

@@ -440,9 +440,30 @@ async function main() {
     });
   }
 
+  // Cars without their own photos can show another car's photos of the same
+  // model: put a file "same-as.txt" containing that car's stock ID (e.g. A0071)
+  // in the car's photo folder. They are marked as representative, so the
+  // website labels them "Representative image".
+  let borrowed = 0;
+  for (const car of cars) {
+    if (car.images.length) continue;
+    const file = path.join(PHOTOS_DIR, car.stock!.id, "same-as.txt");
+    if (!fs.existsSync(file)) continue;
+    const donorId = fs.readFileSync(file, "utf8").trim().split(/\s+/)[0]?.toUpperCase();
+    const donor = cars.find((c) => c.stock!.id.toUpperCase() === donorId && c.images.some((i) => i.kind === "official"));
+    if (!donor) {
+      warn(`${car.stock!.id}: same-as.txt names "${donorId}", which has no photos of its own.`);
+      continue;
+    }
+    car.images = donor.images
+      .filter((i) => i.kind === "official")
+      .map((image, i) => ({ ...image, kind: "representative" as const, alt: `${car.modelYear} ${car.brand} ${car.model} – representative photo ${i + 1}` }));
+    borrowed++;
+  }
+
   // Remove photos of cars that are no longer listed.
   if (fs.existsSync(IMAGES_DIR)) {
-    const keep = new Set(cars.filter((c) => c.images.length).map((c) => c.stock!.id.toLowerCase()));
+    const keep = new Set(cars.filter((c) => c.images.some((i) => i.kind === "official")).map((c) => c.stock!.id.toLowerCase()));
     for (const entry of fs.readdirSync(IMAGES_DIR)) {
       if (ID_PATTERN.test(entry) && !keep.has(entry)) fs.rmSync(path.join(IMAGES_DIR, entry), { recursive: true, force: true });
     }
@@ -461,7 +482,7 @@ async function main() {
   );
 
   const withPhotos = cars.filter((c) => c.images.length).length;
-  console.log(`Imported ${cars.length} cars (${withPhotos} with photos, ${cars.length - withPhotos} waiting for photos).`);
+  console.log(`Imported ${cars.length} cars (${withPhotos - borrowed} with photos, ${borrowed} with photos of the same model, ${cars.length - withPhotos} waiting for photos).`);
   if (hidden) console.log(`${hidden} sold or hidden cars not shown.`);
   if (skipped) console.log(`${skipped} rows skipped (see below).`);
   if (warnings.length) {

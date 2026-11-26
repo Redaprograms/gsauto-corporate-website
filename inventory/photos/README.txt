@@ -16,3 +16,8 @@ Put the car's photos in its folder, then run the import again.
 - iPhone HEIC photos: if the import says it cannot read one, export it as JPG.
 
 The website copies are resized and have their location (GPS) data removed.
+
+No photos yet? A car can show the photos of another car of the same model
+until its own photos arrive: put a text file "same-as.txt" in its folder
+containing that other car's stock ID (for example A0071). The website then
+labels them "Representative image". The car's own photos always win.

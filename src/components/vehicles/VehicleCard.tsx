@@ -40,6 +40,9 @@ export async function VehicleCard({ vehicle, priority }: { vehicle: Vehicle; pri
             <span className="text-xs font-medium uppercase tracking-wider">{t("noImage")}</span>
           </div>
         )}
+        {image?.kind === "representative" && (
+          <span className="absolute bottom-3 start-3 rounded-xs bg-ink-950/75 px-2 py-1 text-[0.6875rem] font-medium text-white backdrop-blur">{t("representativeImage")}</span>
+        )}
         <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-3">
           <span className="rounded-xs bg-ink-950/80 px-2 py-1 font-mono text-2xs uppercase tracking-wider text-white backdrop-blur">{vehicle.brand}</span>
           {vehicle.powertrain && (
