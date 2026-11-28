@@ -751,6 +751,9 @@
     "whatsappTip": "Chat with our export team",
     "wechat": "WeChat",
     "wechatQr": "WeChat QR code",
+    "wechatHint": "Scan with WeChat, or search our WeChat ID:",
+    "wechatPhoneHint": "On your phone? Take a screenshot, then in WeChat tap Scan and choose it from your album.",
+    "wechatAdd": "Add us on WeChat",
     "close": "Close",
     "backToTop": "Back to top"
   },

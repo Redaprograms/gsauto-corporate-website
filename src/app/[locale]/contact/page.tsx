@@ -1,8 +1,10 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { PageHero } from "@/components/ui/PageHero";
 import { InquiryForm, type InquiryPreset } from "@/components/inquiry/InquiryForm";
 import { INQUIRY_TYPES, type InquiryType } from "@/lib/inquiry/schema";
+import { WeChatIcon } from "@/components/ui/WeChatIcon";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/content/company";
 import type { Locale } from "@/i18n/locales";
@@ -37,6 +39,8 @@ export default async function ContactPage({
   const t = await getTranslations({ locale, namespace: "contact" });
   const nav = await getTranslations({ locale, namespace: "nav" });
   const tb = await getTranslations({ locale, namespace: "topbar" });
+  const dock = await getTranslations({ locale, namespace: "dock" });
+  const { wechatId, wechatQr } = company.contact;
   return (
     <div className="bg-porcelain-100">
       <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("contact") }]} />
@@ -49,6 +53,21 @@ export default async function ContactPage({
             <div className="flex gap-4"><Mail className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("email")}</dt><dd className="mt-1"><a className="text-sm hover:underline" href={`mailto:${company.contact.email}`}>{company.contact.email}</a></dd></div></div>
             <div className="flex gap-4"><WhatsAppIcon className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">WhatsApp</dt><dd className="mt-1"><a className="text-sm hover:underline" href={whatsappLink(company.contact.whatsapp)} target="_blank" rel="noreferrer">{company.contact.whatsappDisplay}</a></dd></div></div>
           </dl>
+          {wechatQr && (
+            <section aria-labelledby="wechat-title" className="mt-10 rounded-sm border border-porcelain-300 bg-white p-6">
+              <h3 id="wechat-title" className="flex items-center gap-2 font-semibold">
+                <WeChatIcon className="size-5 text-[#07c160]" />
+                {dock("wechatAdd")}
+              </h3>
+              <Image src={wechatQr} alt={dock("wechatQr")} width={600} height={600} sizes="220px" className="mt-4 w-full max-w-[220px]" />
+              {wechatId && (
+                <p className="mt-4 text-sm text-steel-500">
+                  {dock("wechatHint")} <span className="whitespace-nowrap font-mono font-medium text-ink-900 select-all" dir="ltr">{wechatId}</span>
+                </p>
+              )}
+              <p className="mt-2 text-xs leading-5 text-steel-500 lg:hidden">{dock("wechatPhoneHint")}</p>
+            </section>
+          )}
         </aside>
         <div><InquiryForm preset={preset} outcome={outcome} /></div>
       </div>

@@ -1,9 +1,10 @@
 "use client";
 
-import { ArrowUp, Mail, MessageSquareMore, Phone, X } from "lucide-react";
+import { ArrowUp, Mail, Phone, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useState, useSyncExternalStore, type ReactNode } from "react";
+import { WeChatIcon } from "@/components/ui/WeChatIcon";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/content/company";
 import { cn } from "@/lib/utils";
@@ -24,13 +25,20 @@ export function ContactDock() {
   return (
     <div className="fixed bottom-5 end-4 z-40 flex flex-col items-end gap-2.5 sm:end-5">
       {contact.wechatQr && wechatOpen && (
-        <div role="dialog" aria-label={t("wechat")} className="mb-1 w-56 rounded-sm border border-porcelain-300 bg-white p-4 text-center shadow-lift">
+        <div role="dialog" aria-label={t("wechat")} className="mb-1 w-64 rounded-sm border border-porcelain-300 bg-white p-4 text-center shadow-lift">
           <div className="flex items-center justify-between">
             <p className="text-sm font-semibold">{t("wechat")}</p>
             <button type="button" onClick={() => setWechatOpen(false)} aria-label={t("close")} className="text-steel-500 hover:text-ink-900"><X className="size-4" /></button>
           </div>
-          <Image src={contact.wechatQr} alt={t("wechatQr")} width={192} height={192} className="mt-3 w-full" />
-          {contact.wechatId && <p className="mt-2 font-mono text-xs text-steel-500">{contact.wechatId}</p>}
+          <Image src={contact.wechatQr} alt={t("wechatQr")} width={600} height={600} sizes="224px" className="mt-3 w-full" />
+          {contact.wechatId && (
+            <p className="mt-2 text-xs leading-5 text-steel-500">
+              {t("wechatHint")}
+              <br />
+              <span className="whitespace-nowrap font-mono text-sm font-medium text-ink-900 select-all" dir="ltr">{contact.wechatId}</span>
+            </p>
+          )}
+          <p className="mt-2 text-[0.6875rem] leading-4 text-steel-400 sm:hidden">{t("wechatPhoneHint")}</p>
         </div>
       )}
 
@@ -43,7 +51,7 @@ export function ContactDock() {
         </DockLink>
         {contact.wechatQr && (
           <button type="button" onClick={() => setWechatOpen((o) => !o)} aria-expanded={wechatOpen} aria-label={t("wechat")} className="flex size-12 items-center justify-center text-ink-900 transition-colors hover:bg-porcelain-200">
-            <MessageSquareMore aria-hidden="true" className="size-[1.1rem] text-[#07c160]" />
+            <WeChatIcon className="size-5 text-[#07c160]" />
           </button>
         )}
       </div>

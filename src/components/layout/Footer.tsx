@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { WeChatIcon } from "@/components/ui/WeChatIcon";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { company } from "@/content/company";
 import { Link } from "@/i18n/navigation";
@@ -11,6 +12,7 @@ export async function Footer() {
   const t = await getTranslations("footer");
   const nav = await getTranslations("nav");
   const tb = await getTranslations("topbar");
+  const dock = await getTranslations("dock");
   const year = new Date().getFullYear();
   const { contact, address } = company;
   return (
@@ -44,6 +46,9 @@ export async function Footer() {
           <li className="flex gap-3 text-sm leading-6 text-steel-200"><MapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-signal-500" /><span>{address.street}, {address.district}, {address.city}, {address.region}</span></li>
           <li><a href={`tel:${contact.phone}`} className="flex gap-3 text-sm text-steel-200 hover:text-white"><Phone aria-hidden="true" className="size-4 shrink-0 text-signal-500" /><span dir="ltr">{contact.phoneDisplay}</span></a></li>
           <li><a href={`mailto:${contact.email}`} className="flex gap-3 break-all text-sm text-steel-200 hover:text-white"><Mail aria-hidden="true" className="size-4 shrink-0 text-signal-500" />{contact.email}</a></li>
+          {contact.wechatId && (
+            <li className="flex gap-3 text-sm text-steel-200"><WeChatIcon className="size-4 shrink-0 text-signal-500" /><span>{dock("wechat")}: <span dir="ltr" className="whitespace-nowrap">{contact.wechatId}</span></span></li>
+          )}
           <li className="flex gap-3 text-sm text-steel-200"><Clock aria-hidden="true" className="size-4 shrink-0 text-signal-500" />{tb("hours")}</li>
         </FooterColumn>
       </div>

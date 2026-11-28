@@ -751,6 +751,9 @@
     "whatsappTip": "与出口团队在线沟通",
     "wechat": "微信",
     "wechatQr": "微信二维码",
+    "wechatHint": "用微信扫一扫，或搜索我们的微信号：",
+    "wechatPhoneHint": "在手机上浏览？请截图保存，然后在微信“扫一扫”中从相册选择。",
+    "wechatAdd": "添加我们的微信",
     "close": "关闭",
     "backToTop": "返回顶部"
   },

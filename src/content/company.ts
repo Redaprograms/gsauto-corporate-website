@@ -29,12 +29,11 @@ export const company = {
     phoneDisplay: "+86 190 6630 3536",
     email: "xiangaolong@guangshengqiche.com",
     /**
-     * WeChat. Not published on the legacy site. verify: supply the WeChat ID
-     * and a QR code image (e.g. /images/contact/wechat-qr.png) to show the
-     * WeChat button in the floating contact dock.
+     * Company WeChat (广盛汽车供应链), supplied by GSAUTO. Visitors scan the QR
+     * code or search the ID (the phone number) in WeChat to add the account.
      */
-    wechatId: null as string | null,
-    wechatQr: null as string | null,
+    wechatId: "+86 190 6630 3536" as string | null,
+    wechatQr: "/images/contact/wechat-qr.png" as string | null,
     hours: {
       // "9:00-18:00 Monday-Saturday" (China Standard Time, UTC+8)
       opens: "09:00",

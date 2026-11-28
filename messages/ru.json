@@ -751,6 +751,9 @@
     "whatsappTip": "Чат с экспортным отделом",
     "wechat": "WeChat",
     "wechatQr": "QR-код WeChat",
+    "wechatHint": "Отсканируйте код в WeChat или найдите наш WeChat ID:",
+    "wechatPhoneHint": "Вы с телефона? Сделайте снимок экрана, затем в WeChat нажмите «Сканировать» и выберите его из альбома.",
+    "wechatAdd": "Добавьте нас в WeChat",
     "close": "Закрыть",
     "backToTop": "Наверх"
   },
