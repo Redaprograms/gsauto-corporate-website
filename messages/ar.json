@@ -754,6 +754,7 @@
     "wechatHint": "امسح الرمز باستخدام WeChat، أو ابحث عن معرّفنا على WeChat:",
     "wechatPhoneHint": "تتصفح من هاتفك؟ التقط لقطة شاشة، ثم اضغط «مسح» في WeChat واخترها من الصور.",
     "wechatAdd": "أضفنا على WeChat",
+    "wechatScan": "امسح الرمز باستخدام WeChat لإضافتنا",
     "close": "إغلاق",
     "backToTop": "العودة إلى الأعلى"
   },

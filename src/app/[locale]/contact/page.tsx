@@ -49,23 +49,22 @@ export default async function ContactPage({
           <h2 className="text-2xl font-semibold">{t("detailsTitle")}</h2>
           <dl className="mt-6 space-y-6">
             <div className="flex gap-4"><MapPin className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{t("address")}</dt><dd className="mt-1 text-sm leading-6 text-steel-500">{company.address.street}<br />{company.address.district}, {company.address.city}, {company.address.region}</dd></div></div>
-            <div className="flex gap-4"><Phone className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("phone")}</dt><dd className="mt-1"><a className="text-sm hover:underline" href={`tel:${company.contact.phone}`}>{company.contact.phoneDisplay}</a></dd></div></div>
+            <div className="flex gap-4"><Phone className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("phone")}</dt><dd className="mt-1"><a className="text-sm hover:underline" dir="ltr" href={`tel:${company.contact.phone}`}>{company.contact.phoneDisplay}</a></dd></div></div>
             <div className="flex gap-4"><Mail className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("email")}</dt><dd className="mt-1"><a className="text-sm hover:underline" href={`mailto:${company.contact.email}`}>{company.contact.email}</a></dd></div></div>
-            <div className="flex gap-4"><WhatsAppIcon className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">WhatsApp</dt><dd className="mt-1"><a className="text-sm hover:underline" href={whatsappLink(company.contact.whatsapp)} target="_blank" rel="noreferrer">{company.contact.whatsappDisplay}</a></dd></div></div>
+            <div className="flex gap-4"><WhatsAppIcon className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">WhatsApp</dt><dd className="mt-1"><a className="text-sm hover:underline" dir="ltr" href={whatsappLink(company.contact.whatsapp)} target="_blank" rel="noreferrer">{company.contact.whatsappDisplay}</a></dd></div></div>
+            {wechatId && (
+              <div className="flex gap-4"><WeChatIcon className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{dock("wechat")}</dt><dd className="mt-1 text-sm select-all" dir="ltr">{wechatId}</dd></div></div>
+            )}
           </dl>
           {wechatQr && (
-            <section aria-labelledby="wechat-title" className="mt-10 rounded-sm border border-porcelain-300 bg-white p-6">
+            <section aria-labelledby="wechat-title" className="mt-8 flex flex-col items-center rounded-sm border border-porcelain-300 bg-white px-6 py-8 text-center">
               <h3 id="wechat-title" className="flex items-center gap-2 font-semibold">
                 <WeChatIcon className="size-5 text-[#07c160]" />
                 {dock("wechatAdd")}
               </h3>
-              <Image src={wechatQr} alt={dock("wechatQr")} width={600} height={600} sizes="220px" className="mt-4 w-full max-w-[220px]" />
-              {wechatId && (
-                <p className="mt-4 text-sm text-steel-500">
-                  {dock("wechatHint")} <span className="whitespace-nowrap font-mono font-medium text-ink-900 select-all" dir="ltr">{wechatId}</span>
-                </p>
-              )}
-              <p className="mt-2 text-xs leading-5 text-steel-500 lg:hidden">{dock("wechatPhoneHint")}</p>
+              <Image src={wechatQr} alt={dock("wechatQr")} width={600} height={600} sizes="200px" className="mt-5 size-[200px]" />
+              <p className="mt-4 text-sm text-steel-500">{dock("wechatScan")}</p>
+              <p className="mt-2 max-w-[260px] text-xs leading-5 text-steel-500 lg:hidden">{dock("wechatPhoneHint")}</p>
             </section>
           )}
         </aside>
