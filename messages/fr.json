@@ -638,6 +638,7 @@
     "legal": "Mentions légales",
     "privacy": "Politique de confidentialité",
     "imageCredits": "Crédits photo",
+    "madeBy": "Site réalisé par <author>{name}</author> · Besoin d’un site web ? Contactez-moi sur LinkedIn",
     "sitemap": "Plan du site",
     "rights": "© {year} {company}. Tous droits réservés.",
     "bodyTypes": "Types de carrosserie",

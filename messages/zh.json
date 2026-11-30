@@ -638,6 +638,7 @@
     "legal": "法律信息",
     "privacy": "隐私声明",
     "imageCredits": "图片版权",
+    "madeBy": "网站由 <author>{name}</author> 设计开发 · 需要建站？欢迎通过领英联系我",
     "sitemap": "网站地图",
     "rights": "© {year} {company}。保留所有权利。",
     "bodyTypes": "车身类型",

@@ -8,6 +8,12 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { BUY_ITEMS, COMPANY_ITEMS } from "./nav-items";
 import { Wordmark } from "./Wordmark";
 
+/** Credit line at the very bottom of every page. */
+const WEBSITE_AUTHOR = {
+  name: "Mohamed Reda Abbassi",
+  url: "https://www.linkedin.com/in/mohamedredaabbassi/",
+};
+
 export async function Footer() {
   const t = await getTranslations("footer");
   const nav = await getTranslations("nav");
@@ -53,13 +59,25 @@ export async function Footer() {
         </FooterColumn>
       </div>
       <div className="relative border-t border-white/10">
-        <div className="container-site flex flex-col gap-4 py-6 text-xs text-steel-400 sm:flex-row sm:items-center sm:justify-between">
-          <p>{t("rights", { year, company: company.legalName })}</p>
+        {/* pe-20: room for the floating contact buttons, which sit over the page's end edge. */}
+        <div className="container-site flex flex-col gap-4 py-6 text-xs text-steel-400 max-[1600px]:pe-20 sm:flex-row sm:items-center sm:justify-between">
+          <p>{t("rights", { year, company: company.legalName.replace(/\.$/, "") /* the message adds its own full stop */ })}</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-white">{t("privacy")}</Link>
             <Link href="/credits" className="hover:text-white">{t("imageCredits")}</Link>
           </div>
         </div>
+      </div>
+      <div className="relative border-t border-white/5">
+        <p className="container-site py-4 text-xs text-steel-500 max-sm:pe-20 sm:text-center">
+          <a href={WEBSITE_AUTHOR.url} target="_blank" rel="noopener" className="transition-colors hover:text-white">
+            {t.rich("madeBy", {
+              name: WEBSITE_AUTHOR.name,
+              // <bdi>: a Latin name inside Arabic text keeps its own direction.
+              author: (chunks) => <bdi className="font-medium text-steel-300">{chunks}</bdi>,
+            })}
+          </a>
+        </p>
       </div>
     </footer>
   );

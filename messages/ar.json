@@ -638,6 +638,7 @@
     "legal": "قانوني",
     "privacy": "إشعار الخصوصية",
     "imageCredits": "حقوق الصور",
+    "madeBy": "تصميم وتطوير الموقع: <author>{name}</author> · تحتاج إلى موقع إلكتروني؟ تواصل معي عبر LinkedIn",
     "sitemap": "خريطة الموقع",
     "rights": "© {year} {company}. جميع الحقوق محفوظة.",
     "bodyTypes": "أنواع الهياكل",

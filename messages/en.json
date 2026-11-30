@@ -638,6 +638,7 @@
     "legal": "Legal",
     "privacy": "Privacy notice",
     "imageCredits": "Image credits",
+    "madeBy": "Website by <author>{name}</author> · Need a website? Contact me on LinkedIn",
     "sitemap": "Sitemap",
     "rights": "© {year} {company}. All rights reserved.",
     "bodyTypes": "Body types",
