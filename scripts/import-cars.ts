@@ -50,7 +50,13 @@ const PHOTO_CACHE = path.join(root, "inventory", ".photo-cache.json");
 const OUTPUT = path.join(root, "src", "data", "stock", "cars.generated.ts");
 
 const PHOTO_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif", ".avif", ".tif", ".tiff"]);
-const MAX_PHOTO_WIDTH = 1800;
+// Website copies: wide enough for the gallery on a large retina screen; the
+// site serves smaller versions to phones. Changing any of these re-makes
+// every photo on the next import (they are part of PHOTO_SETTINGS).
+const MAX_PHOTO_WIDTH = 1600;
+const PHOTO_QUALITY = 75;
+const PHOTO_EFFORT = 6;
+const PHOTO_SETTINGS = `w${MAX_PHOTO_WIDTH}q${PHOTO_QUALITY}e${PHOTO_EFFORT}`;
 const ID_PATTERN = /^[A-Za-z0-9-]{1,20}$/;
 
 const warnings: string[] = [];
@@ -252,12 +258,13 @@ async function processPhotos(id: string, alt: string, cache: PhotoCache): Promis
     return [];
   }
 
-  const signature = files
-    .map((f) => {
+  const signature = [
+    PHOTO_SETTINGS,
+    ...files.map((f) => {
       const stat = fs.statSync(path.join(dir, f));
       return `${f}:${stat.size}:${stat.mtimeMs}`;
-    })
-    .join("|");
+    }),
+  ].join("|");
   const cached = cache[id];
   if (cached && cached.signature === signature && cached.images.every((img) => fs.existsSync(path.join(root, "public", img.src)))) {
     return cached.images.map((img, i) => ({ ...img, alt: `${alt} – ${i + 1}` }));
@@ -283,7 +290,7 @@ async function processPhotos(id: string, alt: string, cache: PhotoCache): Promis
       const { data, info } = await sharp(source)
         .rotate()
         .resize({ width: MAX_PHOTO_WIDTH, withoutEnlargement: true })
-        .webp({ quality: 80 })
+        .webp({ quality: PHOTO_QUALITY, effort: PHOTO_EFFORT })
         .toBuffer({ resolveWithObject: true });
       // The name carries a hash of the content, so a changed photo gets a new
       // address and browsers and image caches never show the old one.
