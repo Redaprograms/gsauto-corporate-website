@@ -27,7 +27,7 @@ export const company = {
     whatsappDisplay: "+86 133 1889 4057",
     phone: "+8619066303536",
     phoneDisplay: "+86 190 6630 3536",
-    email: "xiangaolong@guangshengqiche.com",
+    email: "xiangaolong@guangshengqiche.cn",
     /**
      * Company WeChat (广盛汽车供应链), supplied by GSAUTO. Visitors scan the QR
      * code or search the ID (the phone number) in WeChat to add the account.
