@@ -98,6 +98,14 @@ Original photo exports (zips) are kept outside the project, in `Documents/GSAUTO
 
 `npm run cars:import` (run by `Cmd+Shift+B`) is `scripts/import-cars.ts`. It writes `src/data/stock/cars.generated.ts` and the website photos in `public/images/stock/`. Both are generated: never edit them by hand.
 
+## Stores (car dealers at the base)
+
+The Stores page (`/stores`) lists the dealers selling at the base, each with its own page and cars.
+
+- **Which store sells a car:** the stock list's **门店 (Store)** column. Every car whose 门店 matches a store's `stockListName` appears on that store's page, and its car page shows the store.
+- **Adding a real store:** add it to `src/data/stores.ts` (names, description, city, the year it started if known, and the exact 门店 text), optionally a logo in `public/images/stores/`, then write that 门店 text in the store's rows of the Excel file and press `Cmd+Shift+B`.
+- **Example stores** ("Example Store 1–4") show groups of cars by brand to preview the design. Like all sample content they appear only on this computer (`SHOW_SAMPLE_DATA=true`), never on the live site. Delete them from `src/data/stores.ts` once real stores are listed.
+
 ## Updating vehicles
 
 Catalog models (new cars sourced to order) are maintained in `src/data/vehicles/index.ts`. Each vehicle should use a stable slug and omit unverified prices, specifications, stock quantities and availability claims.

@@ -110,7 +110,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2024款 401KM 活力版",
       "reserved": false,
       "msrpCny": 99800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -222,7 +223,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元PLUS 2024款 荣耀版 510KM 超越型",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -334,7 +336,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2016款 双擎 1.8L E-CVT领先版",
       "reserved": false,
       "msrpCny": 143800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -446,7 +449,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 PLUS 2021款 1.6T DCT地 5座",
       "reserved": false,
       "msrpCny": 127000,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -558,7 +562,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2024款 401KM 领先型",
       "reserved": false,
       "msrpCny": 109800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -670,7 +675,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "长安 CS75PLUS 2024款 CS75 PLUS 第三代 冠军版 1.5T 智驾劲航型",
       "reserved": false,
       "msrpCny": 129900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -782,7 +788,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 TNGA 1.5L CVT进取版",
       "reserved": false,
       "msrpCny": 113800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -894,7 +901,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 2020款 1.5T DCT悦行版 6座",
       "reserved": false,
       "msrpCny": 104900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1006,7 +1014,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2025款 智驾版 401KM 活力版",
       "reserved": false,
       "msrpCny": 99800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1118,7 +1127,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2019款 双擎 1.8H E-CVT进取版 国VI",
       "reserved": false,
       "msrpCny": 133800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1230,7 +1240,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 宋PLUS新能源 2023款 冠军版 DM-i 150KM 旗舰PLUS",
       "reserved": false,
       "msrpCny": 179800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1342,7 +1353,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 宋PLUS新能源 2023款 冠军版 EV 520KM 旗舰型",
       "reserved": false,
       "msrpCny": 189800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1454,7 +1466,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "金杯 大海狮 2018款 2.4L大海狮W手动11座豪华型4RB2",
       "reserved": false,
       "msrpCny": 117800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1566,7 +1579,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 e2 2021款 尊贵型",
       "reserved": false,
       "msrpCny": 121800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1678,7 +1692,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2024款 401KM 超越型",
       "reserved": false,
       "msrpCny": 119800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1790,7 +1805,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊贵版",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -1902,7 +1918,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2021款 双擎 1.8H E-CVT进取版",
       "reserved": false,
       "msrpCny": 133800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2014,7 +2031,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉双擎E+ 2019款 1.8L E-CVT领先版",
       "reserved": false,
       "msrpCny": 209800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2126,7 +2144,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2025款 智驾版 401KM 活力版",
       "reserved": false,
       "msrpCny": 99800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2224,7 +2243,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 双擎 1.8H E-CVT豪华版",
       "reserved": false,
       "msrpCny": 142800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2336,7 +2356,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 PLUS 2025款 1.5T 豪华版 7座",
       "reserved": false,
       "msrpCny": 122900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2448,7 +2469,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 PLUS 2025款 冠军版 1.5T DCT冠军MAX 7座",
       "reserved": false,
       "msrpCny": 121900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2560,7 +2582,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 旅行者 2023款 2.0T 四驱穿越PRO+",
       "reserved": false,
       "msrpCny": 179900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2672,7 +2695,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "九龙 A6 2018款 2.0T豪华型",
       "reserved": false,
       "msrpCny": 229800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2784,7 +2808,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 海狮05 2025款 DM-i 智驾版 115KM旗舰型",
       "reserved": false,
       "msrpCny": 132800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -2899,7 +2924,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3011,7 +3037,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2012款 炫装版 1.6L 自动GL",
       "reserved": false,
       "msrpCny": 140800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3123,7 +3150,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "埃安 AION S 2019款 AionS 炫 630",
       "reserved": false,
       "msrpCny": 153800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3235,7 +3263,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "埃安 AION S 2019款 AionS 炫 630",
       "reserved": false,
       "msrpCny": 153800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3350,7 +3379,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3462,7 +3492,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 双擎 1.8H E-CVT领先版",
       "reserved": false,
       "msrpCny": 136800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3574,7 +3605,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 宋PLUS新能源 2021款 EV 旗舰型",
       "reserved": false,
       "msrpCny": 203800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3686,7 +3718,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元PLUS 2022款 510KM 旗舰型PLUS",
       "reserved": false,
       "msrpCny": 167800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3798,7 +3831,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "宝骏 悦也Plus 2024款 悦也PLUS 智尊版",
       "reserved": false,
       "msrpCny": 103800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -3910,7 +3944,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 海狮06 2025款 新能源 EV 605领航Pro版",
       "reserved": false,
       "msrpCny": 153800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4022,7 +4057,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 PLUS 2025款 1.5T 豪华澎湃版 5座",
       "reserved": false,
       "msrpCny": 127900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4127,7 +4163,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "金杯 大海狮 2016款 2.4L大海狮W标准型",
       "reserved": false,
       "msrpCny": 107800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4239,7 +4276,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "福田 风景G9 2017款 2.4L汽油商运版长轴13座4G69",
       "reserved": false,
       "msrpCny": 109800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4351,7 +4389,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X90 2021款 1.6T DCT影尊版 5座",
       "reserved": false,
       "msrpCny": 125900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4463,7 +4502,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 海狮05 EV 2025款 520KM智航版",
       "reserved": false,
       "msrpCny": 127800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4575,7 +4615,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2024款 401KM 领先型",
       "reserved": false,
       "msrpCny": 109800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4687,7 +4728,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 宋PLUS新能源 2023款 冠军版 EV 520KM 豪华型",
       "reserved": false,
       "msrpCny": 169800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4799,7 +4841,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2017款 改款 185T CVT新锐版 国VI",
       "reserved": false,
       "msrpCny": 117800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -4911,7 +4954,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 秦新能源 2021款 出行版",
       "reserved": false,
       "msrpCny": 165800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5023,7 +5067,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌双擎E+ 2019款 1.8PH GS CVT精英天窗版 国VI",
       "reserved": false,
       "msrpCny": 212800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5135,7 +5180,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 RAV4荣放 2015款 2.0L CVT两驱风尚版",
       "reserved": false,
       "msrpCny": 199800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5254,7 +5300,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2017款 改款 1.6L S-CVT GL",
       "reserved": false,
       "msrpCny": 115800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5366,7 +5413,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "哈弗 H6 Coupe 2015款 蓝标 2.0T 自动两驱都市型",
       "reserved": false,
       "msrpCny": 151800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5478,7 +5526,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 旅行者 2023款 1.5T 两驱发现PRO",
       "reserved": false,
       "msrpCny": 149900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5590,7 +5639,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "马自达 CX-5 2015款 2.0L 自动两驱舒适型",
       "reserved": false,
       "msrpCny": 183800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5702,7 +5752,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 PLUS 2023款 1.5T DCT自强PRO+ 7座",
       "reserved": false,
       "msrpCny": 122900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5814,7 +5865,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2016款 1.6G CVT精英版",
       "reserved": false,
       "msrpCny": 124800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -5926,7 +5978,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 旅行者 2025款 1.5TD DCT两驱探索+",
       "reserved": false,
       "msrpCny": 149900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6038,7 +6091,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 旅行者C-DM 2024款 C-DM 129KM 林野版",
       "reserved": false,
       "msrpCny": 189900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6150,7 +6204,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 TNGA 1.5L CVT进取版",
       "reserved": false,
       "msrpCny": 113800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6262,7 +6317,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X70 2019款 1.5T DCT悦行版",
       "reserved": false,
       "msrpCny": 101900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6374,7 +6430,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 双擎 1.8H E-CVT领先版",
       "reserved": false,
       "msrpCny": 136800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6479,7 +6536,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊享版",
       "reserved": false,
       "msrpCny": 129800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6591,7 +6649,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 RAV4荣放 2013款 2.5L 自动四驱尊贵版",
       "reserved": false,
       "msrpCny": 272800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6703,7 +6762,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元PLUS 2025款 智驾版 510KM 卓越型",
       "reserved": false,
       "msrpCny": 145800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6815,7 +6875,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2024款 1.2T 精英版",
       "reserved": false,
       "msrpCny": 128800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -6927,7 +6988,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "哈弗 H6 Coupe 2016款 蓝标 1.5T 自动两驱都市型",
       "reserved": false,
       "msrpCny": 119000,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7039,7 +7101,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 海狮05 EV 2025款 520KM智航版",
       "reserved": false,
       "msrpCny": 127800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7151,7 +7214,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "阿维塔 07 2024款 Max增程探索版",
       "reserved": false,
       "msrpCny": 259900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7263,7 +7327,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "汉腾汽车 汉腾X7 2016款 2.0T DCT尊享型",
       "reserved": false,
       "msrpCny": 129800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7375,7 +7440,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 RAV4荣放 2013款 2.5L 自动四驱精英版",
       "reserved": false,
       "msrpCny": 239800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7487,7 +7553,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2023款 智能电混双擎 1.8L 领先版",
       "reserved": false,
       "msrpCny": 133800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7599,7 +7666,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 秦PLUS 2023款 冠军版 EV 420KM超越型",
       "reserved": false,
       "msrpCny": 136800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7711,7 +7779,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "埃安 AION S 2020款 Aion S 魅 530",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7823,7 +7892,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "起亚 索兰托 2015款 L 2.0T 汽油4WD标准版 7座 国V",
       "reserved": false,
       "msrpCny": 290400,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -7935,7 +8005,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "深蓝汽车 深蓝SL03 2024款 530Max纯电版",
       "reserved": false,
       "msrpCny": 163900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8047,7 +8118,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊享版",
       "reserved": false,
       "msrpCny": 129800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8159,7 +8231,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2014款 1.8L CVT GLX-i",
       "reserved": false,
       "msrpCny": 150800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8271,7 +8344,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "现代 北京ix35 2019款 2.0L 自动两驱智勇・畅享版 国VI",
       "reserved": false,
       "msrpCny": 139900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8383,7 +8457,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 山海T2 2024款 C-DM 1.5T 129KM 林野版",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8495,7 +8570,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2023款 1.2T 先锋版",
       "reserved": false,
       "msrpCny": 122800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8607,7 +8683,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "哪吒汽车 哪吒U 2021款 Pro 400 行业定制版",
       "reserved": false,
       "msrpCny": 126800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8719,7 +8796,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 汉兰达 2012款 2.7L 两驱7座豪华版",
       "reserved": false,
       "msrpCny": 298800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8831,7 +8909,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2022款 1.2T S-CVT先锋PLUS版",
       "reserved": false,
       "msrpCny": 122800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -8943,7 +9022,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2022款 1.2T S-CVT先锋PLUS版",
       "reserved": false,
       "msrpCny": 122800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9055,7 +9135,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 双擎 1.8H E-CVT领先版",
       "reserved": false,
       "msrpCny": 136800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9167,7 +9248,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2022款 TNGA 1.5L CVT先锋版",
       "reserved": false,
       "msrpCny": 119800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9279,7 +9361,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 雷凌 2022款 TNGA 1.5L CVT进取版",
       "reserved": false,
       "msrpCny": 113800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9391,7 +9474,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "众泰 SR9 2017款 2.0T 自动极致之光版",
       "reserved": false,
       "msrpCny": 141800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9503,7 +9587,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "欧拉 好猫 2022款 莫兰迪版 400km标准续航 尊贵型 磷酸铁锂",
       "reserved": false,
       "msrpCny": 151000,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9615,7 +9700,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "奇瑞 瑞虎8 2022款 1.5TCI 自动尊崇版 5座",
       "reserved": false,
       "msrpCny": 157900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9727,7 +9813,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊贵版",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9839,7 +9926,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "长城 炮 2020款 2.0T商用版自动柴油四驱精英型标箱GW4D20M",
       "reserved": false,
       "msrpCny": 130800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -9951,7 +10039,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊贵版",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10063,7 +10152,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊贵版",
       "reserved": false,
       "msrpCny": 139800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10175,7 +10265,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "大众 途铠 2023款 改款 1.5L 自动风尚版",
       "reserved": false,
       "msrpCny": 128900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10287,7 +10378,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "大众 探影 2021款 1.5L 自动 悦智联版",
       "reserved": false,
       "msrpCny": 140900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10399,7 +10491,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "大众 探影 2023款 200TSI DSG R-Line智联版",
       "reserved": false,
       "msrpCny": 146900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10511,7 +10604,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 锋兰达 2022款 2.0L CVT豪华版",
       "reserved": false,
       "msrpCny": 149800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10623,7 +10717,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "丰田 卡罗拉 2021款 1.2T S-CVT 精英版",
       "reserved": false,
       "msrpCny": 127800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10735,7 +10830,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "长安 CS75PLUS 2021款 CS75 PLUS 1.5T 自动豪华型 国VI",
       "reserved": false,
       "msrpCny": 124900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10847,7 +10943,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "捷途 X90 PLUS 2024款 1.6TD DCT别墅 5座",
       "reserved": false,
       "msrpCny": 119900,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -10959,7 +11056,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "本田 冠道 2017款 370TURBO 两驱豪华版",
       "reserved": false,
       "msrpCny": 279800,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11074,7 +11172,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东清远",
         "en": "Qingyuan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11175,7 +11274,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东佛山",
         "en": "Foshan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11290,7 +11390,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "浙江衢州",
         "en": "Quzhou, Zhejiang"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11405,7 +11506,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11513,7 +11615,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11628,7 +11731,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "四川凉山",
         "en": "Liangshan, Sichuan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11743,7 +11847,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "山东济南",
         "en": "Jinan, Shandong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11858,7 +11963,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "浙江嘉兴",
         "en": "Jiaxing, Zhejiang"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -11973,7 +12079,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "浙江嘉兴",
         "en": "Jiaxing, Zhejiang"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12088,7 +12195,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12203,7 +12311,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12318,7 +12427,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江苏无锡",
         "en": "Wuxi, Jiangsu"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12426,7 +12536,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江苏无锡",
         "en": "Wuxi, Jiangsu"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12534,7 +12645,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12649,7 +12761,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12764,7 +12877,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12851,7 +12965,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -12966,7 +13081,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13074,7 +13190,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江西抚州",
         "en": "Fuzhou, Jiangxi"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13182,7 +13299,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "四川广元",
         "en": "Guangyuan, Sichuan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13297,7 +13415,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东韶关",
         "en": "Shaoguan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13412,7 +13531,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "安徽合肥",
         "en": "Hefei, Anhui"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13527,7 +13647,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13635,7 +13756,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13743,7 +13865,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13858,7 +13981,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -13973,7 +14097,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东河源",
         "en": "Heyuan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14088,7 +14213,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南衡阳",
         "en": "Hengyang, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14196,7 +14322,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东河源",
         "en": "Heyuan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14304,7 +14431,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东惠州",
         "en": "Huizhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14412,7 +14540,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东东莞",
         "en": "Dongguan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14520,7 +14649,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东东莞",
         "en": "Dongguan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14628,7 +14758,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14736,7 +14867,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广西玉林",
         "en": "Yulin, Guangxi"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14844,7 +14976,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -14959,7 +15092,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南常德",
         "en": "Changde, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15067,7 +15201,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15182,7 +15317,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15297,7 +15433,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15412,7 +15549,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东清远",
         "en": "Qingyuan, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15520,7 +15658,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "河南安阳",
         "en": "Anyang, Henan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15628,7 +15767,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15736,7 +15876,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15844,7 +15985,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "河南濮阳",
         "en": "Puyang, Henan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -15952,7 +16094,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "河南濮阳",
         "en": "Puyang, Henan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16060,7 +16203,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "山东威海",
         "en": "Weihai, Shandong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16168,7 +16312,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "河南安阳",
         "en": "Anyang, Henan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16276,7 +16421,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16384,7 +16530,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16492,7 +16639,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16600,7 +16748,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16708,7 +16857,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "浙江温州",
         "en": "Wenzhou, Zhejiang"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16816,7 +16966,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -16924,7 +17075,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17032,7 +17184,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17140,7 +17293,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "山东青岛",
         "en": "Qingdao, Shandong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17248,7 +17402,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17356,7 +17511,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17464,7 +17620,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17569,7 +17726,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 宋 2017款 盖世升级版 1.5TID 自动舒适型",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17677,7 +17835,8 @@ export const stockCars: Vehicle[] = [
       "location": {
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
-      }
+      },
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17782,7 +17941,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "本田 XR-V 2021款 1.5L CVT经典版",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17887,7 +18047,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2016款 2.0T 全景尊贵版",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -17992,7 +18153,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "众泰 T600 Coupe 2017款 1.5T 自动豪华型",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -18097,7 +18259,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "陆风 X7 2017款 2.0T 全景尊享版",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -18204,7 +18367,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "比亚迪 元UP 2025款",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",
@@ -18311,7 +18475,8 @@ export const stockCars: Vehicle[] = [
       "originalName": "奇瑞 iCAR 03 2024款",
       "reserved": false,
       "msrpCny": null,
-      "location": null
+      "location": null,
+      "store": "广盛二手车城"
     },
     "source": {
       "origin": "inventory",

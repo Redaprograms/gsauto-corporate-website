@@ -65,7 +65,7 @@ const warn = (message: string) => warnings.push(message);
 
 // --------------------------------------------------------------------------- columns
 
-type Column = "no" | "id" | "brand" | "name" | "year" | "registered" | "manufactured" | "mileage" | "engine" | "emission" | "price" | "msrp" | "status" | "origin";
+type Column = "no" | "id" | "brand" | "name" | "year" | "registered" | "manufactured" | "mileage" | "engine" | "emission" | "price" | "msrp" | "status" | "origin" | "store";
 
 /** Header text (English line or Chinese line of the bilingual header) → column. */
 const HEADERS: Record<Column, string[]> = {
@@ -83,6 +83,7 @@ const HEADERS: Record<Column, string[]> = {
   msrp: ["new msrp", "新车指导价(万元)", "新车指导价"],
   status: ["status", "库存状态"],
   origin: ["origin", "车源地"],
+  store: ["store", "门店"],
 };
 const REQUIRED: Column[] = ["brand", "name", "year", "mileage", "price", "status"];
 
@@ -463,6 +464,8 @@ async function main() {
         reserved: status === "reserved",
         msrpCny: msrp && msrp > 0 ? Math.round(msrp * units.msrp) : null,
         location: placeOf(text(get(row, "origin")), id),
+        // The store (门店) selling the car: links it to its store page (src/data/stores.ts).
+        store: text(get(row, "store")) || null,
       },
       source: { origin: "inventory", retrievedAt: updatedAt },
     });

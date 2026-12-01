@@ -9,6 +9,7 @@
   "nav": {
     "home": "Home",
     "vehicles": "Vehicles",
+    "stores": "Stores",
     "services": "Services",
     "global": "Global",
     "about": "About",
@@ -1065,5 +1066,22 @@
     "unsaveLabel": "Remove {vehicle} from your list",
     "headerLink": "Saved vehicles ({count})",
     "metaTitle": "Saved vehicles"
+  },
+  "stores": {
+    "metaTitle": "Stores",
+    "title": "Stores at our base",
+    "lead": "Car dealers selling at the GSAUTO export base in Guangzhou. GSAUTO handles the export documents and shipping for all of their cars.",
+    "enter": "Enter the store",
+    "verified": "Verified",
+    "example": "Example",
+    "since": "Since {year}",
+    "listed": "{count, plural, one {# car listed} other {# cars listed}}",
+    "storeCars": "Cars from this store",
+    "empty": "This store has no cars listed right now.",
+    "soldBy": "Store",
+    "ask": "Ask about this store's cars",
+    "askMessage": "Hello GSAUTO, I'm interested in the cars of {store}. {url}",
+    "quote": "Request a quote",
+    "viewAll": "See all {count} cars"
   }
 }

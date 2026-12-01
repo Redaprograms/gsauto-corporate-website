@@ -9,6 +9,7 @@
   "nav": {
     "home": "首页",
     "vehicles": "车型",
+    "stores": "车行",
     "services": "服务",
     "global": "全球业务",
     "about": "关于我们",
@@ -1065,5 +1066,22 @@
     "unsaveLabel": "取消收藏 {vehicle}",
     "headerLink": "已收藏车辆（{count}）",
     "metaTitle": "已收藏车辆"
+  },
+  "stores": {
+    "metaTitle": "车行",
+    "title": "基地车行",
+    "lead": "在广盛广州出口基地经营的车行。所有车辆的出口手续和运输由广盛统一办理。",
+    "enter": "进入车行",
+    "verified": "已认证",
+    "example": "示例",
+    "since": "{year} 年起",
+    "listed": "在售 {count} 辆",
+    "storeCars": "该车行的车辆",
+    "empty": "该车行暂无在售车辆。",
+    "soldBy": "所属车行",
+    "ask": "咨询该车行车辆",
+    "askMessage": "您好 GSAUTO，我对 {store} 的车辆感兴趣。{url}",
+    "quote": "询价",
+    "viewAll": "查看全部 {count} 辆车"
   }
 }

@@ -8,6 +8,8 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/Button";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { Gallery } from "@/components/vehicles/Gallery";
+import { localized, storeOf } from "@/lib/stores";
+import { Link } from "@/i18n/navigation";
 import { SaveButton } from "@/components/vehicles/SaveButton";
 import { ShareButton } from "@/components/vehicles/ShareButton";
 import { VehicleCard } from "@/components/vehicles/VehicleCard";
@@ -100,6 +102,8 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   const representative = vehicle.images.some((i) => i.kind === "representative");
   const km = stock?.mileageKm != null ? sl("km", { km: formatNumber(locale, stock.mileageKm) }) : null;
   const location = stockLocation(vehicle, locale) ?? sl("yard");
+  const store = storeOf(vehicle);
+  const stt = await getTranslations({ locale, namespace: "stores" });
 
   const highlights = (
     stock
@@ -224,6 +228,12 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                   {km && <Row label={sl("labels.mileage")} value={km} />}
                   {stock.registered && <Row label={sl("labels.registered")} value={monthYear(stock.registered)} />}
                   <Row label={sl("labels.location")} value={location} />
+                  {store && (
+                    <Row
+                      label={stt("soldBy")}
+                      value={<Link href={`/stores/${store.slug}`} className="text-signal-600 underline-offset-4 hover:underline">{localized(store.name, locale)}</Link>}
+                    />
+                  )}
                 </>
               ) : (
                 vehicle.modelYear && <Row label={t("modelYear")} value={String(vehicle.modelYear)} />
@@ -339,7 +349,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   );
 }
 
-function Row({ label, value }: { label: string; value: string }) {
+function Row({ label, value }: { label: string; value: React.ReactNode }) {
   return (
     <div className="flex justify-between gap-4 py-3.5 text-sm">
       <dt className="text-steel-500">{label}</dt>

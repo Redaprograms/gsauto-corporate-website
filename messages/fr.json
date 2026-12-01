@@ -9,6 +9,7 @@
   "nav": {
     "home": "Accueil",
     "vehicles": "Véhicules",
+    "stores": "Concessionnaires",
     "services": "Services",
     "global": "International",
     "about": "À propos",
@@ -1065,5 +1066,22 @@
     "unsaveLabel": "Retirer {vehicle} de votre liste",
     "headerLink": "Véhicules enregistrés ({count})",
     "metaTitle": "Véhicules enregistrés"
+  },
+  "stores": {
+    "metaTitle": "Concessionnaires",
+    "title": "Concessionnaires de notre base",
+    "lead": "Les concessionnaires présents sur la base d’exportation GSAUTO à Guangzhou. GSAUTO se charge des documents d’exportation et du transport de tous leurs véhicules.",
+    "enter": "Voir le concessionnaire",
+    "verified": "Vérifié",
+    "example": "Exemple",
+    "since": "Depuis {year}",
+    "listed": "{count, plural, one {# véhicule en vente} other {# véhicules en vente}}",
+    "storeCars": "Véhicules de ce concessionnaire",
+    "empty": "Ce concessionnaire n’a aucun véhicule en vente pour le moment.",
+    "soldBy": "Concessionnaire",
+    "ask": "Questions sur ses véhicules",
+    "askMessage": "Bonjour GSAUTO, les véhicules de {store} m’intéressent. {url}",
+    "quote": "Demander un devis",
+    "viewAll": "Voir les {count} véhicules"
   }
 }

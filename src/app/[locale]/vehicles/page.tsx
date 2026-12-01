@@ -1,6 +1,7 @@
 import { SlidersHorizontal, X } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/Button";
+import { CatalogTabs } from "@/components/stores/CatalogTabs";
 import { PageHero } from "@/components/ui/PageHero";
 import { FilterForm } from "@/components/vehicles/FilterForm";
 import { VehicleCard } from "@/components/vehicles/VehicleCard";
@@ -113,6 +114,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
         breadcrumbs={[{ label: nav("home"), href: "/" }, { label: nav("vehicles") }]}
       />
 
+      <CatalogTabs active="vehicles" />
       <div className="container-site grid grid-cols-1 gap-10 py-10 lg:grid-cols-[17rem_minmax(0,1fr)] lg:py-14">
         {/* Filters: sidebar on desktop, collapsible on mobile */}
         <aside className="hidden lg:block">

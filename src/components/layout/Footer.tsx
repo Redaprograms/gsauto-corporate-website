@@ -39,7 +39,7 @@ export async function Footer() {
           </a>
         </div>
         <FooterColumn title={t("buy")} className="lg:col-span-2 lg:col-start-6">
-          {BUY_ITEMS.map((item) => (
+          {[...BUY_ITEMS.slice(0, 1), { key: "stores", href: "/stores" } as const, ...BUY_ITEMS.slice(1)].map((item) => (
             <li key={item.key}><Link href={item.href} className="text-sm text-steel-200 transition-colors hover:text-white">{nav(item.key)}</Link></li>
           ))}
         </FooterColumn>
