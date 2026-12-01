@@ -27,6 +27,7 @@ import os from "node:os";
 import path from "node:path";
 import { readSheet } from "read-excel-file/node";
 import sharp from "sharp";
+import { BRAND_NAMES } from "../src/data/brands.ts";
 import { brandKey } from "../src/lib/catalog.ts";
 import type { Drive, EmissionStandard, Powertrain, Transmission, Vehicle, VehicleImage } from "../src/types/vehicle.ts";
 import { BRANDS, PLACES, SERIES, TRIMS, type SeriesInfo } from "./cars/dictionary.ts";
@@ -393,6 +394,9 @@ async function main() {
     if (!brand) {
       brand = brandZh;
       warn(`${id}: brand "${brandZh}" is not in scripts/cars/dictionary.ts yet, shown as written (not translated).`);
+    }
+    if (BRANDS[brandZh] && !BRAND_NAMES[brand]) {
+      warn(`${id}: brand "${brand}" has no Chinese and Arabic names in src/data/brands.ts yet; add them so the brand lists are translated.`);
     }
     let series = BRANDS[brandZh] ? findSeries(brandZh, brand, seriesZh) : undefined;
     if (!series) {

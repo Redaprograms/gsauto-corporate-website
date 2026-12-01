@@ -4,6 +4,7 @@
  * Kept free of Next.js / React imports so it is unit-testable with Node's
  * built-in test runner and reusable if the data later comes from a CMS/API.
  */
+import { BRAND_NAMES } from "../data/brands.ts";
 import { REFERENCE_CNY_PER_USD } from "./currency.ts";
 import { BODY_TYPES, CONDITIONS, POWERTRAINS, type BodyType, type Condition, type Powertrain, type Vehicle } from "../types/vehicle.ts";
 
@@ -111,7 +112,7 @@ function compact(s: string): string {
 export function matchesSearch(v: Vehicle, q: string): boolean {
   if (!q) return true;
   const haystack = compact(
-    [v.brand, v.model, v.variant ?? "", v.source.legacyName ?? "", v.bodyType, v.stock?.id ?? "", v.stock?.originalName ?? "", v.modelYear ?? "", ...Object.values(v.translations ?? {}).flatMap((t) => [t?.brand ?? "", t?.model ?? ""])].join(" "),
+    [v.brand, v.model, v.variant ?? "", v.source.legacyName ?? "", v.bodyType, v.stock?.id ?? "", v.stock?.originalName ?? "", v.modelYear ?? "", ...Object.values(BRAND_NAMES[v.brand] ?? {}), ...Object.values(v.translations ?? {}).flatMap((t) => [t?.brand ?? "", t?.model ?? ""])].join(" "),
   );
   return q
     .split(/\s+/)

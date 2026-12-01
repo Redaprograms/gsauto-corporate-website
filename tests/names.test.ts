@@ -22,3 +22,12 @@ test("every stock car has a Chinese name starting with its brand", () => {
     assert.ok(brand, `${car.slug}: missing original name`);
   }
 });
+
+// Brand lists, labels and filters use src/data/brands.ts in Chinese and Arabic.
+test("every brand on the site has its Chinese and Arabic name", async () => {
+  const { BRAND_NAMES } = await import("../src/data/brands.ts");
+  for (const brand of new Set([...stockCars, ...vehicles].map((v) => v.brand))) {
+    const names = BRAND_NAMES[brand];
+    assert.ok(names?.zh && names?.ar, `${brand}: add its Chinese and Arabic names to src/data/brands.ts`);
+  }
+});

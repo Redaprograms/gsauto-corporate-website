@@ -6,6 +6,7 @@
  * database later, re-implement these functions (they can become async) and the
  * pages keep working unchanged.
  */
+import { localBrandName } from "@/data/brands";
 import { samplePrices } from "@/data/samples";
 import { stockCars } from "@/data/stock/cars.generated";
 import { vehicles } from "@/data/vehicles";
@@ -80,21 +81,30 @@ export function getBodyTypeCounts(): Record<BodyType, number> {
 
 /**
  * Brand as written in the visitor's language: a translation in the vehicle
- * record, else (Chinese, stock cars) the brand from the stock list, else English.
+ * record, else the brand table (src/data/brands.ts), else (Chinese, stock
+ * cars) the brand from the stock list, else English.
  */
 export function brandName(v: Vehicle, locale: string): string {
-  const translated = v.translations?.[locale]?.brand;
+  const translated = v.translations?.[locale]?.brand ?? localBrandName(v.brand, locale);
   if (translated) return translated;
   if (v.stock && locale === "zh") return v.stock.originalName.split(" ")[0] || v.brand;
   return v.brand;
 }
 
-/** Display name. Chinese visitors see stock cars exactly as named in the stock list. */
+/**
+ * Display name. Chinese visitors see stock cars as named in the stock list
+ * (with the brand's proper Chinese name). Other languages keep the Latin
+ * name of the car, so the title never mixes scripts.
+ */
 export function vehicleName(v: Vehicle, locale: string, { trim = true }: { trim?: boolean } = {}): string {
-  if (v.stock && locale === "zh") return trim ? v.stock.originalName : v.stock.originalName.replace(/\s*\d{4}款.*$/, "");
+  if (v.stock && locale === "zh") {
+    const name = v.stock.originalName.replace(/^\S+/, brandName(v, locale));
+    return trim ? name : name.replace(/\s*\d{4}款.*$/, "");
+  }
   const model = v.translations?.[locale]?.model;
-  if (model) return `${brandName(v, locale)} ${model}`;
-  return `${brandName(v, locale)} ${v.model}${trim && v.variant ? ` ${v.variant}` : ""}`;
+  const brand = locale === "zh" ? brandName(v, locale) : v.brand;
+  if (model) return `${brand} ${model}`;
+  return `${brand} ${v.model}${trim && v.variant ? ` ${v.variant}` : ""}`;
 }
 
 /** Trim line shown under the name (Chinese visitors see the original trim). */
