@@ -17,6 +17,20 @@ npm run dev
 
 The local development URL is `http://localhost:3000`.
 
+## Project folders
+
+| Folder or file | What it is |
+| --- | --- |
+| `车辆库存_广盛二手车城.xlsx` | The stock list: the cars on the website. Private, never uploaded |
+| `inventory/photos/` | Car photos, one folder per stock ID. Private originals |
+| `inventory/excel-backups/` | Earlier copies of the stock list. Private |
+| `src/` | The website: pages (`src/app`), building blocks (`src/components`), data (`src/data`), company details (`src/content/company.ts`) |
+| `messages/` | The website's texts in each language (en, zh, fr, ar, ru) |
+| `public/` | Images and icons served by the website. `public/images/stock/` is made by the import: never edit it by hand |
+| `scripts/` | The stock import (`import-cars.ts`), the Chinese → English car names (`cars/dictionary.ts`), the logo builder and the checks |
+| `assets/brand/` | The original logo photo |
+| `tests/` | Automatic checks, run with `npm run test` |
+
 ## Running the site from VS Code
 
 Open the `gsauto-corporate-website` folder itself in VS Code (`File > Open Folder…`), not its parent folder, so VS Code finds the tasks.
@@ -40,7 +54,7 @@ npm run check
 
 ## Yard stock: managed from the Excel file
 
-The cars on the website come from the stock list `车辆库存_广盛二手车城_2026-11-23_v2.xlsx` in the project folder (the import reads the newest `.xlsx` whose name contains 车辆库存 or `inventory`, and prints which one). **Each row is one car.** The spreadsheet is private: it is never committed (see `.gitignore`).
+The cars on the website come from the stock list `车辆库存_广盛二手车城.xlsx` in the project folder (the import reads the newest `.xlsx` in the project folder whose name contains 车辆库存 or `inventory`, and prints which one). Backups of the list are kept in `inventory/excel-backups/`. **Each row is one car.** The spreadsheet is private: it is never committed (see `.gitignore`).
 
 ### Changing the stock
 
@@ -60,7 +74,7 @@ The cars on the website come from the stock list `车辆库存_广盛二手车�
 | 年款 Model Year | **Required** | e.g. 2024 |
 | 表显里程 Mileage (万公里) | **Required** | 1.5 = 15,000 km |
 | 库存状态 Status | **Required** | 在厅 / 在库 = on sale, 已订 = shown as Reserved, 已售 / 下架 = not shown |
-| 车辆编号 Stock ID | Recommended | Without one (or if used twice) the car gets a temporary ID, `N` + row number, and its web address changes once an ID is added |
+| 车辆编号 Stock ID | Recommended | Without one (or if used twice) the car gets a temporary ID, `N` + row number, and its web address changes once an ID is added. New IDs continue after the highest one (A0218, A0219…) |
 | 网络标价 Online Price (万元) | Recommended | Empty: "Price on request". Shown in yuan at the car's location (EXW) with an approximate conversion to the visitor's currency |
 | 上牌日期, 出厂日期, 排量, 排放标准 / 能源, 新车指导价, 车源地 | Optional | Shown when filled. 车源地 (Origin) is the car's location, otherwise the Guangzhou yard |
 | VIN, 车牌, 销售底价, 议价空间, 采购日期, 评估师 | **Never shown** | The import never reads these columns |
@@ -99,7 +113,7 @@ Add model photography under `public/images/vehicles/<slug>/` and reference those
 
 ## Logo and icons
 
-The logo files (`public/images/site/logo-mark.png`, `public/favicon.ico`, `public/icon-192.png`, `public/icon-512.png`, `public/apple-touch-icon.png`) are built from the company's logo photo `assets/brand/gsauto-logo-original.jpg` with `node scripts/build-logo.mjs`. If GSAUTO supplies a vector logo (SVG, AI or PDF), export the same files from it instead.
+The logo files (`public/images/site/logo-mark.png`, `public/favicon.ico`, `public/icon-192.png`, `public/icon-512.png`, `public/apple-touch-icon.png`) are built from the company's logo photo `assets/brand/gsauto-logo-original.jpg` with `node scripts/build-logo.mjs`. If GSAUTO supplies a vector logo (SVG, Illustrator or PDF), export the same files from it instead.
 
 ## Updating translations
 

@@ -327,7 +327,11 @@
       "customs": "出口报关",
       "taxRebate": "出口退税办理",
       "shipping": "滚装船、集装箱及陆路运输"
-    }
+    },
+    "fullscreen": "全屏查看",
+    "closeFullscreen": "关闭",
+    "share": "分享",
+    "linkCopied": "链接已复制"
   },
   "services": {
     "metaTitle": "出口与供应链服务",
@@ -1043,5 +1047,23 @@
         "note": "中欧"
       }
     }
+  },
+  "saved": {
+    "title": "已收藏车辆",
+    "lead": "您的收藏清单保存在本设备上，可一次性为所有车辆询价。",
+    "empty": "还没有收藏的车辆。点击任意车辆上的 ♡ 即可加入。",
+    "browse": "浏览车型",
+    "count": "{count} 辆车",
+    "quote": "为这些车辆询价",
+    "whatsapp": "通过 WhatsApp 发送清单",
+    "whatsappMessage": "您好 GSAUTO，我对以下车辆感兴趣：\n{list}",
+    "remove": "移除",
+    "clear": "清空清单",
+    "save": "收藏",
+    "saved": "已收藏",
+    "saveLabel": "收藏 {vehicle}",
+    "unsaveLabel": "取消收藏 {vehicle}",
+    "headerLink": "已收藏车辆（{count}）",
+    "metaTitle": "已收藏车辆"
   }
 }

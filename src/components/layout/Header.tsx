@@ -10,6 +10,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileMenu } from "./MobileMenu";
 import { NAV_ITEMS } from "./nav-items";
 import { NavLink } from "./NavLink";
+import { SavedLink } from "./SavedLink";
 import { Wordmark } from "./Wordmark";
 
 export async function Header() {
@@ -69,6 +70,7 @@ export async function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
+          <SavedLink />
           <ButtonLink href="/contact" size="sm" className="whitespace-nowrap max-sm:hidden">
             {t("requestQuote")}
           </ButtonLink>

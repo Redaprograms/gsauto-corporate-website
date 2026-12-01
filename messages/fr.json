@@ -327,7 +327,11 @@
       "customs": "Déclaration en douane à l’export",
       "taxRebate": "Gestion du remboursement des taxes à l’export",
       "shipping": "Transport roulier, conteneur et terrestre"
-    }
+    },
+    "fullscreen": "Voir en plein écran",
+    "closeFullscreen": "Fermer",
+    "share": "Partager",
+    "linkCopied": "Lien copié"
   },
   "services": {
     "metaTitle": "Services d’exportation et de chaîne logistique",
@@ -1043,5 +1047,23 @@
         "note": "Europe centrale"
       }
     }
+  },
+  "saved": {
+    "title": "Véhicules enregistrés",
+    "lead": "Votre sélection, conservée sur cet appareil. Demandez un seul devis pour tous.",
+    "empty": "Aucun véhicule enregistré. Touchez ♡ sur un véhicule pour l’ajouter ici.",
+    "browse": "Voir les véhicules",
+    "count": "{count, plural, one {# véhicule} other {# véhicules}}",
+    "quote": "Demander un devis pour ces véhicules",
+    "whatsapp": "Envoyer la liste sur WhatsApp",
+    "whatsappMessage": "Bonjour GSAUTO, ces véhicules m’intéressent :\n{list}",
+    "remove": "Retirer",
+    "clear": "Vider la liste",
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "saveLabel": "Enregistrer {vehicle} dans votre liste",
+    "unsaveLabel": "Retirer {vehicle} de votre liste",
+    "headerLink": "Véhicules enregistrés ({count})",
+    "metaTitle": "Véhicules enregistrés"
   }
 }

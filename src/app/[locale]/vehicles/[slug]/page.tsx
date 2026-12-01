@@ -8,6 +8,8 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/Button";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { Gallery } from "@/components/vehicles/Gallery";
+import { SaveButton } from "@/components/vehicles/SaveButton";
+import { ShareButton } from "@/components/vehicles/ShareButton";
 import { VehicleCard } from "@/components/vehicles/VehicleCard";
 import { company } from "@/content/company";
 import type { Locale } from "@/i18n/locales";
@@ -241,6 +243,10 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                 <WhatsAppIcon className="size-4 text-[#1da851]" />
                 {t("whatsappCta")}
               </ButtonAnchor>
+            </div>
+            <div className="mt-4 flex items-center justify-center gap-8">
+              <SaveButton variant="page" slug={vehicle.slug} vehicle={fullName} />
+              <ShareButton title={fullName} url={pageUrl} />
             </div>
             <p className="mt-5 text-xs leading-5 text-steel-500">{stock ? sl("inquiryBody") : t("inquiryBody")}</p>
           </div>

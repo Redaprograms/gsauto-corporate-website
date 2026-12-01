@@ -6,6 +6,7 @@ import { Arrow } from "@/components/ui/Arrow";
 import { Link } from "@/i18n/navigation";
 import { formatNumber } from "@/lib/utils";
 import { brandName, vehicleName, vehicleTrim } from "@/lib/vehicles";
+import { SaveButton } from "./SaveButton";
 import type { Vehicle } from "@/types/vehicle";
 
 export async function VehicleCard({ vehicle, priority }: { vehicle: Vehicle; priority?: boolean }) {
@@ -51,6 +52,7 @@ export async function VehicleCard({ vehicle, priority }: { vehicle: Vehicle; pri
             </span>
           )}
         </div>
+        <SaveButton slug={vehicle.slug} vehicle={name} className="absolute bottom-3 end-3" />
         {stock?.reserved && (
           <span className="absolute bottom-3 start-3 rounded-xs bg-signal-600 px-2 py-1 font-mono text-2xs uppercase tracking-wider text-white">{st("reserved")}</span>
         )}

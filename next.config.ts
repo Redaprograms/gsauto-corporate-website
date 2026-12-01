@@ -14,6 +14,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Do not write instruction files for code tools (AGENTS.md) into the project.
+  agentRules: false,
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],

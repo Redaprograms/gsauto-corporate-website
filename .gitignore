@@ -10,6 +10,10 @@
 
 # misc
 .DS_Store
+# editor and tool settings that stay on this computer
+/.claude/
+/AGENTS.md
+/CLAUDE.md
 *.pem
 
 # debug
@@ -36,6 +40,8 @@ next-env.d.ts
 # The website only uses the public fields copied into src/data/stock/.
 /Car-inventory.xlsx
 /*.xlsx
+# Backups of the stock list (private, like the list itself)
+/inventory/excel-backups/
 # Raw photo exports from the stock system (zips); processed copies go to inventory/photos.
 /车型图*/
 ~$*.xlsx

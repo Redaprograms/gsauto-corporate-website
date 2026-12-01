@@ -327,7 +327,11 @@
       "customs": "Export customs declaration",
       "taxRebate": "Export tax rebate handling",
       "shipping": "Ro-ro, container and overland shipping"
-    }
+    },
+    "fullscreen": "View full screen",
+    "closeFullscreen": "Close",
+    "share": "Share",
+    "linkCopied": "Link copied"
   },
   "services": {
     "metaTitle": "Export & supply-chain services",
@@ -1043,5 +1047,23 @@
         "note": "Central Europe"
       }
     }
+  },
+  "saved": {
+    "title": "Saved vehicles",
+    "lead": "Your shortlist, kept on this device. Ask for one quote for all of them.",
+    "empty": "No saved vehicles yet. Tap ♡ on any vehicle to add it here.",
+    "browse": "Browse vehicles",
+    "count": "{count, plural, one {# vehicle} other {# vehicles}}",
+    "quote": "Request a quote for these vehicles",
+    "whatsapp": "Send the list on WhatsApp",
+    "whatsappMessage": "Hello GSAUTO, I'm interested in these vehicles:\n{list}",
+    "remove": "Remove",
+    "clear": "Clear the list",
+    "save": "Save",
+    "saved": "Saved",
+    "saveLabel": "Save {vehicle} to your list",
+    "unsaveLabel": "Remove {vehicle} from your list",
+    "headerLink": "Saved vehicles ({count})",
+    "metaTitle": "Saved vehicles"
   }
 }

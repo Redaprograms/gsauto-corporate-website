@@ -16,7 +16,6 @@
     "test": "node --test --experimental-strip-types \"tests/**/*.test.ts\"",
     "check": "npm run content:check && npm run i18n:check && npm run lint && npm run typecheck && npm run test && npm run build",
     "i18n:check": "node --experimental-strip-types scripts/check-translations.ts",
-    "content:index": "node scripts/build-vehicle-index.mjs",
     "content:check": "node --experimental-strip-types scripts/validate-content.ts",
     "cars:import": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-cars.ts"
   },
