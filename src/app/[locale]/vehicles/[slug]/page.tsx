@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Price } from "@/components/currency/Price";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { BackButton } from "@/components/ui/BackButton";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/Button";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
@@ -176,7 +177,9 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
         ]}
       />
       <div className="border-b border-porcelain-300 bg-white">
-        <div className="container-site py-4">
+        <div className="container-site flex items-center gap-5 py-4">
+          <BackButton fallback="/vehicles" className="shrink-0" />
+          <span aria-hidden="true" className="h-4 w-px shrink-0 bg-porcelain-300" />
           <Breadcrumbs tone="light" items={[{ label: nav("home"), href: "/" }, { label: nav("vehicles"), href: "/vehicles" }, { label: title }]} />
         </div>
       </div>

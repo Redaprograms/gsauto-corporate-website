@@ -1,11 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { archivo, plexArabic, plexMono, plexSans } from "@/app/fonts";
 import { ContactDock } from "@/components/layout/ContactDock";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { NavigationTracker } from "@/components/ui/BackButton";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { localeMeta, type Locale } from "@/i18n/locales";
 import { routing } from "@/i18n/routing";
@@ -59,6 +61,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html
       lang={meta.hreflang}
       dir={meta.dir}
+      // The CSS scrolls smoothly (in-page links, "Back to top"); this tells
+      // Next.js to jump instantly to the top when a new page opens instead.
+      data-scroll-behavior="smooth"
       className={cn(archivo.variable, plexMono.variable, locale === "ar" && plexArabic.variable, locale === "ru" && plexSans.variable)}
     >
       <body className="flex min-h-dvh flex-col">
@@ -69,6 +74,10 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider messages={pickClientMessages(messages)}>
+          {/* Remembers the pages visited, for the "Back" buttons. Reads the URL, hence the Suspense boundary. */}
+          <Suspense fallback={null}>
+            <NavigationTracker />
+          </Suspense>
           <Header />
           <main id="main" tabIndex={-1} className="flex-1 outline-none">
             {children}

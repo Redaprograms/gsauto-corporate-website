@@ -17,11 +17,12 @@ export async function Breadcrumbs({ items, tone = "dark" }: { items: Crumb[]; to
             {i > 0 && <span aria-hidden="true" className="opacity-50">/</span>}
             {item.href ? (
               <Link href={item.href} className={cn("transition-colors", tone === "dark" ? "hover:text-white" : "hover:text-ink-900")}>
-                {item.label}
+                <bdi>{item.label}</bdi>
               </Link>
             ) : (
               <span aria-current="page" className={tone === "dark" ? "text-white" : "text-ink-900"}>
-                {item.label}
+                {/* <bdi>: a Latin name such as "Corolla E+" keeps its own direction in Arabic. */}
+                <bdi>{item.label}</bdi>
               </span>
             )}
           </li>
