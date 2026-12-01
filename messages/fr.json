@@ -195,6 +195,7 @@
     "suv": "SUV",
     "mpv": "Monospace",
     "van": "Fourgon",
+    "ev-van": "Fourgon électrique",
     "pickup": "Pick-up",
     "hatchback": "Compacte",
     "sports": "Sportive"
@@ -204,6 +205,7 @@
     "suv": "SUV",
     "mpv": "Monospaces",
     "van": "Fourgons",
+    "ev-van": "Fourgons électriques",
     "pickup": "Pick-up",
     "hatchback": "Compactes",
     "sports": "Sportives"

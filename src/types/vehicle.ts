@@ -15,6 +15,7 @@ export const BODY_TYPES = [
   "suv",
   "mpv",
   "van",
+  "ev-van",
   "pickup",
   "hatchback",
   "sports",

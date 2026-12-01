@@ -195,6 +195,7 @@
     "suv": "SUV",
     "mpv": "MPV",
     "van": "厢式车",
+    "ev-van": "电动厢式车",
     "pickup": "皮卡",
     "hatchback": "两厢车",
     "sports": "跑车"
@@ -204,6 +205,7 @@
     "suv": "SUV",
     "mpv": "MPV",
     "van": "厢式车",
+    "ev-van": "电动厢式车",
     "pickup": "皮卡",
     "hatchback": "两厢车",
     "sports": "跑车"

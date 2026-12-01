@@ -195,6 +195,7 @@
     "suv": "SUV",
     "mpv": "MPV",
     "van": "Van",
+    "ev-van": "EV van",
     "pickup": "Pickup",
     "hatchback": "Hatchback",
     "sports": "Sports"
@@ -204,6 +205,7 @@
     "suv": "SUVs",
     "mpv": "MPVs",
     "van": "Vans",
+    "ev-van": "EV vans",
     "pickup": "Pickups",
     "hatchback": "Hatchbacks",
     "sports": "Sports cars"

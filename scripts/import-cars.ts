@@ -437,7 +437,8 @@ async function main() {
       brand,
       model: series.model,
       variant: trim || null,
-      bodyType: series.bodyType,
+      // An electric (or plug-in) van is listed as an EV van.
+      bodyType: series.bodyType === "van" && (powertrain === "bev" || powertrain === "phev" || powertrain === "erev") ? "ev-van" : series.bodyType,
       powertrain,
       powertrainBasis: "model-designation",
       modelYear: year,
