@@ -210,8 +210,12 @@ export interface Vehicle {
 
   /** Short marketing description (English). Translations live in `translations`. */
   description?: string | null;
-  /** Optional localized descriptions keyed by locale. */
-  translations?: Partial<Record<string, { description?: string }>>;
+  /**
+   * Optional translations keyed by locale: description, and the brand and
+   * model names where the language writes them differently (e.g. Chinese
+   * 比亚迪 汉EV for BYD Han EV). Without them the English names are shown.
+   */
+  translations?: Partial<Record<string, { description?: string; brand?: string; model?: string }>>;
 
   keySpecs: KeySpec[];
   specGroups: SpecGroup[];

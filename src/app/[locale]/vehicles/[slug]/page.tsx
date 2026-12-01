@@ -14,7 +14,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { absoluteUrl, localizedPath } from "@/lib/site";
 import { formatNumber, vehicleReference } from "@/lib/utils";
 import { formatMoney } from "@/lib/currency";
-import { getAllVehicles, getRelatedVehicles, getVehicle, vehicleDescription, vehicleName, vehicleTrim } from "@/lib/vehicles";
+import { brandName, getAllVehicles, getRelatedVehicles, getVehicle, vehicleDescription, vehicleName, vehicleTrim } from "@/lib/vehicles";
 import { whatsappLink } from "@/lib/whatsapp";
 import type { Vehicle } from "@/types/vehicle";
 
@@ -80,6 +80,9 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   // Spec tables are stored in English; translate the labels and values we know.
   const st = await getTranslations({ locale, namespace: "specText" });
   const spec = (text: string) => (st.has(text) ? st(text) : text);
+  // Brand and model rows use the names in the visitor's language when there are some.
+  const specValue = (label: string, value: string) =>
+    label === "Brand" ? brandName(vehicle, locale) : label === "Model" && vehicle.translations?.[locale]?.model ? vehicleName(vehicle, locale, { trim: false }) : spec(value);
   const sl = await getTranslations({ locale, namespace: "stock" });
 
   const related = getRelatedVehicles(vehicle);
@@ -116,7 +119,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
     ? ([
         [sl("labels.stockNo"), stock.id],
         [sl("labels.condition"), sl(`condition.${stock.condition}`)],
-        [st("Brand"), vehicle.brand],
+        [st("Brand"), brandName(vehicle, locale)],
         [st("Model"), locale === "zh" ? vehicleName(vehicle, locale, { trim: false }) : vehicle.model],
         [sl("labels.trim"), trim],
         [t("bodyType"), bt(vehicle.bodyType)],
@@ -192,7 +195,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
         <aside className="h-fit lg:sticky lg:top-32">
           <div className="rounded-sm border border-porcelain-300 bg-white p-7 shadow-lift">
             <p className="label-mono text-signal-600">
-              {stock ? [vehicle.modelYear, sl(`condition.${stock.condition}`), km].filter(Boolean).join(" · ") : vehicle.brand}
+              {stock ? [vehicle.modelYear, sl(`condition.${stock.condition}`), km].filter(Boolean).join(" · ") : brandName(vehicle, locale)}
             </p>
             <h1 className="font-semi-expanded mt-3 text-display-md font-semibold tracking-tight">{title}</h1>
             {trim && <p className="mt-2 text-steel-500">{trim}</p>}
@@ -282,7 +285,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                   <div key={group.title} className="overflow-hidden rounded-sm border border-porcelain-300 bg-white">
                     <h3 className="border-b border-porcelain-300 bg-porcelain-50 px-6 py-3.5 font-semibold">{spec(group.title)}</h3>
                     <dl className="divide-y divide-porcelain-300 px-6">
-                      {group.items.map((item) => <Row key={item.label} label={spec(item.label)} value={spec(item.value)} />)}
+                      {group.items.map((item) => <Row key={item.label} label={spec(item.label)} value={specValue(item.label, item.value)} />)}
                     </dl>
                   </div>
                 ))}

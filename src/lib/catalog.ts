@@ -111,7 +111,7 @@ function compact(s: string): string {
 export function matchesSearch(v: Vehicle, q: string): boolean {
   if (!q) return true;
   const haystack = compact(
-    [v.brand, v.model, v.variant ?? "", v.source.legacyName ?? "", v.bodyType, v.stock?.id ?? "", v.stock?.originalName ?? "", v.modelYear ?? ""].join(" "),
+    [v.brand, v.model, v.variant ?? "", v.source.legacyName ?? "", v.bodyType, v.stock?.id ?? "", v.stock?.originalName ?? "", v.modelYear ?? "", ...Object.values(v.translations ?? {}).flatMap((t) => [t?.brand ?? "", t?.model ?? ""])].join(" "),
   );
   return q
     .split(/\s+/)

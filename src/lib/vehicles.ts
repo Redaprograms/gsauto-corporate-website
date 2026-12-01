@@ -60,15 +60,16 @@ export interface BrandSummary {
   count: number;
 }
 
-export function getBrands(): BrandSummary[] {
+/** Brands with their car counts, named in the visitor's language. */
+export function getBrands(locale = "en"): BrandSummary[] {
   const map = new Map<string, BrandSummary>();
   for (const v of allVehicles) {
     const key = brandKey(v.brand);
-    const entry = map.get(key) ?? { name: v.brand, key, count: 0 };
+    const entry = map.get(key) ?? { name: brandName(v, locale), key, count: 0 };
     entry.count += 1;
     map.set(key, entry);
   }
-  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
+  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, locale, { sensitivity: "base" }));
 }
 
 export function getBodyTypeCounts(): Record<BodyType, number> {
@@ -77,10 +78,23 @@ export function getBodyTypeCounts(): Record<BodyType, number> {
   return counts;
 }
 
+/**
+ * Brand as written in the visitor's language: a translation in the vehicle
+ * record, else (Chinese, stock cars) the brand from the stock list, else English.
+ */
+export function brandName(v: Vehicle, locale: string): string {
+  const translated = v.translations?.[locale]?.brand;
+  if (translated) return translated;
+  if (v.stock && locale === "zh") return v.stock.originalName.split(" ")[0] || v.brand;
+  return v.brand;
+}
+
 /** Display name. Chinese visitors see stock cars exactly as named in the stock list. */
 export function vehicleName(v: Vehicle, locale: string, { trim = true }: { trim?: boolean } = {}): string {
   if (v.stock && locale === "zh") return trim ? v.stock.originalName : v.stock.originalName.replace(/\s*\d{4}款.*$/, "");
-  return `${v.brand} ${v.model}${trim && v.variant ? ` ${v.variant}` : ""}`;
+  const model = v.translations?.[locale]?.model;
+  if (model) return `${brandName(v, locale)} ${model}`;
+  return `${brandName(v, locale)} ${v.model}${trim && v.variant ? ` ${v.variant}` : ""}`;
 }
 
 /** Trim line shown under the name (Chinese visitors see the original trim). */

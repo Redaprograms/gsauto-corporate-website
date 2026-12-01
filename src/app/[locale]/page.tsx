@@ -15,7 +15,7 @@ import type { Locale } from "@/i18n/locales";
 import { getOpenLots } from "@/lib/commerce";
 import { pageMetadata } from "@/lib/seo";
 import { formatNumber } from "@/lib/utils";
-import { getAllVehicles, getBodyTypeCounts, getBrands, getFeaturedVehicles } from "@/lib/vehicles";
+import { getAllVehicles, getBodyTypeCounts, getBrands, getFeaturedVehicles, vehicleName } from "@/lib/vehicles";
 import { whatsappLink } from "@/lib/whatsapp";
 import { BODY_TYPES, type Powertrain } from "@/types/vehicle";
 
@@ -54,13 +54,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
   const b = await getTranslations({ locale, namespace: "bases" });
   const featured = getFeaturedVehicles(4);
   const counts = getBodyTypeCounts();
-  const brands = getBrands();
+  const brands = getBrands(locale);
   // Brands with the most cars first; the full list is in the catalog filters.
   const topBrands = [...brands].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 8);
   const lots = getOpenLots().slice(0, 3);
   const all = getAllVehicles();
   const newEnergy = all.filter((v) => v.powertrain && NEW_ENERGY.includes(v.powertrain)).length;
-  const suggestions = [...new Set([...brands.map((b) => b.name), ...all.map((v) => `${v.brand} ${v.model}`)])];
+  const suggestions = [...new Set([...brands.map((b) => b.name), ...all.map((v) => vehicleName(v, locale, { trim: false }))])];
 
   return (
     <>

@@ -5,7 +5,7 @@ import { Price } from "@/components/currency/Price";
 import { Arrow } from "@/components/ui/Arrow";
 import { Link } from "@/i18n/navigation";
 import { formatNumber } from "@/lib/utils";
-import { vehicleName, vehicleTrim } from "@/lib/vehicles";
+import { brandName, vehicleName, vehicleTrim } from "@/lib/vehicles";
 import type { Vehicle } from "@/types/vehicle";
 
 export async function VehicleCard({ vehicle, priority }: { vehicle: Vehicle; priority?: boolean }) {
@@ -44,7 +44,7 @@ export async function VehicleCard({ vehicle, priority }: { vehicle: Vehicle; pri
           <span className="absolute bottom-3 start-3 rounded-xs bg-ink-950/75 px-2 py-1 text-[0.6875rem] font-medium text-white backdrop-blur">{t("representativeImage")}</span>
         )}
         <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-3">
-          <span className="rounded-xs bg-ink-950/80 px-2 py-1 font-mono text-2xs uppercase tracking-wider text-white backdrop-blur">{vehicle.brand}</span>
+          <span className="rounded-xs bg-ink-950/80 px-2 py-1 font-mono text-2xs uppercase tracking-wider text-white backdrop-blur">{brandName(vehicle, locale)}</span>
           {vehicle.powertrain && (
             <span className={`rounded-xs px-2 py-1 font-mono text-2xs uppercase tracking-wider backdrop-blur ${electric ? "bg-emerald-500/90 text-white" : "bg-white/90 text-ink-900"}`}>
               {pt(vehicle.powertrain)}

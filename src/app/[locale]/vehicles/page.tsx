@@ -29,7 +29,7 @@ export default async function CatalogPage({ params, searchParams }: PageProps<"/
   const vehicles = getAllVehicles();
   const page = runCatalogQuery(vehicles, query);
   const facets = facetCounts(vehicles, query);
-  const brands = getBrands();
+  const brands = getBrands(locale);
   const t = await getTranslations({ locale, namespace: "catalog" });
   const nav = await getTranslations({ locale, namespace: "nav" });
   const bt = await getTranslations({ locale, namespace: "bodyTypes" });
