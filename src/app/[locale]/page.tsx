@@ -1,4 +1,5 @@
 import { Banknote, CarFront, Gavel, MapPin, ShoppingBag, type LucideIcon } from "lucide-react";
+import { MapLink } from "@/components/ui/MapLink";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { LotCard } from "@/components/commerce/LotCard";
@@ -152,7 +153,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
             <p className="mt-6 leading-7 text-steel-500">{t("yard.lead")}</p>
             <p className="mt-6 flex gap-3 text-sm leading-6 text-ink-900">
               <MapPin aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-signal-600" />
-              <span>{company.address.street}, {company.address.district}, {company.address.city}</span>
+              <MapLink>{`${company.address.street}, ${company.address.district}, ${company.address.city}`}</MapLink>
             </p>
             <ButtonLink href="/contact" className="mt-8">{t("yard.cta")}</ButtonLink>
           </div>

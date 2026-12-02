@@ -1,4 +1,5 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { MapLink } from "@/components/ui/MapLink";
 import { getTranslations } from "next-intl/server";
 import { WeChatIcon } from "@/components/ui/WeChatIcon";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
@@ -49,7 +50,7 @@ export async function Footer() {
           ))}
         </FooterColumn>
         <FooterColumn title={t("contact")} className="lg:col-span-3">
-          <li className="flex gap-3 text-sm leading-6 text-steel-200"><MapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-signal-500" /><span>{address.street}, {address.district}, {address.city}, {address.region}</span></li>
+          <li className="flex gap-3 text-sm leading-6 text-steel-200"><MapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-signal-500" /><MapLink tone="dark">{`${address.street}, ${address.district}, ${address.city}, ${address.region}`}</MapLink></li>
           <li><a href={`tel:${contact.phone}`} className="flex gap-3 text-sm text-steel-200 hover:text-white"><Phone aria-hidden="true" className="size-4 shrink-0 text-signal-500" /><span dir="ltr">{contact.phoneDisplay}</span></a></li>
           <li><a href={`mailto:${contact.email}`} className="flex gap-3 break-all text-sm text-steel-200 hover:text-white"><Mail aria-hidden="true" className="size-4 shrink-0 text-signal-500" />{contact.email}</a></li>
           {contact.wechatId && (

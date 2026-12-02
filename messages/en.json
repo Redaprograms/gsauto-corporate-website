@@ -1102,5 +1102,14 @@
     "ctaBody": "Send one request: we confirm availability and quote export documents and shipping for all of them.",
     "photos": "Photos",
     "yardFallback": "GSAUTO export base, Guangzhou"
+  },
+  "maps": {
+    "openIn": "Open in",
+    "phoneApp": "Maps app on this phone",
+    "apple": "Apple Maps",
+    "google": "Google Maps",
+    "baidu": "Baidu Maps",
+    "amap": "Amap",
+    "label": "Open {place} in a map app"
   }
 }

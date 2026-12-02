@@ -1,4 +1,5 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import { MapLink } from "@/components/ui/MapLink";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { PageHero } from "@/components/ui/PageHero";
@@ -48,7 +49,7 @@ export default async function ContactPage({
         <aside>
           <h2 className="text-2xl font-semibold">{t("detailsTitle")}</h2>
           <dl className="mt-6 space-y-6">
-            <div className="flex gap-4"><MapPin className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{t("address")}</dt><dd className="mt-1 text-sm leading-6 text-steel-500">{company.address.street}<br />{company.address.district}, {company.address.city}, {company.address.region}</dd></div></div>
+            <div className="flex gap-4"><MapPin className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{t("address")}</dt><dd className="mt-1 text-sm leading-6 text-steel-500"><MapLink>{`${company.address.street}, ${company.address.district}, ${company.address.city}, ${company.address.region}`}</MapLink></dd></div></div>
             <div className="flex gap-4"><Phone className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("phone")}</dt><dd className="mt-1"><a className="text-sm hover:underline" dir="ltr" href={`tel:${company.contact.phone}`}>{company.contact.phoneDisplay}</a></dd></div></div>
             <div className="flex gap-4"><Mail className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">{tb("email")}</dt><dd className="mt-1"><a className="text-sm hover:underline" href={`mailto:${company.contact.email}`}>{company.contact.email}</a></dd></div></div>
             <div className="flex gap-4"><WhatsAppIcon className="size-5 shrink-0 text-signal-600" /><div><dt className="font-medium">WhatsApp</dt><dd className="mt-1"><a className="text-sm hover:underline" dir="ltr" href={whatsappLink(company.contact.whatsapp)} target="_blank" rel="noreferrer">{company.contact.whatsappDisplay}</a></dd></div></div>

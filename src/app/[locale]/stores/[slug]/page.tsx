@@ -1,4 +1,5 @@
 import { BadgeCheck, CalendarDays, Check, MapPin, Ship } from "lucide-react";
+import { MapLink } from "@/components/ui/MapLink";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
@@ -147,7 +148,7 @@ export default async function StorePage({ params, searchParams }: Props) {
         <aside className="h-fit rounded-sm border border-porcelain-300 bg-white p-6 sm:p-8">
           <h2 className="text-2xl font-semibold">{t("details")}</h2>
           <dl className="mt-5 divide-y divide-porcelain-300 text-sm">
-            <Detail icon={MapPin} label={t("location")} value={t("yardFallback")} />
+            <Detail icon={MapPin} label={t("location")} value={<MapLink>{t("yardFallback")}</MapLink>} />
             {store.since && <Detail icon={CalendarDays} label={t("sinceLabel")} value={String(store.since)} />}
             <Detail icon={BadgeCheck} label={t("status")} value={store.verified ? t("verifiedBy") : t("notVerified")} highlight={store.verified} />
             <Detail icon={Ship} label={t("exportBy")} value={t("exportByValue")} />
@@ -230,7 +231,7 @@ function Stat({ label, value, accent }: { label: string; value: React.ReactNode;
   );
 }
 
-function Detail({ icon: Icon, label, value, highlight }: { icon: typeof MapPin; label: string; value: string; highlight?: boolean }) {
+function Detail({ icon: Icon, label, value, highlight }: { icon: typeof MapPin; label: string; value: React.ReactNode; highlight?: boolean }) {
   return (
     <div className="flex gap-3 py-4">
       <Icon aria-hidden="true" className={cn("mt-0.5 size-4 shrink-0", highlight ? "text-emerald-600" : "text-signal-600")} />

@@ -1,4 +1,5 @@
 import { CalendarDays, CarFront, Check, Cog, Fuel, Gauge, ShieldCheck, Users } from "lucide-react";
+import { MapLink } from "@/components/ui/MapLink";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Price } from "@/components/currency/Price";
@@ -227,7 +228,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
                 <>
                   {km && <Row label={sl("labels.mileage")} value={km} />}
                   {stock.registered && <Row label={sl("labels.registered")} value={monthYear(stock.registered)} />}
-                  <Row label={sl("labels.location")} value={location} />
+                  <Row label={sl("labels.location")} value={stockLocation(vehicle, locale) ? location : <MapLink>{location}</MapLink>} />
                   {store && (
                     <Row
                       label={stt("soldBy")}

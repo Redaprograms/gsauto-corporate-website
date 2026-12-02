@@ -57,6 +57,21 @@ export const company = {
      */
     zh: "中国广东省广州市白云区大源北路111号",
     zhVerified: false,
+    /**
+     * The exact spot for the "Open in maps" links, taken from the company's
+     * place on Apple Maps (supplied by GSAUTO, 2026-12-02). Coordinates are in
+     * the GCJ-02 system used by Chinese maps (Amap, Apple and Google in China);
+     * Baidu is told so, so its pin lands on the same spot.
+     */
+    map: {
+      lat: 23.280032,
+      lng: 113.356854,
+      name: "GSAUTO 广盛汽车供应链",
+      /** The company's name on Amap (2026-12-02): Amap opens its place page; Baidu, where it is not listed, labels the pin with it. */
+      chineseMapsName: "广盛汽车供应链(广州)有限公司",
+      appleUrl:
+        "https://maps.apple.com/place?address=Dayuan%20North%20Road%20and%20Milong%20Shangnan%20Street%20Intersection%20North%20140%20Meters,%20Baiyun,%20Guangzhou,%20Guangdong%20China&coordinate=23.280032,113.356854&name=Guangsheng%20Automobile%20Gongyinglian%20(Guangzhou)%20Co.,%20Ltd.&place-id=H2710I3F99A205052E8",
+    },
   },
 
   /**

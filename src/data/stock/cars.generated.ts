@@ -18647,48 +18647,5 @@ export const stockCars: Vehicle[] = [
       "origin": "inventory",
       "retrievedAt": "2026-12-02"
     }
-  },
-  {
-    "slug": "volkswagen-t-cross-2023-a0218",
-    "brand": "Volkswagen",
-    "model": "T-Cross",
-    "variant": "Facelift 1.5L Automatic Fashion",
-    "bodyType": "suv",
-    "powertrain": "gasoline",
-    "powertrainBasis": "model-designation",
-    "modelYear": 2023,
-    "seats": null,
-    "keySpecs": [],
-    "specGroups": [],
-    "images": [],
-    "availability": "in-stock",
-    "price": {
-      "amount": 60000,
-      "currency": "CNY",
-      "basis": "EXW",
-      "updatedAt": "2026-12-02"
-    },
-    "stock": {
-      "id": "A0218",
-      "condition": "used",
-      "mileageKm": 110000,
-      "registered": "2023-09",
-      "manufactured": null,
-      "engine": "1.5L",
-      "emission": "china-6",
-      "transmission": "automatic",
-      "drive": null,
-      "trim": "Facelift 1.5L Automatic Fashion",
-      "originalName": "大众 途铠 2023款 改款 1.5L 自动风尚版",
-      "reserved": false,
-      "msrpCny": 128900,
-      "location": null,
-      "store": "广盛二手车城",
-      "row": 167
-    },
-    "source": {
-      "origin": "inventory",
-      "retrievedAt": "2026-12-02"
-    }
   }
 ];
