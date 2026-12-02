@@ -160,13 +160,12 @@ export function sortVehicles(vehicles: Vehicle[], sort: SortKey): Vehicle[] {
     case "featured":
     default:
       return list.sort((a, b) => {
+        // Pinned catalog models first (featuredRank), then the yard stock with
+        // the newest cars first: the lower a car's row in the stock list
+        // (added later), the higher it is shown. Other models come last.
         const fa = a.featured ? (a.featuredRank ?? 50) : 1000;
         const fb = b.featured ? (b.featuredRank ?? 50) : 1000;
-        // Vehicles with photography first; otherwise keep the data order
-        // (yard stock as listed in the inventory file, newest arrivals first).
-        const pa = a.images.length ? 0 : 1;
-        const pb = b.images.length ? 0 : 1;
-        return fa - fb || pa - pb;
+        return fa - fb || (b.stock?.row ?? -1) - (a.stock?.row ?? -1);
       });
   }
 }

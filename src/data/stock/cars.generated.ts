@@ -2,7 +2,7 @@
 // change the spreadsheet (or scripts/cars/dictionary.ts) and run the import again.
 import type { Vehicle } from "@/types/vehicle";
 
-export const stockUpdatedAt = "2026-12-01";
+export const stockUpdatedAt = "2026-12-02";
 
 export const stockCars: Vehicle[] = [
   {
@@ -94,7 +94,7 @@ export const stockCars: Vehicle[] = [
       "amount": 83000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0080",
@@ -111,11 +111,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 99800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 2
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -207,7 +208,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0137",
@@ -224,11 +225,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 3
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -320,7 +322,7 @@ export const stockCars: Vehicle[] = [
       "amount": 36000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0105",
@@ -337,11 +339,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 143800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 4
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -433,7 +436,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0163",
@@ -450,11 +453,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 127000,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 5
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -546,7 +550,7 @@ export const stockCars: Vehicle[] = [
       "amount": 82000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0191",
@@ -563,11 +567,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 109800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 6
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -659,7 +664,7 @@ export const stockCars: Vehicle[] = [
       "amount": 75000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0185",
@@ -676,11 +681,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 129900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 7
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -772,7 +778,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0126",
@@ -789,11 +795,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 113800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 8
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -885,7 +892,7 @@ export const stockCars: Vehicle[] = [
       "amount": 41000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0177",
@@ -902,11 +909,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 104900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 9
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -998,7 +1006,7 @@ export const stockCars: Vehicle[] = [
       "amount": 91000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0192",
@@ -1015,11 +1023,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 99800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 10
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1111,7 +1120,7 @@ export const stockCars: Vehicle[] = [
       "amount": 46000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0112",
@@ -1128,11 +1137,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 133800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 11
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1224,7 +1234,7 @@ export const stockCars: Vehicle[] = [
       "amount": 92000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0136",
@@ -1241,11 +1251,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 179800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 12
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1337,7 +1348,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0051",
@@ -1354,11 +1365,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 189800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 13
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1450,7 +1462,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0151",
@@ -1467,11 +1479,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 117800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 14
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1563,7 +1576,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0115",
@@ -1580,11 +1593,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 121800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 15
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1676,7 +1690,7 @@ export const stockCars: Vehicle[] = [
       "amount": 85000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0139",
@@ -1693,11 +1707,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 119800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 16
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1789,7 +1804,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0180",
@@ -1806,11 +1821,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 17
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -1902,7 +1918,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0176",
@@ -1919,11 +1935,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 133800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 18
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2015,7 +2032,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0045",
@@ -2032,11 +2049,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 209800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 19
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2128,7 +2146,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0193",
@@ -2145,11 +2163,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 99800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 20
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2227,7 +2246,7 @@ export const stockCars: Vehicle[] = [
       "amount": 57000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0143",
@@ -2244,11 +2263,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 142800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 21
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2340,7 +2360,7 @@ export const stockCars: Vehicle[] = [
       "amount": 93800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0103",
@@ -2357,11 +2377,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 122900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 22
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2453,7 +2474,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0132",
@@ -2470,11 +2491,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 121900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 23
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2566,7 +2588,7 @@ export const stockCars: Vehicle[] = [
       "amount": 120000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0194",
@@ -2583,11 +2605,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 179900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 24
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2679,7 +2702,7 @@ export const stockCars: Vehicle[] = [
       "amount": 40000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0034",
@@ -2696,11 +2719,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 229800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 25
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2792,7 +2816,7 @@ export const stockCars: Vehicle[] = [
       "amount": 98800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0157",
@@ -2809,11 +2833,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 132800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 26
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -2905,7 +2930,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0069",
@@ -2925,11 +2950,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 27
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3021,7 +3047,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0023",
@@ -3038,11 +3064,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 140800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 28
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3134,7 +3161,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0178",
@@ -3151,11 +3178,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 153800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 29
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3247,7 +3275,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0168",
@@ -3264,11 +3292,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 153800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 30
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3360,7 +3389,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0005",
@@ -3380,11 +3409,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 31
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3476,7 +3506,7 @@ export const stockCars: Vehicle[] = [
       "amount": 57000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0188",
@@ -3493,11 +3523,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 136800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 32
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3589,7 +3620,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0179",
@@ -3606,11 +3637,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 203800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 33
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3702,7 +3734,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0174",
@@ -3719,11 +3751,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 167800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 34
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3815,7 +3848,7 @@ export const stockCars: Vehicle[] = [
       "amount": 70000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0147",
@@ -3832,11 +3865,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 103800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 35
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -3928,7 +3962,7 @@ export const stockCars: Vehicle[] = [
       "amount": 136000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0144",
@@ -3945,11 +3979,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 153800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 36
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4041,7 +4076,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0173",
@@ -4058,11 +4093,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 127900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 37
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4147,7 +4183,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0038",
@@ -4164,11 +4200,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 107800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 38
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4260,7 +4297,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0161",
@@ -4277,11 +4314,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 109800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 39
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4373,7 +4411,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0184",
@@ -4390,11 +4428,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 125900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 40
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4486,7 +4525,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0162",
@@ -4503,11 +4542,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 127800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 41
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4599,7 +4639,7 @@ export const stockCars: Vehicle[] = [
       "amount": 81800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0183",
@@ -4616,11 +4656,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 109800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 42
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4712,7 +4753,7 @@ export const stockCars: Vehicle[] = [
       "amount": 99800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0056",
@@ -4729,11 +4770,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 169800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 43
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4825,7 +4867,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0107",
@@ -4842,11 +4884,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 117800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 44
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -4938,7 +4981,7 @@ export const stockCars: Vehicle[] = [
       "amount": 43000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0097",
@@ -4955,11 +4998,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 165800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 45
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5051,7 +5095,7 @@ export const stockCars: Vehicle[] = [
       "amount": 42000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0087",
@@ -5068,11 +5112,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 212800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 46
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5164,7 +5209,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0044",
@@ -5181,11 +5226,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 199800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 47
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5284,7 +5330,7 @@ export const stockCars: Vehicle[] = [
       "amount": 38000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0181",
@@ -5301,11 +5347,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 115800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 48
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5397,7 +5444,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0182",
@@ -5414,11 +5461,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 151800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 49
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5510,7 +5558,7 @@ export const stockCars: Vehicle[] = [
       "amount": 105000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0158",
@@ -5527,11 +5575,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 149900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 50
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5623,7 +5672,7 @@ export const stockCars: Vehicle[] = [
       "amount": 36000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0172",
@@ -5640,11 +5689,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 183800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 51
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5736,7 +5786,7 @@ export const stockCars: Vehicle[] = [
       "amount": 90000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0146",
@@ -5753,11 +5803,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 122900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 52
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5849,7 +5900,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0164",
@@ -5866,11 +5917,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 124800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 53
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -5962,7 +6014,7 @@ export const stockCars: Vehicle[] = [
       "amount": 135000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0199",
@@ -5979,11 +6031,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 149900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 54
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6075,7 +6128,7 @@ export const stockCars: Vehicle[] = [
       "amount": 120000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0166",
@@ -6092,11 +6145,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 189900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 55
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6188,7 +6242,7 @@ export const stockCars: Vehicle[] = [
       "amount": 54000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0167",
@@ -6205,11 +6259,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 113800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 56
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6301,7 +6356,7 @@ export const stockCars: Vehicle[] = [
       "amount": 37000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0171",
@@ -6318,11 +6373,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 101900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 57
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6414,7 +6470,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0165",
@@ -6431,11 +6487,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 136800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 58
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6520,7 +6577,7 @@ export const stockCars: Vehicle[] = [
       "amount": 27500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0195",
@@ -6537,11 +6594,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 129800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 59
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6633,7 +6691,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0170",
@@ -6650,11 +6708,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 272800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 60
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6746,7 +6805,7 @@ export const stockCars: Vehicle[] = [
       "amount": 99800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0152",
@@ -6763,11 +6822,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 145800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 61
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6859,7 +6919,7 @@ export const stockCars: Vehicle[] = [
       "amount": 76000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0148",
@@ -6876,11 +6936,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 128800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 62
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -6972,7 +7033,7 @@ export const stockCars: Vehicle[] = [
       "amount": 25800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0123",
@@ -6989,11 +7050,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 119000,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 63
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7085,7 +7147,7 @@ export const stockCars: Vehicle[] = [
       "amount": 109000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A001",
@@ -7102,11 +7164,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 127800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 64
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7198,7 +7261,7 @@ export const stockCars: Vehicle[] = [
       "amount": 132000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0127",
@@ -7215,11 +7278,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 259900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 65
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7311,7 +7375,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0086",
@@ -7328,11 +7392,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 129800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 66
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7424,7 +7489,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0073",
@@ -7441,11 +7506,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 239800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 67
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7537,7 +7603,7 @@ export const stockCars: Vehicle[] = [
       "amount": 55000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0200",
@@ -7554,11 +7620,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 133800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 68
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7650,7 +7717,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0201",
@@ -7667,11 +7734,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 136800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 69
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7763,7 +7831,7 @@ export const stockCars: Vehicle[] = [
       "amount": 38000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0202",
@@ -7780,11 +7848,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 70
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7876,7 +7945,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0154",
@@ -7893,11 +7962,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 290400,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 71
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -7989,7 +8059,7 @@ export const stockCars: Vehicle[] = [
       "amount": 86600,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0155",
@@ -8006,11 +8076,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 163900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 72
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8102,7 +8173,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0149",
@@ -8119,11 +8190,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 129800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 73
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8215,7 +8287,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0142",
@@ -8232,11 +8304,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 150800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 74
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8328,7 +8401,7 @@ export const stockCars: Vehicle[] = [
       "amount": 59000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0102",
@@ -8345,11 +8418,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 75
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8441,7 +8515,7 @@ export const stockCars: Vehicle[] = [
       "amount": 130000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0153",
@@ -8458,11 +8532,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 76
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8554,7 +8629,7 @@ export const stockCars: Vehicle[] = [
       "amount": 67000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0160",
@@ -8571,11 +8646,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 122800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 77
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8667,7 +8743,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0150",
@@ -8684,11 +8760,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 126800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 78
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8780,7 +8857,7 @@ export const stockCars: Vehicle[] = [
       "amount": 46000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0031",
@@ -8797,11 +8874,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 298800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 79
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -8893,7 +8971,7 @@ export const stockCars: Vehicle[] = [
       "amount": 62000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0071",
@@ -8910,11 +8988,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 122800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 80
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9006,7 +9085,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0203",
@@ -9023,11 +9102,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 122800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 81
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9119,7 +9199,7 @@ export const stockCars: Vehicle[] = [
       "amount": 56800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0204",
@@ -9136,11 +9216,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 136800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 82
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9232,7 +9313,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0205",
@@ -9249,11 +9330,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 119800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 83
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9345,7 +9427,7 @@ export const stockCars: Vehicle[] = [
       "amount": 56800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0206",
@@ -9362,11 +9444,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 113800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 84
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9458,7 +9541,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0085",
@@ -9475,11 +9558,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 141800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 85
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9571,7 +9655,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0169",
@@ -9588,11 +9672,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 151000,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 86
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9684,7 +9769,7 @@ export const stockCars: Vehicle[] = [
       "amount": 55000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0108",
@@ -9701,11 +9786,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 157900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 87
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9797,7 +9883,7 @@ export const stockCars: Vehicle[] = [
       "amount": 31000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0077",
@@ -9814,11 +9900,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 88
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -9910,7 +9997,7 @@ export const stockCars: Vehicle[] = [
       "amount": 88000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0026",
@@ -9927,11 +10014,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 130800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 89
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10023,7 +10111,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A009",
@@ -10040,11 +10128,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 90
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10136,7 +10225,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0021",
@@ -10153,11 +10242,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 139800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 91
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10249,7 +10339,7 @@ export const stockCars: Vehicle[] = [
       "amount": 60000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0207",
@@ -10266,11 +10356,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 128900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 92
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10362,7 +10453,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0208",
@@ -10379,11 +10470,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 140900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 93
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10475,7 +10567,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0209",
@@ -10492,11 +10584,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 146900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 94
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10588,7 +10681,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0128",
@@ -10605,11 +10698,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 149800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 95
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10701,7 +10795,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0111",
@@ -10718,11 +10812,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 127800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 96
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10814,7 +10909,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0118",
@@ -10831,11 +10926,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 124900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 97
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -10927,7 +11023,7 @@ export const stockCars: Vehicle[] = [
       "amount": 71000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0131",
@@ -10944,11 +11040,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 119900,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 98
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11040,7 +11137,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89100,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0120",
@@ -11057,11 +11154,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": 279800,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 99
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11153,7 +11251,7 @@ export const stockCars: Vehicle[] = [
       "amount": 37000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0187",
@@ -11173,11 +11271,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东清远",
         "en": "Qingyuan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 100
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11255,7 +11354,7 @@ export const stockCars: Vehicle[] = [
       "amount": 52000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0189",
@@ -11275,11 +11374,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东佛山",
         "en": "Foshan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 101
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11371,7 +11471,7 @@ export const stockCars: Vehicle[] = [
       "amount": 51000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0109",
@@ -11391,11 +11491,12 @@ export const stockCars: Vehicle[] = [
         "zh": "浙江衢州",
         "en": "Quzhou, Zhejiang"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 102
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11487,7 +11588,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0175",
@@ -11507,11 +11608,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 103
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11596,7 +11698,7 @@ export const stockCars: Vehicle[] = [
       "amount": 43000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0138",
@@ -11616,11 +11718,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 104
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11712,7 +11815,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0133",
@@ -11732,11 +11835,12 @@ export const stockCars: Vehicle[] = [
         "zh": "四川凉山",
         "en": "Liangshan, Sichuan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 105
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11828,7 +11932,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0135",
@@ -11848,11 +11952,12 @@ export const stockCars: Vehicle[] = [
         "zh": "山东济南",
         "en": "Jinan, Shandong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 106
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -11944,7 +12049,7 @@ export const stockCars: Vehicle[] = [
       "amount": 52000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0106",
@@ -11964,11 +12069,12 @@ export const stockCars: Vehicle[] = [
         "zh": "浙江嘉兴",
         "en": "Jiaxing, Zhejiang"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 107
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12060,7 +12166,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0114",
@@ -12080,11 +12186,12 @@ export const stockCars: Vehicle[] = [
         "zh": "浙江嘉兴",
         "en": "Jiaxing, Zhejiang"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 108
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12176,7 +12283,7 @@ export const stockCars: Vehicle[] = [
       "amount": 48000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0110",
@@ -12196,11 +12303,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 109
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12292,7 +12400,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0130",
@@ -12312,11 +12420,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 110
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12408,7 +12517,7 @@ export const stockCars: Vehicle[] = [
       "amount": 53000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0129",
@@ -12428,11 +12537,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江苏无锡",
         "en": "Wuxi, Jiangsu"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 111
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12517,7 +12627,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0156",
@@ -12537,11 +12647,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江苏无锡",
         "en": "Wuxi, Jiangsu"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 112
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12626,7 +12737,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0068",
@@ -12646,11 +12757,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 113
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12742,7 +12854,7 @@ export const stockCars: Vehicle[] = [
       "amount": 78000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0049",
@@ -12762,11 +12874,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 114
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12858,7 +12971,7 @@ export const stockCars: Vehicle[] = [
       "amount": 72000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0020",
@@ -12878,11 +12991,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 115
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -12946,7 +13060,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0046",
@@ -12966,11 +13080,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 116
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13062,7 +13177,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0040",
@@ -13082,11 +13197,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 117
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13171,7 +13287,7 @@ export const stockCars: Vehicle[] = [
       "amount": 44000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0017",
@@ -13191,11 +13307,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江西抚州",
         "en": "Fuzhou, Jiangxi"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 118
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13280,7 +13397,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0037",
@@ -13300,11 +13417,12 @@ export const stockCars: Vehicle[] = [
         "zh": "四川广元",
         "en": "Guangyuan, Sichuan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 119
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13396,7 +13514,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0055",
@@ -13416,11 +13534,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东韶关",
         "en": "Shaoguan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 120
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13512,7 +13631,7 @@ export const stockCars: Vehicle[] = [
       "amount": 89000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0092",
@@ -13532,11 +13651,12 @@ export const stockCars: Vehicle[] = [
         "zh": "安徽合肥",
         "en": "Hefei, Anhui"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 121
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13628,7 +13748,7 @@ export const stockCars: Vehicle[] = [
       "amount": 83800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0052",
@@ -13648,11 +13768,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 122
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13737,7 +13858,7 @@ export const stockCars: Vehicle[] = [
       "amount": 59800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0050",
@@ -13757,11 +13878,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 123
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13846,7 +13968,7 @@ export const stockCars: Vehicle[] = [
       "amount": 49800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0075",
@@ -13866,11 +13988,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 124
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -13962,7 +14085,7 @@ export const stockCars: Vehicle[] = [
       "amount": 73000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0062",
@@ -13982,11 +14105,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 125
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14078,7 +14202,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0014",
@@ -14098,11 +14222,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东河源",
         "en": "Heyuan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 126
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14194,7 +14319,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0016",
@@ -14214,11 +14339,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南衡阳",
         "en": "Hengyang, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 127
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14303,7 +14429,7 @@ export const stockCars: Vehicle[] = [
       "amount": 61000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0057",
@@ -14323,11 +14449,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东河源",
         "en": "Heyuan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 128
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14412,7 +14539,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0036",
@@ -14432,11 +14559,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东惠州",
         "en": "Huizhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 129
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14521,7 +14649,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0083",
@@ -14541,11 +14669,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东东莞",
         "en": "Dongguan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 130
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14630,7 +14759,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0084",
@@ -14650,11 +14779,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东东莞",
         "en": "Dongguan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 131
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14739,7 +14869,7 @@ export const stockCars: Vehicle[] = [
       "amount": 80000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0053",
@@ -14759,11 +14889,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 132
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14848,7 +14979,7 @@ export const stockCars: Vehicle[] = [
       "amount": 85000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0033",
@@ -14868,11 +14999,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广西玉林",
         "en": "Yulin, Guangxi"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 133
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -14957,7 +15089,7 @@ export const stockCars: Vehicle[] = [
       "amount": 62000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0032",
@@ -14977,11 +15109,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东肇庆",
         "en": "Zhaoqing, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 134
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15073,7 +15206,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0035",
@@ -15093,11 +15226,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南常德",
         "en": "Changde, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 135
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15182,7 +15316,7 @@ export const stockCars: Vehicle[] = [
       "amount": 29800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0011",
@@ -15202,11 +15336,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 136
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15298,7 +15433,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0078",
@@ -15318,11 +15453,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 137
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15414,7 +15550,7 @@ export const stockCars: Vehicle[] = [
       "amount": 63000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0074",
@@ -15434,11 +15570,12 @@ export const stockCars: Vehicle[] = [
         "zh": "江苏常州",
         "en": "Changzhou, Jiangsu"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 138
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15530,7 +15667,7 @@ export const stockCars: Vehicle[] = [
       "amount": 45000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0018",
@@ -15550,11 +15687,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东清远",
         "en": "Qingyuan, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 139
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15639,7 +15777,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65700,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0091",
@@ -15659,11 +15797,12 @@ export const stockCars: Vehicle[] = [
         "zh": "河南安阳",
         "en": "Anyang, Henan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 140
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15748,7 +15887,7 @@ export const stockCars: Vehicle[] = [
       "amount": 50000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0070",
@@ -15768,11 +15907,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 141
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15857,7 +15997,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0065",
@@ -15877,11 +16017,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 142
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -15966,7 +16107,7 @@ export const stockCars: Vehicle[] = [
       "amount": 22000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0081",
@@ -15986,11 +16127,12 @@ export const stockCars: Vehicle[] = [
         "zh": "河南濮阳",
         "en": "Puyang, Henan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 143
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16075,7 +16217,7 @@ export const stockCars: Vehicle[] = [
       "amount": 19900,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0076",
@@ -16095,11 +16237,12 @@ export const stockCars: Vehicle[] = [
         "zh": "河南濮阳",
         "en": "Puyang, Henan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 144
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16184,7 +16327,7 @@ export const stockCars: Vehicle[] = [
       "amount": 39800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0090",
@@ -16204,11 +16347,12 @@ export const stockCars: Vehicle[] = [
         "zh": "山东威海",
         "en": "Weihai, Shandong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 145
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16293,7 +16437,7 @@ export const stockCars: Vehicle[] = [
       "amount": 33800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0030",
@@ -16313,11 +16457,12 @@ export const stockCars: Vehicle[] = [
         "zh": "河南安阳",
         "en": "Anyang, Henan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 146
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16402,7 +16547,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0027",
@@ -16422,11 +16567,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 147
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16511,7 +16657,7 @@ export const stockCars: Vehicle[] = [
       "amount": 35800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0012",
@@ -16531,11 +16677,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 148
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16620,7 +16767,7 @@ export const stockCars: Vehicle[] = [
       "amount": 32000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0028",
@@ -16640,11 +16787,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 149
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16729,7 +16877,7 @@ export const stockCars: Vehicle[] = [
       "amount": 30000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0210",
@@ -16749,11 +16897,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 150
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16838,7 +16987,7 @@ export const stockCars: Vehicle[] = [
       "amount": 23800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0003",
@@ -16858,11 +17007,12 @@ export const stockCars: Vehicle[] = [
         "zh": "浙江温州",
         "en": "Wenzhou, Zhejiang"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 151
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -16947,7 +17097,7 @@ export const stockCars: Vehicle[] = [
       "amount": 64000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0059",
@@ -16967,11 +17117,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 152
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17056,7 +17207,7 @@ export const stockCars: Vehicle[] = [
       "amount": 65000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0058",
@@ -17076,11 +17227,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 153
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17165,7 +17317,7 @@ export const stockCars: Vehicle[] = [
       "amount": 110300,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0048",
@@ -17185,11 +17337,12 @@ export const stockCars: Vehicle[] = [
         "zh": "湖南长沙",
         "en": "Changsha, Hunan"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 154
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17274,7 +17427,7 @@ export const stockCars: Vehicle[] = [
       "amount": 70000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0063",
@@ -17294,11 +17447,12 @@ export const stockCars: Vehicle[] = [
         "zh": "山东青岛",
         "en": "Qingdao, Shandong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 155
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17383,7 +17537,7 @@ export const stockCars: Vehicle[] = [
       "amount": 150000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0066",
@@ -17403,11 +17557,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 156
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17492,7 +17647,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0211",
@@ -17512,11 +17667,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 157
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17601,7 +17757,7 @@ export const stockCars: Vehicle[] = [
       "amount": 40000,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0029",
@@ -17621,11 +17777,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 158
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17710,7 +17867,7 @@ export const stockCars: Vehicle[] = [
       "amount": 28500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0082",
@@ -17727,11 +17884,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 159
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17816,7 +17974,7 @@ export const stockCars: Vehicle[] = [
       "amount": 29500,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0212",
@@ -17836,11 +17994,12 @@ export const stockCars: Vehicle[] = [
         "zh": "广东广州",
         "en": "Guangzhou, Guangdong"
       },
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 160
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -17925,7 +18084,7 @@ export const stockCars: Vehicle[] = [
       "amount": 68800,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0089",
@@ -17942,11 +18101,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 161
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -18031,7 +18191,7 @@ export const stockCars: Vehicle[] = [
       "amount": 34900,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0213",
@@ -18048,11 +18208,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 162
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -18137,7 +18298,7 @@ export const stockCars: Vehicle[] = [
       "amount": 31700,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0214",
@@ -18154,11 +18315,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 163
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -18243,7 +18405,7 @@ export const stockCars: Vehicle[] = [
       "amount": 34300,
       "currency": "CNY",
       "basis": "EXW",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     "stock": {
       "id": "A0215",
@@ -18260,11 +18422,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 164
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -18368,11 +18531,12 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 165
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
     }
   },
   {
@@ -18476,11 +18640,55 @@ export const stockCars: Vehicle[] = [
       "reserved": false,
       "msrpCny": null,
       "location": null,
-      "store": "广盛二手车城"
+      "store": "广盛二手车城",
+      "row": 166
     },
     "source": {
       "origin": "inventory",
-      "retrievedAt": "2026-12-01"
+      "retrievedAt": "2026-12-02"
+    }
+  },
+  {
+    "slug": "volkswagen-t-cross-2023-a0218",
+    "brand": "Volkswagen",
+    "model": "T-Cross",
+    "variant": "Facelift 1.5L Automatic Fashion",
+    "bodyType": "suv",
+    "powertrain": "gasoline",
+    "powertrainBasis": "model-designation",
+    "modelYear": 2023,
+    "seats": null,
+    "keySpecs": [],
+    "specGroups": [],
+    "images": [],
+    "availability": "in-stock",
+    "price": {
+      "amount": 60000,
+      "currency": "CNY",
+      "basis": "EXW",
+      "updatedAt": "2026-12-02"
+    },
+    "stock": {
+      "id": "A0218",
+      "condition": "used",
+      "mileageKm": 110000,
+      "registered": "2023-09",
+      "manufactured": null,
+      "engine": "1.5L",
+      "emission": "china-6",
+      "transmission": "automatic",
+      "drive": null,
+      "trim": "Facelift 1.5L Automatic Fashion",
+      "originalName": "大众 途铠 2023款 改款 1.5L 自动风尚版",
+      "reserved": false,
+      "msrpCny": 128900,
+      "location": null,
+      "store": "广盛二手车城",
+      "row": 167
+    },
+    "source": {
+      "origin": "inventory",
+      "retrievedAt": "2026-12-02"
     }
   }
 ];

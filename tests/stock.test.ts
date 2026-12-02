@@ -59,3 +59,10 @@ test("imported stock never exposes private fields", () => {
   const slugs = new Set(stockCars.map((c) => c.slug));
   assert.equal(slugs.size, stockCars.length, "slugs are unique");
 });
+
+test("default order: pinned models, then the newest stock list rows first", () => {
+  const pinned: Vehicle = { ...model, slug: "pinned", featured: true, featuredRank: 1 };
+  const older: Vehicle = { ...base, slug: "older", stock: { ...stockInfo("A3", 1000), row: 5 } };
+  const newer: Vehicle = { ...base, slug: "newer", stock: { ...stockInfo("A4", 1000), row: 90 } };
+  assert.deepEqual(sortVehicles([older, model, newer, pinned], "featured").map((v) => v.slug), ["pinned", "newer", "older", "model"]);
+});

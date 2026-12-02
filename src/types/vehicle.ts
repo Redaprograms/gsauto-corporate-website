@@ -187,6 +187,8 @@ export interface StockInfo {
   location?: { zh: string; en: string } | null;
   /** The store selling the car, as written in the 门店 column (see src/data/stores.ts). */
   store?: string | null;
+  /** Row of the car in the stock list. Higher = added later = shown first. */
+  row?: number;
 }
 
 export interface Vehicle {

@@ -6,7 +6,6 @@ Put the car's photos in its folder, then press Cmd+Shift+B in VS Code.
 Deleting or replacing a photo works the same way.
 
 - About 10 to 20 photos per car, the original files from the phone
-  (not sent through WhatsApp or WeChat, which shrink them).
   JPG, PNG and iPhone HEIC photos all work.
 - Photos are shown in name order. To choose the cover, name that photo
   "cover.jpg".

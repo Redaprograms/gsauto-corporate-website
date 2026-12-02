@@ -466,6 +466,8 @@ async function main() {
         location: placeOf(text(get(row, "origin")), id),
         // The store (门店) selling the car: links it to its store page (src/data/stores.ts).
         store: text(get(row, "store")) || null,
+        // Row in the stock list: cars added lower in the sheet (newer) are listed first.
+        row: r + 1,
       },
       source: { origin: "inventory", retrievedAt: updatedAt },
     });
