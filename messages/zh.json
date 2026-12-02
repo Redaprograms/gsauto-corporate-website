@@ -1082,6 +1082,25 @@
     "ask": "咨询该车行车辆",
     "askMessage": "您好 GSAUTO，我对 {store} 的车辆感兴趣。{url}",
     "quote": "询价",
-    "viewAll": "查看全部 {count} 辆车"
+    "viewAll": "查看全部 {count} 辆车",
+    "statCars": "在售车辆",
+    "statBrands": "品牌",
+    "statFrom": "价格低至",
+    "statNewEnergy": "新能源车",
+    "about": "车行介绍",
+    "details": "车行信息",
+    "location": "所在地",
+    "sinceLabel": "成立时间",
+    "status": "认证状态",
+    "verifiedBy": "已通过广盛认证",
+    "notVerified": "尚未认证",
+    "exportBy": "出口",
+    "exportByValue": "出口单证、报关和运输由广盛办理",
+    "services": "每辆车包含的服务",
+    "allBrands": "全部",
+    "ctaTitle": "对该车行的多辆车感兴趣？",
+    "ctaBody": "一次提交询价：我们会确认车辆是否在售，并报出全部车辆的出口单证和运输费用。",
+    "photos": "图片",
+    "yardFallback": "广盛出口基地，广州"
   }
 }

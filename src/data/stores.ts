@@ -25,8 +25,12 @@ export interface Store {
   since?: number;
   /** Checked by GSAUTO: shows the "Verified" badge. */
   verified?: boolean;
-  /** Logo in public/, e.g. "/images/stores/my-store.png". Without one, the store's initials are shown. */
+  /** Logo in public/, e.g. "/images/stores/my-store.png" (square; shown in a circle). Without one, the store's initials are shown. */
   logo?: string;
+  /** Wide banner photo at the top of the store page. Without one, a photo of one of its cars is used. */
+  cover?: string;
+  /** Photos of the store (showroom, yard, team), shown in its "About" section. */
+  photos?: string[];
   /** The text in the stock list's 门店 column for this store's cars. */
   stockListName?: string;
   /** Example store only: shows the cars of these brands (preview copies only). */
@@ -49,6 +53,8 @@ export const STORES: Store[] = [
     city: GUANGZHOU,
     verified: true,
     logo: "/images/site/logo-mark.png",
+    cover: "/images/site/yard-gate-aerial.webp",
+    photos: ["/images/site/hq-building.webp", "/images/site/yard-aerial.webp", "/images/site/yard-top-down.webp"],
     stockListName: "广盛二手车城",
   },
   ...[

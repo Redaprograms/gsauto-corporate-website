@@ -4,12 +4,12 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { localized, storeInitials, type Store } from "@/lib/stores";
 import { cn } from "@/lib/utils";
 
-/** The store's logo, or its initials on a coloured tile. */
+/** The store's logo in a circle (logos are round emblems), or its initials. */
 export function StoreLogo({ store, className }: { store: Store; className?: string }) {
   return (
-    <span className={cn("relative flex shrink-0 items-center justify-center overflow-hidden rounded-sm border border-porcelain-300 bg-white", className)}>
+    <span className={cn("relative flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-white shadow-lift ring-1 ring-porcelain-300", className)}>
       {store.logo ? (
-        <Image src={store.logo} alt="" fill sizes="96px" className="object-contain p-3" />
+        <Image src={store.logo} alt="" fill sizes="128px" className="object-cover" />
       ) : (
         <span aria-hidden="true" className="flex size-full items-center justify-center bg-signal-600 font-mono text-xl font-semibold tracking-wider text-white">
           {storeInitials(store)}

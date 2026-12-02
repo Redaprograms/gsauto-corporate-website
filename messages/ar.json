@@ -1082,6 +1082,25 @@
     "ask": "اسأل عن سيارات هذا المعرض",
     "askMessage": "مرحبًا GSAUTO، أنا مهتم بسيارات {store}. {url}",
     "quote": "اطلب عرض سعر",
-    "viewAll": "عرض كل السيارات ({count})"
+    "viewAll": "عرض كل السيارات ({count})",
+    "statCars": "سيارات معروضة",
+    "statBrands": "العلامات التجارية",
+    "statFrom": "الأسعار تبدأ من",
+    "statNewEnergy": "كهربائية وهجينة",
+    "about": "عن المعرض",
+    "details": "معلومات المعرض",
+    "location": "الموقع",
+    "sinceLabel": "يعمل منذ",
+    "status": "الحالة",
+    "verifiedBy": "موثّق من GSAUTO",
+    "notVerified": "لم يُوثَّق بعد",
+    "exportBy": "التصدير",
+    "exportByValue": "المستندات والجمارك والشحن عبر GSAUTO",
+    "services": "مشمول مع كل سيارة",
+    "allBrands": "الكل",
+    "ctaTitle": "هل تهتم بعدة سيارات من هذا المعرض؟",
+    "ctaBody": "أرسل طلبًا واحدًا: نؤكد التوفر ونقدّم عرض سعر لمستندات التصدير والشحن لجميعها.",
+    "photos": "الصور",
+    "yardFallback": "قاعدة GSAUTO للتصدير، قوانغتشو"
   }
 }

@@ -1082,6 +1082,25 @@
     "ask": "Ask about this store's cars",
     "askMessage": "Hello GSAUTO, I'm interested in the cars of {store}. {url}",
     "quote": "Request a quote",
-    "viewAll": "See all {count} cars"
+    "viewAll": "See all {count} cars",
+    "statCars": "Cars listed",
+    "statBrands": "Brands",
+    "statFrom": "Prices from",
+    "statNewEnergy": "Electric & hybrid",
+    "about": "About the store",
+    "details": "Store details",
+    "location": "Location",
+    "sinceLabel": "Trading since",
+    "status": "Status",
+    "verifiedBy": "Verified by GSAUTO",
+    "notVerified": "Not verified yet",
+    "exportBy": "Export",
+    "exportByValue": "Documents, customs and shipping by GSAUTO",
+    "services": "Included with every car",
+    "allBrands": "All",
+    "ctaTitle": "Interested in several cars from this store?",
+    "ctaBody": "Send one request: we confirm availability and quote export documents and shipping for all of them.",
+    "photos": "Photos",
+    "yardFallback": "GSAUTO export base, Guangzhou"
   }
 }

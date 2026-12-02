@@ -1082,6 +1082,25 @@
     "ask": "Questions sur ses véhicules",
     "askMessage": "Bonjour GSAUTO, les véhicules de {store} m’intéressent. {url}",
     "quote": "Demander un devis",
-    "viewAll": "Voir les {count} véhicules"
+    "viewAll": "Voir les {count} véhicules",
+    "statCars": "Véhicules en vente",
+    "statBrands": "Marques",
+    "statFrom": "Prix à partir de",
+    "statNewEnergy": "Électriques et hybrides",
+    "about": "À propos du concessionnaire",
+    "details": "Informations",
+    "location": "Emplacement",
+    "sinceLabel": "En activité depuis",
+    "status": "Statut",
+    "verifiedBy": "Vérifié par GSAUTO",
+    "notVerified": "Pas encore vérifié",
+    "exportBy": "Exportation",
+    "exportByValue": "Documents, douane et transport par GSAUTO",
+    "services": "Inclus avec chaque véhicule",
+    "allBrands": "Toutes",
+    "ctaTitle": "Plusieurs véhicules de ce concessionnaire vous intéressent ?",
+    "ctaBody": "Envoyez une seule demande : nous confirmons la disponibilité et chiffrons les documents d’exportation et le transport pour tous.",
+    "photos": "Photos",
+    "yardFallback": "Base d’exportation GSAUTO, Guangzhou"
   }
 }
