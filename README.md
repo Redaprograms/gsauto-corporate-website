@@ -50,12 +50,15 @@ npm run build
 npm run check
 ```
 
-## Cars and stores: the admin page
+## Cars, stores, news, bids and mall: the admin page
 
-The yard's cars and the stores (dealers at the base) are edited in a browser, on the website's admin page: **`/admin`** (for now `http://43.161.206.169/admin`), with one password. It works from any computer or phone; nothing needs to be installed. The page is in Chinese and English.
+The yard's cars, the stores (dealers at the base), the news, the auction lots and the mall products are edited in a browser, on the website's admin page: **`/admin`** (for now `http://43.161.206.169/admin`), with one password. It works from any computer or phone; nothing needs to be installed. The page is in Chinese and English.
 
 - **车辆 Cars**: add a car, change it (price, status…), add its photos (cover first; iPhone HEIC works), or delete it. A sold car is set to **已售 Sold**: it leaves the website but stays in the list. New stock IDs continue after the highest one (A0218, A0219…).
-- **门店 Stores**: add or edit a store (names and description in Chinese and English, optionally French, Arabic, Russian), its logo, cover photo and photos, the Verified badge, the order on the Stores page, or hide it. Each car's store is chosen on the car.
+- **门店 Stores**: add or edit a store (names and description in Chinese and English, optionally French, Arabic, Russian), its logo, cover photo and photos, the Verified badge, its own contacts (phone, WhatsApp, email, WeChat ID and QR code: its page shows them instead of GSAUTO's), the order on the Stores page, or hide it. Each car's store is chosen on the car.
+- **新闻 News**: write an article (title, summary, text; category and date) and add its photos (the first is the cover). Its web address comes from the English title.
+- **竞拍 Bids**: add an auction lot (name, starting bid in US dollars, opening and closing time in China time, condition, location, notes) and its photos, or link it to a stock car (its photos and details are used). The Bid page lists a lot between those times; bids arrive as inquiries.
+- **商城 Mall**: add a product (charger, spare part…: name, category, unit price in US dollars or "on request", minimum order, brand, part number, models it fits, description) and its photos. Each product has its own page with an inquiry and a WhatsApp button.
 - **设置 Settings**: download every car as a spreadsheet; import a stock list exported to Excel (same stock ID = updated, new ID = added, other cars unchanged; private columns are never read); change the password.
 
 Every change rebuilds the website on the server by itself (2–4 minutes; the site stays online). The bar at the top says when it is done, and lists anything to fix.
@@ -107,7 +110,7 @@ The form never reports success until a configured transport succeeds. It is rate
 
 The website runs on a Tencent Cloud Lighthouse server in Hong Kong (`43.161.206.169`, Ubuntu). nginx receives visitors and passes them to the site, which restarts by itself after a reboot (`gsauto` service).
 
-**Cars, stores and photos** are changed on the admin page (see above): the server rebuilds the website by itself.
+**Cars, stores, news, lots, products and photos** are changed on the admin page (see above): the server rebuilds the website by itself.
 
 **Code changes** (texts, design, features) made in this project: `Terminal > Run Task… > Website: publish code to the server` in VS Code (`npm run deploy`). It copies the project to the server (never the cars, stores, photos, stock lists or `.env` files), rebuilds and restarts it (2–4 minutes), and says when it is online.
 

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { chineseName, dictionaryWith, recordsFromSheet, resolve, slugify, type CarRecord, type StoreRecord } from "../src/lib/stock/records.ts";
+import { chineseName, dictionaryWith, internationalPhone, recordsFromSheet, resolve, slugify, type CarRecord, type StoreRecord } from "../src/lib/stock/records.ts";
 
 const car = (over: Partial<CarRecord> = {}): CarRecord => ({ id: "A1", status: "available", brand: "比亚迪", series: "元UP", year: 2024, trim: "401KM 活力版", ...over });
 const stores: StoreRecord[] = [{ slug: "gs-city", name: { zh: "广盛二手车城", en: "GS City" }, description: {} }];
@@ -66,4 +66,12 @@ test("a stock list is read into cars", () => {
 test("store web addresses come from the English name", () => {
   assert.equal(slugify("Star Motors (Guangzhou)"), "star-motors-guangzhou");
   assert.equal(slugify("广盛"), "");
+});
+
+test("phone numbers become international for call and WhatsApp links", () => {
+  assert.equal(internationalPhone("138 0013 8000"), "+8613800138000");
+  assert.equal(internationalPhone("+86 133 1889 4057"), "+8613318894057");
+  assert.equal(internationalPhone("020-1234 5678"), "+862012345678");
+  assert.equal(internationalPhone("0044 7933 166321"), "+447933166321");
+  assert.equal(internationalPhone(""), null);
 });

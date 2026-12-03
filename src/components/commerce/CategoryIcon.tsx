@@ -1,8 +1,9 @@
-import { CarFront, Cpu, Lightbulb, PlugZap, Sofa, Wrench, type LucideIcon } from "lucide-react";
+import { CarFront, Cog, Cpu, Lightbulb, PlugZap, Sofa, Wrench, type LucideIcon } from "lucide-react";
 import type { MallCategory } from "@/types/commerce";
 
 const ICONS: Record<MallCategory, LucideIcon> = {
   "ev-charging": PlugZap,
+  "spare-parts": Cog,
   "tyres-wheels": CarFront,
   maintenance: Wrench,
   "body-lighting": Lightbulb,

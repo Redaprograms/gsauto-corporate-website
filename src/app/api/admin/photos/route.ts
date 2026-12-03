@@ -1,19 +1,19 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { authorized } from "@/lib/admin/auth";
-import { AdminError, addPhotos, deletePhoto, listPhotos, requestPublish, setCover, setStoreImage, thumbnail, type Owner } from "@/lib/admin/data";
+import { AdminError, addPhotos, deletePhoto, listPhotos, OWNER_KEYS, requestPublish, setCover, setStoreImage, STORE_IMAGE_KINDS, thumbnail, type Owner, type StoreImageKind } from "@/lib/admin/data";
 import { denied, failure } from "@/lib/admin/http";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-/** Whose photos: ?car=<stock ID> or ?store=<slug>. */
+/** Whose photos: ?car=<stock ID>, ?store=<slug>, ?news=, ?lot= or ?product=<id>. */
 function owner(request: NextRequest): Owner {
   const { searchParams } = request.nextUrl;
-  const car = searchParams.get("car");
-  if (car) return { car };
-  const store = searchParams.get("store");
-  if (store) return { store };
-  throw new AdminError("Missing car or store");
+  for (const key of OWNER_KEYS) {
+    const value = searchParams.get(key);
+    if (value) return { [key]: value } as Owner;
+  }
+  throw new AdminError("Missing car, store or item");
 }
 
 /** The photos (?car=… or ?store=…), or one photo's preview (&thumb=name.jpg). */
@@ -30,7 +30,7 @@ export async function GET(request: NextRequest) {
   }
 }
 
-/** Add photos (form field "files"); for a store, &kind=logo or &kind=cover sets that photo. Then publish. */
+/** Add photos (form field "files"); for a store, &kind=logo, cover or wechat sets that picture. Then publish. */
 export async function POST(request: NextRequest) {
   if (!(await authorized(request))) return denied();
   try {
@@ -39,7 +39,7 @@ export async function POST(request: NextRequest) {
     const files = form.getAll("files").filter((f): f is File => f instanceof File && f.size > 0);
     if (!files.length) throw new AdminError("请选择照片 · Choose photos");
     const kind = request.nextUrl.searchParams.get("kind");
-    if ("store" in who && (kind === "logo" || kind === "cover")) await setStoreImage(who.store, kind, files[0]!);
+    if ("store" in who && STORE_IMAGE_KINDS.includes(kind as StoreImageKind)) await setStoreImage(who.store, kind as StoreImageKind, files[0]!);
     else await addPhotos(who, files);
     await requestPublish();
     return NextResponse.json({ ok: true });
@@ -48,12 +48,11 @@ export async function POST(request: NextRequest) {
   }
 }
 
-/** Make a car photo the cover (?car=…&name=…), then publish. */
+/** Make a photo the cover (?car=…, ?news=…, ?lot=… or ?product=…, &name=…), then publish. */
 export async function PATCH(request: NextRequest) {
   if (!(await authorized(request))) return denied();
-  const { searchParams } = request.nextUrl;
   try {
-    await setCover(searchParams.get("car") ?? "", searchParams.get("name") ?? "");
+    await setCover(owner(request), request.nextUrl.searchParams.get("name") ?? "");
     await requestPublish();
     return NextResponse.json({ ok: true });
   } catch (error) {

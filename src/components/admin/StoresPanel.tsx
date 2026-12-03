@@ -119,6 +119,7 @@ interface Form {
   since: string;
   verified: boolean;
   hidden: boolean;
+  contact: { phone: string; whatsapp: string; email: string; wechatId: string };
 }
 
 function toForm(store: StoreRecord | null): Form {
@@ -129,6 +130,7 @@ function toForm(store: StoreRecord | null): Form {
     since: store?.since ? String(store.since) : "",
     verified: store?.verified ?? false,
     hidden: store?.hidden ?? false,
+    contact: { phone: store?.contact?.phone ?? "", whatsapp: store?.contact?.whatsapp ?? "", email: store?.contact?.email ?? "", wechatId: store?.contact?.wechatId ?? "" },
   };
 }
 
@@ -139,6 +141,7 @@ function StoreEditor({ store, flash, onClose, onChanged }: { store: AdminStore |
   const [busy, setBusy] = useState(false);
   const dirty = JSON.stringify(form) !== JSON.stringify(initial);
 
+  const setContact = (key: keyof Form["contact"]) => (e: React.ChangeEvent<HTMLInputElement>) => setForm((f) => ({ ...f, contact: { ...f.contact, [key]: e.target.value } }));
   const setText = (field: "name" | "description" | "city", lang: Lang) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setForm((f) => ({ ...f, [field]: { ...f[field], [lang]: e.target.value } }));
 
   function close() {
@@ -256,6 +259,29 @@ function StoreEditor({ store, flash, onClose, onChanged }: { store: AdminStore |
             </label>
           </div>
 
+          <div>
+            <h3 className="font-semibold">联系方式 <span className="font-normal text-steel-500">· Contact</span></h3>
+            <p className="mt-1 text-xs leading-5 text-ink-700">
+              门店页面显示这些联系方式，客户直接联系门店。全部留空 = 显示广盛的联系方式。微信二维码在保存后上传。
+              <br />
+              <span className="text-steel-500">The store page shows these, so buyers contact the store directly. All empty = GSAUTO’s contacts are shown. Upload the WeChat QR code after saving.</span>
+            </p>
+            <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <Field label="电话" en="Phone" hint="例如 138 0013 8000">
+                <input className={inputClass} type="tel" value={form.contact.phone} onChange={setContact("phone")} maxLength={30} />
+              </Field>
+              <Field label="WhatsApp" en="WhatsApp" hint="带国家代码，例如 +86 138 0013 8000 · With country code">
+                <input className={inputClass} type="tel" value={form.contact.whatsapp} onChange={setContact("whatsapp")} maxLength={30} />
+              </Field>
+              <Field label="邮箱" en="Email">
+                <input className={inputClass} type="email" value={form.contact.email} onChange={setContact("email")} maxLength={120} />
+              </Field>
+              <Field label="微信号" en="WeChat ID">
+                <input className={inputClass} value={form.contact.wechatId} onChange={setContact("wechatId")} maxLength={40} />
+              </Field>
+            </div>
+          </div>
+
           <Notice message={message} />
 
           <div className="sticky bottom-0 -mx-5 flex flex-wrap items-center justify-between gap-3 border-t border-porcelain-300 bg-white/95 px-5 py-3 backdrop-blur sm:-mx-7 sm:px-7">
@@ -278,10 +304,11 @@ function StoreEditor({ store, flash, onClose, onChanged }: { store: AdminStore |
 
       {store ? (
         <>
-          <Card title="标志和封面" en="Logo and cover photo">
-            <div className="grid gap-6 sm:grid-cols-2">
+          <Card title="标志、封面和微信二维码" en="Logo, cover photo and WeChat QR code">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               <SingleImage store={store} kind="logo" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
               <SingleImage store={store} kind="cover" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
+              <SingleImage store={store} kind="wechat" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
             </div>
           </Card>
           <Card title="门店照片" en="Store photos">
@@ -296,12 +323,18 @@ function StoreEditor({ store, flash, onClose, onChanged }: { store: AdminStore |
 }
 
 /** The store's logo or cover photo: one picture, replaced by uploading another. */
-function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: "logo" | "cover"; onChanged: () => void }) {
+const IMAGE_TEXT = {
+  logo: { zh: "标志", en: "Logo", hint: "正方形图片，显示为圆形。没有标志时显示名称缩写。· Square picture, shown in a circle. Without one, the name’s initials show.", remove: "删除标志？· Remove the logo?" },
+  cover: { zh: "封面照片", en: "Cover photo", hint: "门店页面顶部的宽幅照片。没有时使用一辆车的照片。· Wide photo at the top of the store page. Without one, a car photo is used.", remove: "删除封面照片？· Remove the cover photo?" },
+  wechat: { zh: "微信二维码", en: "WeChat QR code", hint: "门店微信的二维码（截图即可）。客户扫码添加门店。· The store’s WeChat QR code (a screenshot is fine). Buyers scan it to add the store.", remove: "删除微信二维码？· Remove the WeChat QR code?" },
+} as const;
+
+function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: keyof typeof IMAGE_TEXT; onChanged: () => void }) {
   const input = useRef<HTMLInputElement>(null);
   const [progress, setProgress] = useState<number | null>(null);
   const [message, setMessage] = useState<Message>(null);
   const file = store.photos.find((p) => p.name.toLowerCase().startsWith(`${kind}.`));
-  const isLogo = kind === "logo";
+  const text = IMAGE_TEXT[kind];
 
   async function send(files: FileList) {
     const form = new FormData();
@@ -320,7 +353,7 @@ function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: "log
   }
 
   async function remove() {
-    if (!file || !window.confirm(isLogo ? "删除标志？· Remove the logo?" : "删除封面照片？· Remove the cover photo?")) return;
+    if (!file || !window.confirm(text.remove)) return;
     try {
       await api(`/api/admin/photos?store=${encodeURIComponent(store.slug)}&name=${encodeURIComponent(file.name)}`, { method: "DELETE" });
       onChanged();
@@ -332,12 +365,12 @@ function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: "log
   return (
     <div>
       <p className="font-medium">
-        {isLogo ? "标志" : "封面照片"} <span className="font-normal text-steel-500">· {isLogo ? "Logo" : "Cover photo"}</span>
+        {text.zh} <span className="font-normal text-steel-500">· {text.en}</span>
       </p>
       <p className="mt-1 text-xs text-steel-500">
-        {isLogo ? "正方形图片，显示为圆形。没有标志时显示名称缩写。· Square picture, shown in a circle. Without one, the name’s initials show." : "门店页面顶部的宽幅照片。没有时使用一辆车的照片。· Wide photo at the top of the store page. Without one, a car photo is used."}
+        {text.hint}
       </p>
-      <div className={cn("mt-3 overflow-hidden bg-porcelain-200", isLogo ? "size-28 rounded-full" : "aspect-[16/7] rounded-xs")}>
+      <div className={cn("mt-3 overflow-hidden bg-porcelain-200", kind === "logo" ? "size-28 rounded-full" : kind === "wechat" ? "size-36 rounded-xs border border-porcelain-300" : "aspect-[16/7] rounded-xs")}>
         {file && (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={`/api/admin/photos?store=${encodeURIComponent(store.slug)}&thumb=${encodeURIComponent(file.name)}&v=${file.v}`} alt="" className="size-full object-cover" />

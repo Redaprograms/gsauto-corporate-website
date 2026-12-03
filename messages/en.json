@@ -563,7 +563,9 @@
     "backToNews": "All news",
     "related": "More articles",
     "share": "Share",
-    "pendingBanner": "Preview — this article is pending company approval and is hidden in production."
+    "pendingBanner": "Preview — this article is pending company approval and is hidden in production.",
+    "readMore": "Read more",
+    "noneYet": "News will be published here soon."
   },
   "contact": {
     "metaTitle": "Contact",
@@ -764,7 +766,10 @@
     "wechatAdd": "Add us on WeChat",
     "wechatScan": "Scan with WeChat to add us",
     "close": "Close",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "storeWhatsappTip": "Chat with this store",
+    "storeWechatHint": "Scan with WeChat, or search the store's WeChat ID:",
+    "storeWechatIdHint": "Search this WeChat ID in WeChat:"
   },
   "lease": {
     "metaTitle": "Leasing & financing",
@@ -890,7 +895,16 @@
     "closesIn": "Closes in",
     "closesOn": "Closes {date} (China time)",
     "closed": "Closed",
-    "timeLeft": "{days}d {hours}h {minutes}m"
+    "timeLeft": "{days}d {hours}h {minutes}m",
+    "conditionLabel": "Condition",
+    "year": "Model year",
+    "mileageLabel": "Mileage",
+    "locationLabel": "Location",
+    "notesTitle": "About this lot",
+    "opensOn": "Bids open {date} (China time)",
+    "closedNotice": "This lot is closed.",
+    "backToLots": "See the lots open now",
+    "viewCar": "Full details of this car"
   },
   "mall": {
     "metaTitle": "Parts & accessories",
@@ -912,6 +926,10 @@
       "ev-charging": {
         "title": "EV charging",
         "body": "Wall boxes, portable chargers and adapters."
+      },
+      "spare-parts": {
+        "title": "Spare parts",
+        "body": "Original and replacement parts for Chinese vehicles."
       },
       "tyres-wheels": {
         "title": "Tyres & wheels",
@@ -950,7 +968,18 @@
         "title": "Ship with your vehicles",
         "body": "Parts can travel in the same shipment as your vehicles to save on freight."
       }
-    }
+    },
+    "productNo": "Product no.",
+    "partNumber": "Part no. (OE)",
+    "brand": "Brand",
+    "fitsLabel": "Fits",
+    "minimumOrder": "Minimum order",
+    "unitPrice": "Unit price",
+    "askProduct": "Ask about this product",
+    "askProductMessage": "Hello GSAUTO, I'm interested in {product} (product no. {sku}). {url}",
+    "noImage": "Photos on request",
+    "description": "Description",
+    "related": "More in this category"
   },
   "stock": {
     "km": "{km} km",
@@ -1101,7 +1130,12 @@
     "ctaTitle": "Interested in several cars from this store?",
     "ctaBody": "Send one request: we confirm availability and quote export documents and shipping for all of them.",
     "photos": "Photos",
-    "yardFallback": "GSAUTO export base, Guangzhou"
+    "yardFallback": "GSAUTO export base, Guangzhou",
+    "askStoreMessage": "Hello {store}, I found your cars on the GSAUTO website and I'm interested. {url}",
+    "contactTitle": "Contact the store",
+    "phone": "Phone",
+    "email": "Email",
+    "wechat": "WeChat"
   },
   "maps": {
     "openIn": "Open in",

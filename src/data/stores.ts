@@ -29,6 +29,19 @@ export interface Store {
   photos?: string[];
   /** Example store only: shows the cars of these brands (preview copies only). */
   exampleBrands?: string[];
+  /** The store's own contacts: its page shows them instead of GSAUTO's. */
+  contact?: StoreContactInfo;
+}
+
+/** Phone and WhatsApp in international form (+86…), with the number as typed for display. */
+export interface StoreContactInfo {
+  phone?: string;
+  phoneDisplay?: string;
+  whatsapp?: string;
+  whatsappDisplay?: string;
+  email?: string;
+  wechatId?: string;
+  wechatQr?: string;
 }
 
 const GUANGZHOU: Localized = { en: "Guangzhou", zh: "广州", fr: "Canton", ar: "قوانغتشو", ru: "Гуанчжоу" };

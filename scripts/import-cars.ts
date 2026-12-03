@@ -14,6 +14,9 @@
  *    the hash changes with the photo, so browsers never show an old copy)
  * - with GSAUTO_STORES_FILE: `src/data/stores.generated.ts` and the store
  *   photos in `public/images/stores/<slug>/`
+ * - with GSAUTO_CONTENT_DIR (the admin page's data folder): the news, auction
+ *   lots and mall products in `src/data/content.generated.ts`, their photos in
+ *   `public/images/{news,lots,products}/<id>/`
  *
  * Only public information is copied. Floor prices, negotiation room,
  * purchase dates, appraisers, plates and VINs are never read.
@@ -28,8 +31,10 @@ import sharp from "sharp";
 import { BRAND_NAMES } from "../src/data/brands.ts";
 import { generatedStores } from "../src/data/stores.generated.ts";
 import { brandKey } from "../src/lib/catalog.ts";
-import { chineseName, dictionaryWith, LANGS, recordsFromSheet, resolve, STOCK_ID, STORE_SLUG, textIn, type CarRecord, type LocalizedText, type Note, type StoreRecord } from "../src/lib/stock/records.ts";
-import type { Store } from "../src/data/stores.ts";
+import { chineseName, dictionaryWith, internationalPhone, LANGS, recordsFromSheet, resolve, STOCK_ID, STORE_SLUG, textIn, type CarRecord, type LocalizedText, type Note, type StoreRecord } from "../src/lib/stock/records.ts";
+import type { Store, StoreContactInfo } from "../src/data/stores.ts";
+import { CONTENT_ID, PHOTO_FOLDERS, type ContentKind, type LotRecord, type NewsRecord, type ProductRecord } from "../src/lib/content/records.ts";
+import type { AuctionLot, MallProduct, NewsPost, WebImage } from "../src/types/commerce.ts";
 import type { Vehicle, VehicleImage } from "../src/types/vehicle.ts";
 
 const root = process.cwd();
@@ -40,6 +45,8 @@ const CARS_FILE = env("GSAUTO_CARS_FILE");
 /** The stores saved by the admin page, and their photos (on the server). */
 const STORES_FILE = env("GSAUTO_STORES_FILE");
 const STORE_PHOTOS_DIR = env("GSAUTO_STORE_PHOTOS_DIR") ?? path.join(root, "inventory", "store-photos");
+/** The admin page's data folder: news.json, lots.json, products.json and their photos (on the server). */
+const CONTENT_DIR = env("GSAUTO_CONTENT_DIR");
 
 /** A stock list in Excel: the file given on the command line, GSAUTO_STOCK_FILE, or the newest in the project folder. */
 function findInventory(): string | null {
@@ -61,6 +68,7 @@ const PHOTO_CACHE = env("GSAUTO_PHOTO_CACHE") ?? path.join(root, "inventory", ".
 const REPORT = env("GSAUTO_IMPORT_REPORT");
 const OUTPUT = path.join(root, "src", "data", "stock", "cars.generated.ts");
 const STORES_OUTPUT = path.join(root, "src", "data", "stores.generated.ts");
+const CONTENT_OUTPUT = path.join(root, "src", "data", "content.generated.ts");
 
 const PHOTO_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif", ".avif", ".tif", ".tiff"]);
 // Website copies: wide enough for the gallery on a large retina screen; the
@@ -129,7 +137,7 @@ const isPhoto = (f: string) => !f.startsWith(".") && PHOTO_EXTENSIONS.has(path.e
  * into public/images/<urlDir>/. Unchanged folders are skipped (photo cache).
  * `label` names the car or store in notes; `width` may differ per photo.
  */
-async function webCopies(key: string, dir: string, files: string[], urlDir: string, label: string, cache: PhotoCache, width: (file: string) => number = () => MAX_PHOTO_WIDTH): Promise<VehicleImage[]> {
+async function webCopies(key: string, dir: string, files: string[], urlDir: string, label: string, cache: PhotoCache, width: (file: string) => number = () => MAX_PHOTO_WIDTH, lossless: (file: string) => boolean = () => false): Promise<VehicleImage[]> {
   const outDir = path.join(root, "public", "images", urlDir);
   if (!files.length) {
     fs.rmSync(outDir, { recursive: true, force: true });
@@ -140,7 +148,7 @@ async function webCopies(key: string, dir: string, files: string[], urlDir: stri
     PHOTO_SETTINGS,
     ...files.map((f) => {
       const stat = fs.statSync(path.join(dir, f));
-      return `${f}:${stat.size}:${stat.mtimeMs}${width(f) === MAX_PHOTO_WIDTH ? "" : `:${width(f)}`}`;
+      return `${f}:${stat.size}:${stat.mtimeMs}${width(f) === MAX_PHOTO_WIDTH ? "" : `:${width(f)}`}${lossless(f) ? ":lossless" : ""}`;
     }),
   ].join("|");
   const cached = cache[key];
@@ -167,7 +175,8 @@ async function webCopies(key: string, dir: string, files: string[], urlDir: stri
       const { data, info } = await sharp(source)
         .rotate()
         .resize({ width: width(file), height: width(file) < MAX_PHOTO_WIDTH ? width(file) : undefined, fit: "inside", withoutEnlargement: true })
-        .webp({ quality: PHOTO_QUALITY, effort: PHOTO_EFFORT })
+        // QR codes stay sharp (lossless), so phones can still scan them.
+        .webp(lossless(file) ? { lossless: true, effort: PHOTO_EFFORT } : { quality: PHOTO_QUALITY, effort: PHOTO_EFFORT })
         .toBuffer({ resolveWithObject: true });
       // The name carries a hash of the content, so a changed photo gets a new
       // address and browsers and image caches never show the old one.
@@ -196,17 +205,32 @@ async function carPhotos(id: string, alt: string, cache: PhotoCache): Promise<Ve
   return images.map((img, i) => ({ ...img, alt: `${alt} – ${i + 1}` }));
 }
 
-/** A store's logo ("logo.*"), cover ("cover.*") and other photos, in data/store-photos/<slug>/. */
-async function storePhotos(slug: string, name: string, cache: PhotoCache): Promise<Pick<Store, "logo" | "cover" | "photos">> {
+/** A store's logo ("logo.*"), cover ("cover.*"), WeChat QR code ("wechat.*") and other photos, in data/store-photos/<slug>/. */
+async function storePhotos(slug: string, name: string, cache: PhotoCache): Promise<Pick<Store, "logo" | "cover" | "photos"> & { wechatQr?: string }> {
   const dir = path.join(STORE_PHOTOS_DIR, slug);
   const all = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter(isPhoto).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
   const logo = all.find((f) => /^logo\./i.test(f));
   const cover = all.find((f) => /^cover\./i.test(f));
-  const photos = all.filter((f) => f !== logo && f !== cover);
-  const files = [logo, cover, ...photos].filter((f): f is string => Boolean(f));
-  const images = await webCopies(`store:${slug}`, dir, files, `stores/${slug}`, name, cache, (f) => (f === logo ? 512 : MAX_PHOTO_WIDTH));
+  const wechat = all.find((f) => /^wechat\./i.test(f));
+  const photos = all.filter((f) => f !== logo && f !== cover && f !== wechat);
+  const files = [logo, cover, wechat, ...photos].filter((f): f is string => Boolean(f));
+  const images = await webCopies(`store:${slug}`, dir, files, `stores/${slug}`, name, cache, (f) => (f === logo ? 512 : f === wechat ? 600 : MAX_PHOTO_WIDTH), (f) => f === wechat);
   const src = (file: string | undefined) => images.find((img) => img.alt === file)?.src;
-  return { logo: src(logo), cover: src(cover), photos: photos.map(src).filter((s): s is string => Boolean(s)) };
+  return { logo: src(logo), cover: src(cover), wechatQr: src(wechat), photos: photos.map(src).filter((s): s is string => Boolean(s)) };
+}
+
+/** The store's own contacts for its page (phone numbers in +86… form for links), or nothing. */
+function storeContact(store: StoreRecord, wechatQr: string | undefined): StoreContactInfo | undefined {
+  const c = store.contact ?? {};
+  const contact: StoreContactInfo = {};
+  const phone = internationalPhone(c.phone);
+  if (phone) Object.assign(contact, { phone, phoneDisplay: c.phone!.trim() });
+  const whatsapp = internationalPhone(c.whatsapp);
+  if (whatsapp) Object.assign(contact, { whatsapp, whatsappDisplay: c.whatsapp!.trim() });
+  if (c.email?.trim()) contact.email = c.email.trim();
+  if (c.wechatId?.trim()) contact.wechatId = c.wechatId.trim();
+  if (wechatQr) contact.wechatQr = wechatQr;
+  return Object.keys(contact).length ? contact : undefined;
 }
 
 // --------------------------------------------------------------------------- main
@@ -256,6 +280,113 @@ function texts(value: LocalizedText | null | undefined): (Store["name"]) | undef
   const out: Store["name"] = { en };
   for (const lang of LANGS) if (lang !== "en" && value?.[lang]?.trim()) out[lang] = value[lang]!.trim();
   return out;
+}
+
+// --------------------------------------------------------- news, lots, products
+
+/** An item's photos (data/<kind>-photos/<id>/): "cover…" first, then in natural order. */
+async function itemPhotos(kind: ContentKind, id: string, label: string, alt: string, cache: PhotoCache): Promise<WebImage[]> {
+  const dir = path.join(CONTENT_DIR!, PHOTO_FOLDERS[kind], id);
+  const files = (fs.existsSync(dir) ? fs.readdirSync(dir) : [])
+    .filter(isPhoto)
+    .sort((a, b) => Number(!/^cover/i.test(a)) - Number(!/^cover/i.test(b)) || a.localeCompare(b, "en", { numeric: true }));
+  const images = await webCopies(`${kind}:${id}`, dir, files, `${kind}/${id.toLowerCase()}`, label, cache);
+  return images.map((img, i) => ({ src: img.src, alt: images.length > 1 ? `${alt} – ${i + 1}` : alt, width: img.width, height: img.height }));
+}
+
+function readItems<T extends { id: string; hidden?: boolean }>(kind: ContentKind, label: string): T[] {
+  const file = path.join(CONTENT_DIR!, `${kind}.json`);
+  if (!fs.existsSync(file)) return [];
+  return readJson<{ items: T[] }>(file).items.filter((item) => {
+    if (item.hidden) return false;
+    if (CONTENT_ID.test(item.id)) return true;
+    warn(`${label} "${item.id}" has an invalid ID, not shown.`, `${label}「${item.id}」编号无效，未显示。`, "error");
+    return false;
+  });
+}
+
+/** Removes the website photos and cached copies of items no longer shown. */
+function tidy(kind: ContentKind, ids: string[], cache: PhotoCache) {
+  const keep = new Set(ids.map((id) => id.toLowerCase()));
+  const dir = path.join(root, "public", "images", kind);
+  if (fs.existsSync(dir)) for (const entry of fs.readdirSync(dir)) if (!keep.has(entry)) fs.rmSync(path.join(dir, entry), { recursive: true, force: true });
+  for (const key of Object.keys(cache)) if (key.startsWith(`${kind}:`) && !keep.has(key.slice(kind.length + 1).toLowerCase())) delete cache[key];
+}
+
+/** News, auction lots and mall products from the admin page, into content.generated.ts. */
+async function importContent(cars: Vehicle[], cache: PhotoCache) {
+  const news: NewsPost[] = [];
+  for (const item of readItems<NewsRecord>("news", "News")) {
+    const title = texts(item.title);
+    if (!title) continue;
+    news.push({
+      slug: item.id,
+      category: item.category,
+      date: item.date,
+      title,
+      ...(texts(item.summary) ? { summary: texts(item.summary) } : {}),
+      body: texts(item.body) ?? { en: "" },
+      images: await itemPhotos("news", item.id, title.zh ?? title.en, title.en, cache),
+    });
+  }
+  news.sort((a, b) => b.date.localeCompare(a.date));
+
+  const lots: AuctionLot[] = [];
+  for (const item of readItems<LotRecord>("lots", "Lot")) {
+    const title = texts(item.title);
+    if (!title) continue;
+    const car = item.car ? cars.find((c) => c.stock!.id.toUpperCase() === item.car!.toUpperCase()) : undefined;
+    if (item.car && !car) warn(`Lot ${item.id}: stock car ${item.car} is not on the website (sold or deleted?): the lot shows without it.`, `拍品 ${item.id}：库存车辆 ${item.car} 不在网站上（已售或已删除？），拍品不显示该车的信息。`);
+    let images = await itemPhotos("lots", item.id, `${item.id} ${title.zh ?? title.en}`, title.en, cache);
+    if (!images.length && car) images = car.images.map(({ src, alt, width, height }) => ({ src, alt, width, height }));
+    const year = item.year ?? car?.modelYear ?? undefined;
+    const mileageKm = item.mileageKm ?? car?.stock?.mileageKm ?? undefined;
+    lots.push({
+      id: item.id,
+      title,
+      ...(car ? { vehicleSlug: car.slug } : {}),
+      condition: item.condition,
+      ...(year ? { year } : {}),
+      ...(mileageKm != null ? { mileageKm } : {}),
+      location: texts(item.location) ?? { en: "Guangzhou", zh: "广州", fr: "Canton", ar: "قوانغتشو", ru: "Гуанчжоу" },
+      images,
+      startingBid: item.startingBid,
+      opensAt: item.opensAt,
+      closesAt: item.closesAt,
+      ...(texts(item.notes) ? { notes: texts(item.notes) } : {}),
+    });
+  }
+
+  const products: MallProduct[] = [];
+  for (const item of readItems<ProductRecord>("products", "Product")) {
+    const name = texts(item.name);
+    if (!name) continue;
+    products.push({
+      sku: item.id,
+      name,
+      ...(texts(item.description) ? { description: texts(item.description) } : {}),
+      category: item.category,
+      images: await itemPhotos("products", item.id, `${item.id} ${name.zh ?? name.en}`, name.en, cache),
+      price: item.price ?? null,
+      ...(item.moq ? { moq: item.moq } : {}),
+      ...(item.fits ? { fits: item.fits } : {}),
+      ...(item.partNumber ? { partNumber: item.partNumber } : {}),
+      ...(item.brand ? { brand: item.brand } : {}),
+    });
+  }
+
+  tidy("news", news.map((n) => n.slug), cache);
+  tidy("lots", lots.map((l) => l.id), cache);
+  tidy("products", products.map((p) => p.sku), cache);
+  fs.writeFileSync(
+    CONTENT_OUTPUT,
+    `// Generated by \`npm run cars:import\` from the news, auction lots and products entered on the admin page. Do not edit by hand.\n` +
+      `import type { AuctionLot, MallProduct, NewsPost } from "@/types/commerce";\n\n` +
+      `export const generatedNews: NewsPost[] = ${JSON.stringify(news, null, 2)};\n\n` +
+      `export const generatedLots: AuctionLot[] = ${JSON.stringify(lots, null, 2)};\n\n` +
+      `export const generatedProducts: MallProduct[] = ${JSON.stringify(products, null, 2)};\n`,
+  );
+  return { news: news.length, lots: lots.length, products: products.length };
 }
 
 async function main() {
@@ -356,7 +487,8 @@ async function main() {
       if (ID_PATTERN.test(entry) && !keep.has(entry)) fs.rmSync(path.join(IMAGES_DIR, entry), { recursive: true, force: true });
     }
   }
-  for (const key of Object.keys(cache)) if (!key.startsWith("store:") && !cars.some((c) => c.stock!.id === key)) delete cache[key];
+  // Keys with a ":" are stores, news, lots and products.
+  for (const key of Object.keys(cache)) if (!key.includes(":") && !cars.some((c) => c.stock!.id === key)) delete cache[key];
 
   fs.mkdirSync(path.dirname(OUTPUT), { recursive: true });
   fs.writeFileSync(
@@ -379,7 +511,8 @@ async function main() {
         continue;
       }
       if (store.hidden) continue;
-      const photos = await storePhotos(store.slug, name.zh ?? name.en, cache);
+      const { wechatQr, ...photos } = await storePhotos(store.slug, name.zh ?? name.en, cache);
+      const contact = storeContact(store, wechatQr);
       shown.push({
         slug: store.slug,
         name,
@@ -387,6 +520,7 @@ async function main() {
         ...(texts(store.city) ? { city: texts(store.city) } : {}),
         ...(store.since ? { since: store.since } : {}),
         verified: Boolean(store.verified),
+        ...(contact ? { contact } : {}),
         ...Object.fromEntries(Object.entries(photos).filter(([, v]) => v && (!Array.isArray(v) || v.length))),
       });
     }
@@ -402,17 +536,19 @@ async function main() {
     );
     storeCount = shown.length;
   }
+  const content = CONTENT_DIR ? await importContent(cars, cache) : null;
   fs.writeFileSync(PHOTO_CACHE, JSON.stringify(cache, null, 1));
 
   const withPhotos = cars.filter((c) => c.images.length).length;
   console.log(`Imported ${cars.length} cars (${withPhotos - borrowed} with photos, ${borrowed} with photos of the same model, ${cars.length - withPhotos} waiting for photos).`);
   if (hidden) console.log(`${hidden} sold cars not shown.`);
   if (storeCount) console.log(`${storeCount} store(s).`);
+  if (content) console.log(`${content.news} news article(s), ${content.lots} auction lot(s), ${content.products} mall product(s).`);
   if (warnings.length) {
     console.log(`\n${warnings.length} note(s):`);
     for (const w of warnings) console.log(`  - ${w.en}`);
   }
-  writeReport({ ok: true, cars: cars.length, withOwnPhotos: withPhotos - borrowed, borrowed, waiting: cars.length - withPhotos, hidden, skipped: warnings.filter((w) => w.level === "error").length, stores: storeCount });
+  writeReport({ ok: true, cars: cars.length, withOwnPhotos: withPhotos - borrowed, borrowed, waiting: cars.length - withPhotos, hidden, skipped: warnings.filter((w) => w.level === "error").length, stores: storeCount, ...content });
 }
 
 await main();

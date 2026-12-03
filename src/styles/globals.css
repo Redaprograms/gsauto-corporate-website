@@ -207,3 +207,8 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* A store's page shows the store's own contact buttons instead of GSAUTO's. */
+body:has([data-store-dock]) [data-site-dock] {
+  display: none;
+}

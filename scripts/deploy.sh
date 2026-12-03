@@ -25,6 +25,8 @@ rsync -az --delete \
   --exclude '.DS_Store' --exclude '*.tsbuildinfo' --exclude '车型图*/' \
   --exclude '/src/data/stock/cars.generated.ts' --exclude '/public/images/stock/' \
   --exclude '/src/data/stores.generated.ts' --exclude '/public/images/stores/' \
+  --exclude '/src/data/content.generated.ts' --exclude '/public/images/news/' \
+  --exclude '/public/images/lots/' --exclude '/public/images/products/' \
   ./ "${SERVER}:${APP}/"
 
 echo "-> Rebuilding on the server (2-4 minutes, longer when many photos are new)"

@@ -58,7 +58,7 @@ run_once() {
   . /etc/gsauto/env
   set +a
 
-  # Cars and stores as edited on the admin page (or, before the first edit,
+  # Cars, stores, news, auction lots and products as edited on the admin page (or, before the first edit,
   # the stock list from Excel).
   if [ -f "${DATA}/cars.json" ] || [ -f "${DATA}/stock/current.xlsx" ]; then
     status running import
@@ -66,6 +66,7 @@ run_once() {
     GSAUTO_STOCK_FILE="${DATA}/stock/current.xlsx" \
     GSAUTO_STORES_FILE="${DATA}/stores.json" \
     GSAUTO_STORE_PHOTOS_DIR="${DATA}/store-photos" \
+    GSAUTO_CONTENT_DIR="${DATA}" \
     GSAUTO_PHOTOS_DIR="${DATA}/photos" \
     GSAUTO_PHOTO_CACHE="${DATA}/photo-cache.json" \
     GSAUTO_IMPORT_REPORT="${DATA}/import-report.json" \

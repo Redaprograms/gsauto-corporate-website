@@ -563,7 +563,9 @@
     "backToNews": "Toutes les actualités",
     "related": "Autres articles",
     "share": "Partager",
-    "pendingBanner": "Aperçu — cet article est en attente de validation par l’entreprise et n’apparaît pas sur le site public."
+    "pendingBanner": "Aperçu — cet article est en attente de validation par l’entreprise et n’apparaît pas sur le site public.",
+    "readMore": "Lire la suite",
+    "noneYet": "Les actualités seront bientôt publiées ici."
   },
   "contact": {
     "metaTitle": "Contact",
@@ -764,7 +766,10 @@
     "wechatAdd": "Ajoutez-nous sur WeChat",
     "wechatScan": "Scannez avec WeChat pour nous ajouter",
     "close": "Fermer",
-    "backToTop": "Retour en haut"
+    "backToTop": "Retour en haut",
+    "storeWhatsappTip": "Discuter avec ce concessionnaire",
+    "storeWechatHint": "Scannez avec WeChat ou recherchez l’identifiant WeChat du concessionnaire :",
+    "storeWechatIdHint": "Recherchez cet identifiant dans WeChat :"
   },
   "lease": {
     "metaTitle": "Location et financement",
@@ -890,7 +895,16 @@
     "closesIn": "Clôture dans",
     "closesOn": "Clôture le {date} (heure de Chine)",
     "closed": "Clôturé",
-    "timeLeft": "{days} j {hours} h {minutes} min"
+    "timeLeft": "{days} j {hours} h {minutes} min",
+    "conditionLabel": "État",
+    "year": "Année modèle",
+    "mileageLabel": "Kilométrage",
+    "locationLabel": "Lieu",
+    "notesTitle": "À propos de ce lot",
+    "opensOn": "Enchères ouvertes le {date} (heure de Chine)",
+    "closedNotice": "Ce lot est clôturé.",
+    "backToLots": "Voir les lots ouverts",
+    "viewCar": "Fiche complète du véhicule"
   },
   "mall": {
     "metaTitle": "Pièces et accessoires",
@@ -912,6 +926,10 @@
       "ev-charging": {
         "title": "Recharge électrique",
         "body": "Bornes murales, chargeurs portables et adaptateurs."
+      },
+      "spare-parts": {
+        "title": "Pièces détachées",
+        "body": "Pièces d'origine et de remplacement pour véhicules chinois."
       },
       "tyres-wheels": {
         "title": "Pneus et jantes",
@@ -950,7 +968,18 @@
         "title": "Expédiées avec vos véhicules",
         "body": "Les pièces peuvent voyager dans la même expédition que vos véhicules pour réduire le fret."
       }
-    }
+    },
+    "productNo": "Réf. produit",
+    "partNumber": "Réf. pièce (OE)",
+    "brand": "Marque",
+    "fitsLabel": "Compatible avec",
+    "minimumOrder": "Commande minimum",
+    "unitPrice": "Prix unitaire",
+    "askProduct": "Demander ce produit",
+    "askProductMessage": "Bonjour GSAUTO, je suis intéressé par {product} (réf. {sku}). {url}",
+    "noImage": "Photos sur demande",
+    "description": "Description",
+    "related": "Dans la même catégorie"
   },
   "stock": {
     "km": "{km} km",
@@ -1101,7 +1130,12 @@
     "ctaTitle": "Plusieurs véhicules de ce concessionnaire vous intéressent ?",
     "ctaBody": "Envoyez une seule demande : nous confirmons la disponibilité et chiffrons les documents d’exportation et le transport pour tous.",
     "photos": "Photos",
-    "yardFallback": "Base d’exportation GSAUTO, Guangzhou"
+    "yardFallback": "Base d’exportation GSAUTO, Guangzhou",
+    "askStoreMessage": "Bonjour {store}, j’ai vu vos véhicules sur le site de GSAUTO et ils m’intéressent. {url}",
+    "contactTitle": "Contacter le concessionnaire",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "wechat": "WeChat"
   },
   "maps": {
     "openIn": "Ouvrir dans",

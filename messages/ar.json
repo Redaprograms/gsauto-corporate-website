@@ -563,7 +563,9 @@
     "backToNews": "جميع الأخبار",
     "related": "مقالات أخرى",
     "share": "مشاركة",
-    "pendingBanner": "معاينة — هذا المقال بانتظار موافقة الشركة ولا يظهر على الموقع العام."
+    "pendingBanner": "معاينة — هذا المقال بانتظار موافقة الشركة ولا يظهر على الموقع العام.",
+    "readMore": "اقرأ المزيد",
+    "noneYet": "سيتم نشر الأخبار هنا قريبًا."
   },
   "contact": {
     "metaTitle": "اتصل بنا",
@@ -764,7 +766,10 @@
     "wechatAdd": "أضفنا على WeChat",
     "wechatScan": "امسح الرمز باستخدام WeChat لإضافتنا",
     "close": "إغلاق",
-    "backToTop": "العودة إلى الأعلى"
+    "backToTop": "العودة إلى الأعلى",
+    "storeWhatsappTip": "تحدث مع هذا المعرض",
+    "storeWechatHint": "امسح الرمز بتطبيق WeChat، أو ابحث عن معرّف WeChat الخاص بالمعرض:",
+    "storeWechatIdHint": "ابحث عن هذا المعرّف في WeChat:"
   },
   "lease": {
     "metaTitle": "التأجير والتمويل",
@@ -890,7 +895,16 @@
     "closesIn": "يُغلق خلال",
     "closesOn": "يُغلق في {date} (بتوقيت الصين)",
     "closed": "مغلق",
-    "timeLeft": "{days} ي {hours} س {minutes} د"
+    "timeLeft": "{days} ي {hours} س {minutes} د",
+    "conditionLabel": "الحالة",
+    "year": "سنة الطراز",
+    "mileageLabel": "المسافة المقطوعة",
+    "locationLabel": "الموقع",
+    "notesTitle": "حول هذه القطعة",
+    "opensOn": "يبدأ تقديم العروض في {date} (بتوقيت الصين)",
+    "closedNotice": "تم إغلاق هذه القطعة.",
+    "backToLots": "شاهد القطع المفتوحة الآن",
+    "viewCar": "التفاصيل الكاملة لهذه السيارة"
   },
   "mall": {
     "metaTitle": "قطع الغيار والإكسسوارات",
@@ -912,6 +926,10 @@
       "ev-charging": {
         "title": "شحن السيارات الكهربائية",
         "body": "شواحن جدارية وشواحن محمولة ومحولات."
+      },
+      "spare-parts": {
+        "title": "قطع الغيار",
+        "body": "قطع أصلية وبديلة للسيارات الصينية."
       },
       "tyres-wheels": {
         "title": "الإطارات والجنوط",
@@ -950,7 +968,18 @@
         "title": "تُشحن مع سياراتك",
         "body": "يمكن شحن القطع ضمن شحنة سياراتك نفسها لتوفير تكلفة الشحن."
       }
-    }
+    },
+    "productNo": "رقم المنتج",
+    "partNumber": "رقم القطعة (الأصلي)",
+    "brand": "العلامة التجارية",
+    "fitsLabel": "متوافق مع",
+    "minimumOrder": "الحد الأدنى للطلب",
+    "unitPrice": "سعر الوحدة",
+    "askProduct": "استفسر عن هذا المنتج",
+    "askProductMessage": "مرحبًا GSAUTO، أنا مهتم بـ {product} (رقم المنتج {sku}). {url}",
+    "noImage": "الصور عند الطلب",
+    "description": "الوصف",
+    "related": "المزيد من هذه الفئة"
   },
   "stock": {
     "km": "{km} كم",
@@ -1101,7 +1130,12 @@
     "ctaTitle": "هل تهتم بعدة سيارات من هذا المعرض؟",
     "ctaBody": "أرسل طلبًا واحدًا: نؤكد التوفر ونقدّم عرض سعر لمستندات التصدير والشحن لجميعها.",
     "photos": "الصور",
-    "yardFallback": "قاعدة GSAUTO للتصدير، قوانغتشو"
+    "yardFallback": "قاعدة GSAUTO للتصدير، قوانغتشو",
+    "askStoreMessage": "مرحبًا {store}، رأيت سياراتكم على موقع GSAUTO وأنا مهتم بها. {url}",
+    "contactTitle": "تواصل مع المعرض",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "wechat": "WeChat"
   },
   "maps": {
     "openIn": "افتح في",

@@ -1,5 +1,7 @@
-import { BadgeCheck, CalendarDays, Check, MapPin, Ship } from "lucide-react";
+import { BadgeCheck, CalendarDays, Check, Mail, MapPin, Phone, Ship } from "lucide-react";
+import { ContactDock } from "@/components/layout/ContactDock";
 import { MapLink } from "@/components/ui/MapLink";
+import { WeChatIcon } from "@/components/ui/WeChatIcon";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
@@ -76,7 +78,14 @@ export default async function StorePage({ params, searchParams }: Props) {
   const cover = store.cover ?? cars.find((v) => v.images[0])?.images[0]?.src;
 
   const quote = { pathname: "/contact", query: { vehicle: name } } as const;
-  const whatsapp = whatsappLink(company.contact.whatsapp, t("askMessage", { store: localized(store.name, "en"), url }));
+  // A store with its own contacts is contacted directly (WhatsApp, phone, email,
+  // WeChat); a store without any is contacted through GSAUTO.
+  const own = store.contact;
+  const whatsapp = own
+    ? own.whatsapp
+      ? whatsappLink(own.whatsapp, t("askStoreMessage", { store: localized(store.name, locale), url }))
+      : null
+    : whatsappLink(company.contact.whatsapp, t("askMessage", { store: localized(store.name, "en"), url }));
 
   return (
     <div className="bg-porcelain-100">
@@ -103,10 +112,12 @@ export default async function StorePage({ params, searchParams }: Props) {
             </div>
             <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
               <ButtonLink href={quote} className="whitespace-nowrap">{t("quote")}</ButtonLink>
-              <ButtonAnchor href={whatsapp} target="_blank" rel="noopener noreferrer" variant="outline" className="whitespace-nowrap">
-                <WhatsAppIcon className="size-4 text-[#1da851]" />
-                {t("ask")}
-              </ButtonAnchor>
+              {whatsapp && (
+                <ButtonAnchor href={whatsapp} target="_blank" rel="noopener noreferrer" variant="outline" className="whitespace-nowrap">
+                  <WhatsAppIcon className="size-4 text-[#1da851]" />
+                  {t("ask")}
+                </ButtonAnchor>
+              )}
             </div>
           </div>
           <dl className="grid grid-cols-2 border-t border-porcelain-300 lg:grid-cols-4 lg:divide-x lg:divide-porcelain-300 max-lg:[&>div:nth-child(odd)]:border-e max-lg:[&>div:nth-child(-n+2)]:border-b max-lg:[&>div]:border-porcelain-300">
@@ -153,6 +164,17 @@ export default async function StorePage({ params, searchParams }: Props) {
             <Detail icon={BadgeCheck} label={t("status")} value={store.verified ? t("verifiedBy") : t("notVerified")} highlight={store.verified} />
             <Detail icon={Ship} label={t("exportBy")} value={t("exportByValue")} />
           </dl>
+          {own && (own.phone || own.email || own.whatsapp || own.wechatId) && (
+            <div className="mt-6 border-t border-porcelain-300 pt-6">
+              <h3 className="label-mono text-steel-500">{t("contactTitle")}</h3>
+              <dl className="mt-2 divide-y divide-porcelain-300 text-sm">
+                {own.phone && <Detail icon={Phone} label={t("phone")} value={<a href={`tel:${own.phone}`} dir="ltr" className="hover:text-signal-600">{own.phoneDisplay ?? own.phone}</a>} />}
+                {own.whatsapp && <Detail icon={WhatsAppIcon} label="WhatsApp" value={<a href={whatsappLink(own.whatsapp)} target="_blank" rel="noopener noreferrer" dir="ltr" className="hover:text-signal-600">{own.whatsappDisplay ?? own.whatsapp}</a>} />}
+                {own.email && <Detail icon={Mail} label={t("email")} value={<a href={`mailto:${own.email}`} className="break-all hover:text-signal-600">{own.email}</a>} />}
+                {own.wechatId && <Detail icon={WeChatIcon} label={t("wechat")} value={<span dir="ltr" className="select-all">{own.wechatId}</span>} />}
+              </dl>
+            </div>
+          )}
         </aside>
       </section>
 
@@ -211,13 +233,16 @@ export default async function StorePage({ params, searchParams }: Props) {
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">
             <ButtonLink href={quote} variant="light">{t("quote")}</ButtonLink>
-            <ButtonAnchor href={whatsapp} target="_blank" rel="noopener noreferrer" variant="outline-light">
-              <WhatsAppIcon className="size-4 text-[#25d366]" />
-              WhatsApp
-            </ButtonAnchor>
+            {whatsapp && (
+              <ButtonAnchor href={whatsapp} target="_blank" rel="noopener noreferrer" variant="outline-light">
+                <WhatsAppIcon className="size-4 text-[#25d366]" />
+                WhatsApp
+              </ButtonAnchor>
+            )}
           </div>
         </aside>
       </section>
+      {own && <ContactDock store contact={own} />}
     </div>
   );
 }
@@ -231,7 +256,7 @@ function Stat({ label, value, accent }: { label: string; value: React.ReactNode;
   );
 }
 
-function Detail({ icon: Icon, label, value, highlight }: { icon: typeof MapPin; label: string; value: React.ReactNode; highlight?: boolean }) {
+function Detail({ icon: Icon, label, value, highlight }: { icon: React.ComponentType<{ className?: string; "aria-hidden"?: "true" }>; label: string; value: React.ReactNode; highlight?: boolean }) {
   return (
     <div className="flex gap-3 py-4">
       <Icon aria-hidden="true" className={cn("mt-0.5 size-4 shrink-0", highlight ? "text-emerald-600" : "text-signal-600")} />

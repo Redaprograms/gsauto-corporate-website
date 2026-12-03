@@ -15,47 +15,68 @@ function subscribeScroll(onChange: () => void) {
   return () => window.removeEventListener("scroll", onChange);
 }
 
-/** Floating contact buttons on the page edge, plus back-to-top after scrolling. */
-export function ContactDock() {
+/** Contacts the dock offers; a missing one is not shown. */
+export interface DockContact {
+  phone?: string | null;
+  phoneDisplay?: string | null;
+  email?: string | null;
+  whatsapp?: string | null;
+  wechatId?: string | null;
+  wechatQr?: string | null;
+}
+
+/**
+ * Floating contact buttons on the page edge, plus back-to-top after scrolling.
+ * GSAUTO's contacts on every page; a store's page shows its own dock with the
+ * store's contacts (`store`), which hides the site-wide one.
+ */
+export function ContactDock({ contact = company.contact, store = false }: { contact?: DockContact; store?: boolean }) {
   const t = useTranslations("dock");
   const scrolled = useSyncExternalStore(subscribeScroll, () => window.scrollY > 700, () => false);
   const [wechatOpen, setWechatOpen] = useState(false);
-  const { contact } = company;
+  const hasWechat = Boolean(contact.wechatQr || contact.wechatId);
 
   return (
-    <div className="fixed bottom-5 end-4 z-40 flex flex-col items-end gap-2.5 sm:end-5">
-      {contact.wechatQr && wechatOpen && (
+    <div {...(store ? { "data-store-dock": "" } : { "data-site-dock": "" })} className="fixed bottom-5 end-4 z-40 flex flex-col items-end gap-2.5 sm:end-5">
+      {hasWechat && wechatOpen && (
         <div role="dialog" aria-label={t("wechat")} className="mb-1 w-64 rounded-sm border border-porcelain-300 bg-white p-4 text-center shadow-lift">
           <div className="flex items-center justify-between">
             <p className="text-sm font-semibold">{t("wechat")}</p>
             <button type="button" onClick={() => setWechatOpen(false)} aria-label={t("close")} className="text-steel-500 hover:text-ink-900"><X className="size-4" /></button>
           </div>
-          <Image src={contact.wechatQr} alt={t("wechatQr")} width={600} height={600} sizes="224px" className="mt-3 w-full" />
+          {contact.wechatQr && <Image src={contact.wechatQr} alt={t("wechatQr")} width={600} height={600} sizes="224px" className="mt-3 w-full" />}
           {contact.wechatId && (
             <p className="mt-2 text-xs leading-5 text-steel-500">
-              {t("wechatHint")}
+              {contact.wechatQr ? (store ? t("storeWechatHint") : t("wechatHint")) : t("storeWechatIdHint")}
               <br />
               <span className="whitespace-nowrap font-mono text-sm font-medium text-ink-900 select-all" dir="ltr">{contact.wechatId}</span>
             </p>
           )}
-          <p className="mt-2 text-[0.6875rem] leading-4 text-steel-400 sm:hidden">{t("wechatPhoneHint")}</p>
+          {contact.wechatQr && <p className="mt-2 text-[0.6875rem] leading-4 text-steel-400 sm:hidden">{t("wechatPhoneHint")}</p>}
         </div>
       )}
 
+      {(contact.phone || contact.email || hasWechat) && (
       <div className="flex flex-col overflow-hidden rounded-full border border-porcelain-300 bg-white/95 shadow-lift backdrop-blur">
-        <DockLink href={`tel:${contact.phone}`} label={t("call")} detail={contact.phoneDisplay}>
-          <Phone className="size-[1.1rem]" />
-        </DockLink>
-        <DockLink href={`mailto:${contact.email}`} label={t("email")} detail={contact.email}>
-          <Mail className="size-[1.1rem]" />
-        </DockLink>
-        {contact.wechatQr && (
+        {contact.phone && (
+          <DockLink href={`tel:${contact.phone}`} label={t("call")} detail={contact.phoneDisplay ?? contact.phone}>
+            <Phone className="size-[1.1rem]" />
+          </DockLink>
+        )}
+        {contact.email && (
+          <DockLink href={`mailto:${contact.email}`} label={t("email")} detail={contact.email}>
+            <Mail className="size-[1.1rem]" />
+          </DockLink>
+        )}
+        {hasWechat && (
           <button type="button" onClick={() => setWechatOpen((o) => !o)} aria-expanded={wechatOpen} aria-label={t("wechat")} className="flex size-12 items-center justify-center text-ink-900 transition-colors hover:bg-porcelain-200">
             <WeChatIcon className="size-5 text-[#07c160]" />
           </button>
         )}
       </div>
+      )}
 
+      {contact.whatsapp && (
       <a
         href={whatsappLink(contact.whatsapp)}
         target="_blank"
@@ -66,9 +87,10 @@ export function ContactDock() {
         <span aria-hidden="true" className="absolute inset-0 animate-ping rounded-full bg-[#25D366] opacity-20 [animation-duration:2.4s]" />
         <WhatsAppIcon className="relative size-6" />
         <span className="pointer-events-none absolute end-full me-3 hidden whitespace-nowrap rounded-xs bg-ink-900 px-3 py-1.5 text-xs text-white opacity-0 transition-opacity group-hover:opacity-100 sm:block">
-          {t("whatsappTip")}
+          {store ? t("storeWhatsappTip") : t("whatsappTip")}
         </span>
       </a>
+      )}
 
       <button
         type="button"

@@ -19,13 +19,13 @@ const MAX_SHEET_BYTES = 20 * 1024 * 1024;
 
 /** One change at a time (two people saving at once never lose a change). */
 let queue: Promise<unknown> = Promise.resolve();
-function locked<T>(task: () => Promise<T>): Promise<T> {
+export function locked<T>(task: () => Promise<T>): Promise<T> {
   const next = queue.then(task, task);
   queue = next.catch(() => {});
   return next;
 }
 
-async function writeWithBackup(file: string, data: unknown) {
+export async function writeWithBackup(file: string, data: unknown) {
   await fs.mkdir(paths.history, { recursive: true });
   const kind = path.basename(file, ".json");
   const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 23);
@@ -50,7 +50,7 @@ const saveStores = (stores: StoreRecord[]) => writeWithBackup(paths.stores, { st
 
 // ------------------------------------------------------------- checking
 
-const LABELS: Record<string, string> = {
+export const LABELS: Record<string, string> = {
   id: "车辆编号 · Stock ID",
   status: "状态 · Status",
   brand: "品牌 · Brand",
@@ -77,17 +77,39 @@ const LABELS: Record<string, string> = {
   city: "城市 · City",
   since: "成立年份 · Since",
   slug: "网址 · Web address",
+  contact: "联系方式 · Contact",
+  phone: "电话 · Phone",
+  whatsapp: "WhatsApp",
+  email: "邮箱 · Email",
+  wechatId: "微信号 · WeChat ID",
+  title: "标题 · Title",
+  summary: "摘要 · Summary",
+  body: "正文 · Text",
+  date: "日期 · Date",
+  category: "分类 · Category",
+  condition: "车况 · Condition",
+  location: "所在地 · Location",
+  startingBid: "起拍价 · Starting bid",
+  opensAt: "开始时间 · Opens",
+  closesAt: "截止时间 · Closes",
+  notes: "说明 · Notes",
+  car: "库存车辆 · Stock car",
+  partNumber: "配件编号 · Part number",
+  fits: "适用车型 · Fits",
+  price: "价格 · Price",
+  moq: "起订量 · Minimum order",
 };
 
-function check<T>(schema: z.ZodType<T>, input: unknown): T {
+export function check<T>(schema: z.ZodType<T>, input: unknown): T {
   const result = schema.safeParse(input);
   if (result.success) return result.data;
   const issue = result.error.issues[0]!;
-  const field = String(issue.path[0] ?? "");
+  // The most precise field named (e.g. contact → phone).
+  const field = [...issue.path].reverse().map(String).find((p) => LABELS[p]) ?? String(issue.path[0] ?? "");
   throw new AdminError(`${LABELS[field] ?? field}：请检查填写的内容 · please check this field`);
 }
 
-const optionalText = (max: number) =>
+export const optionalText = (max: number) =>
   z
     .string()
     .trim()
@@ -100,7 +122,7 @@ const month = z
   .nullish()
   .or(z.literal("").transform(() => null))
   .transform((v) => v || null);
-const amount = (max: number) => z.number().min(0).max(max).nullish().transform((v) => v ?? null);
+export const amount = (max: number) => z.number().min(0).max(max).nullish().transform((v) => v ?? null);
 const choice = <T extends readonly [string, ...string[]]>(values: T) => z.enum(values).nullish().transform((v) => v ?? null);
 
 const carSchema = z.object({
@@ -131,7 +153,15 @@ const carSchema = z.object({
   photosFrom: z.string().trim().regex(STOCK_ID).nullish().or(z.literal("").transform(() => null)).transform((v) => v || null),
 });
 
-const localized = (max: number) =>
+const phoneNumber = z
+  .string()
+  .trim()
+  .regex(/^\+?[\d\s()-]{5,30}$/)
+  .nullish()
+  .or(z.literal("").transform(() => null))
+  .transform((v) => v || null);
+
+export const localized = (max: number) =>
   z
     .object({ zh: z.string(), en: z.string(), fr: z.string(), ar: z.string(), ru: z.string() })
     .partial()
@@ -144,6 +174,15 @@ const storeSchema = z.object({
   since: z.number().int().min(1900).max(2100).nullish().transform((v) => v ?? null),
   verified: z.boolean().default(false),
   hidden: z.boolean().default(false),
+  contact: z
+    .object({
+      phone: phoneNumber,
+      whatsapp: phoneNumber,
+      email: z.email().max(120).nullish().or(z.literal("").transform(() => null)).transform((v) => v || null),
+      wechatId: optionalText(40),
+    })
+    .nullish()
+    .transform((c) => (c && Object.values(c).some(Boolean) ? c : null)),
 });
 
 // ------------------------------------------------------------------ cars

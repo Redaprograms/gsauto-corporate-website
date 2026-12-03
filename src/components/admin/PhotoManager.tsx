@@ -5,15 +5,20 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { api, Button, Notice, upload, type Message } from "./ui";
 
-export type PhotoOwner = { car: string } | { store: string };
-export const ownerQuery = (owner: PhotoOwner) => ("car" in owner ? `car=${encodeURIComponent(owner.car)}` : `store=${encodeURIComponent(owner.store)}`);
+export type PhotoOwner = { car: string } | { store: string } | { news: string } | { lot: string } | { product: string };
+export const ownerQuery = (owner: PhotoOwner) => {
+  const [key, id] = Object.entries(owner)[0] as [string, string];
+  return `${key}=${encodeURIComponent(id)}`;
+};
 
 /**
- * The photos of a car (in website order, with a cover) or of a store (its
- * "About" photos; the logo and cover are set separately).
+ * The photos of a car, news article, auction lot or mall product (in website
+ * order, with a cover), or of a store (its "About" photos; the logo and cover
+ * are set separately). `hint` replaces the explanation above the photos.
  */
-export function PhotoManager({ owner, onChange }: { owner: PhotoOwner; onChange?: () => void }) {
-  const isCar = "car" in owner;
+export function PhotoManager({ owner, onChange, hint }: { owner: PhotoOwner; onChange?: () => void; hint?: React.ReactNode }) {
+  // Everything but a store has a cover photo.
+  const isCar = !("store" in owner);
   const query = ownerQuery(owner);
   const [photos, setPhotos] = useState<{ name: string; size: number; v: number }[] | null>(null);
   const [progress, setProgress] = useState<number | null>(null);
@@ -24,7 +29,7 @@ export function PhotoManager({ owner, onChange }: { owner: PhotoOwner; onChange?
   const load = useCallback(async () => {
     try {
       const list = (await api<{ photos: { name: string; size: number; v: number }[] }>(`/api/admin/photos?${query}`)).photos;
-      setPhotos(isCar ? list : list.filter((p) => !/^(logo|cover)\./i.test(p.name)));
+      setPhotos(isCar ? list : list.filter((p) => !/^(logo|cover|wechat)\./i.test(p.name)));
     } catch (e) {
       setMessage({ ok: false, text: (e as Error).message });
     }
@@ -62,9 +67,11 @@ export function PhotoManager({ owner, onChange }: { owner: PhotoOwner; onChange?
     <div>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-2xl text-xs leading-5 text-ink-700">
+          {hint ?? <>
           {isCar ? "照片按顺序显示，“封面”显示在第一张。" : "显示在门店页面的“关于”部分（前 3 张）。"}请勿上传带车架号（VIN）的铭牌、人物或带文字的截图。苹果手机照片（HEIC）可直接上传，可一次选择多张。
           <br />
           {isCar ? "Photos show in this order, the cover first. " : "Shown in the store page's About section (first 3). "}Never add the nameplate with the VIN, people, or screenshots with text. iPhone photos (HEIC) are fine; select several at once.
+          </>}
         </p>
         <Button tone="primary" onClick={() => input.current?.click()} disabled={progress !== null}>
           {progress !== null ? <Loader2 aria-hidden="true" className="size-4 animate-spin" /> : <ImagePlus aria-hidden="true" className="size-4" />}

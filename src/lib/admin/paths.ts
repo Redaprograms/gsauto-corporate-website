@@ -1,7 +1,7 @@
 import path from "node:path";
 
 /**
- * Where the admin page keeps the cars, stores and photos: GSAUTO_DATA_DIR
+ * Where the admin page keeps the cars, stores, news, lots, products and photos: GSAUTO_DATA_DIR
  * (/srv/gsauto/data on the server). Not set on a computer used for
  * development: the admin page then says it is not available here.
  */
@@ -19,6 +19,10 @@ export const paths = {
   stockUploads: path.join(DATA_DIR, "stock"),
   photos: path.join(DATA_DIR, "photos"),
   storePhotos: path.join(DATA_DIR, "store-photos"),
+  /** News, auction lots and mall products (edited on the admin page). */
+  news: path.join(DATA_DIR, "news.json"),
+  lots: path.join(DATA_DIR, "lots.json"),
+  products: path.join(DATA_DIR, "products.json"),
   /** Photos of deleted cars and stores (moved here, not erased). */
   trash: path.join(DATA_DIR, "trash"),
   password: path.join(DATA_DIR, "admin-password"),

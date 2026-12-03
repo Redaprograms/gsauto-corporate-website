@@ -75,6 +75,32 @@ export interface StoreRecord {
   verified?: boolean;
   /** Not shown on the website (its cars are still shown). */
   hidden?: boolean;
+  /** The store's own contacts, shown on its page instead of GSAUTO's. Its WeChat QR code is "wechat.*" in its photos. */
+  contact?: StoreContact | null;
+}
+
+export interface StoreContact {
+  phone?: string | null;
+  whatsapp?: string | null;
+  email?: string | null;
+  wechatId?: string | null;
+}
+
+/**
+ * A phone number as links need it (+86…), from what was typed:
+ * "138 0013 8000" → "+8613800138000", "020-1234 5678" → "+862012345678".
+ */
+export function internationalPhone(value: string | null | undefined): string | null {
+  const v = (value ?? "").trim();
+  if (!v) return null;
+  const digits = v.replace(/\D/g, "");
+  if (!digits) return null;
+  if (v.startsWith("+")) return `+${digits}`;
+  if (digits.startsWith("00")) return `+${digits.slice(2)}`;
+  // Chinese numbers written without the country code.
+  if (/^1\d{10}$/.test(digits)) return `+86${digits}`;
+  if (digits.startsWith("0")) return `+86${digits.slice(1)}`;
+  return `+${digits}`;
 }
 
 export interface CarsFile {

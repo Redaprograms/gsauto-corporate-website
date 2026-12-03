@@ -1,13 +1,8 @@
-import type { MallCategory, MallProduct } from "@/types/commerce";
+import { generatedProducts } from "@/data/content.generated";
+import { MALL_CATEGORIES, type MallCategory, type MallProduct } from "@/types/commerce";
 
-/**
- * Parts & accessories shown in the Mall.
- *
- * verify: confirm with GSAUTO which categories it actually sells; remove the
- * others from `categories` (they are listed on the Mall page even when they
- * have no products yet).
- */
-export const categories: MallCategory[] = ["ev-charging", "tyres-wheels", "maintenance", "body-lighting", "interior", "electronics"];
+/** The Mall's categories, in this order (only those with products are listed, once there are products). */
+export const categories: readonly MallCategory[] = MALL_CATEGORIES;
 
-/** Real products. Leave `price` out for "Price on request". */
-export const products: MallProduct[] = [];
+/** Products, entered on the admin page (/admin, "商城"). Without a price: "Price on request". */
+export const products: MallProduct[] = generatedProducts;

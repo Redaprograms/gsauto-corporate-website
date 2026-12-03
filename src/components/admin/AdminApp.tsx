@@ -1,9 +1,10 @@
 "use client";
 
-import { AlertTriangle, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Info, KeyRound, Loader2, LogOut, RefreshCw, Settings, Store, Upload, XCircle } from "lucide-react";
+import { AlertTriangle, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Gavel, Info, KeyRound, Loader2, LogOut, Newspaper, RefreshCw, Settings, ShoppingBag, Store, Upload, XCircle } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { CarsPanel } from "./CarsPanel";
+import { LotsPanel, MallPanel, NewsPanel } from "./ContentTabs";
 import { StoresPanel } from "./StoresPanel";
 import { api, Button, Card, inputClass, Notice, upload, when, type Message } from "./ui";
 
@@ -22,7 +23,7 @@ interface State {
 const STEPS: Record<string, string> = {
   copy: "准备中 · Preparing",
   install: "安装组件 · Installing",
-  import: "处理车辆和照片 · Processing cars and photos",
+  import: "处理车辆、内容和照片 · Processing cars, content and photos",
   build: "生成网站 · Building the website",
   switch: "上线 · Going live",
 };
@@ -30,6 +31,9 @@ const STEPS: Record<string, string> = {
 const TABS = [
   { key: "cars", zh: "车辆", en: "Cars", icon: Car },
   { key: "stores", zh: "门店", en: "Stores", icon: Store },
+  { key: "news", zh: "新闻", en: "News", icon: Newspaper },
+  { key: "bids", zh: "竞拍", en: "Bids", icon: Gavel },
+  { key: "mall", zh: "商城", en: "Mall", icon: ShoppingBag },
   { key: "settings", zh: "设置", en: "Settings", icon: Settings },
 ] as const;
 type Tab = (typeof TABS)[number]["key"];
@@ -89,14 +93,14 @@ export function AdminApp() {
             </button>
           </nav>
         </div>
-        <div className="mx-auto flex max-w-6xl gap-1 px-5">
+        <div className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-5">
           {TABS.map(({ key, zh, en, icon: Icon }) => (
             <a
               key={key}
               href={`#${key}`}
               onClick={() => setTab(key)}
               aria-current={tab === key ? "page" : undefined}
-              className={cn("flex items-center gap-2 rounded-t-xs px-4 py-2.5 text-sm", tab === key ? "bg-porcelain-50 font-medium text-ink-900" : "text-steel-300 hover:bg-white/10 hover:text-white")}
+              className={cn("flex shrink-0 items-center gap-2 whitespace-nowrap rounded-t-xs px-4 py-2.5 text-sm", tab === key ? "bg-porcelain-50 font-medium text-ink-900" : "text-steel-300 hover:bg-white/10 hover:text-white")}
             >
               <Icon aria-hidden="true" className="size-4" /> {zh} <span className={cn("max-sm:hidden", tab === key ? "text-steel-500" : "text-steel-400")}>· {en}</span>
             </a>
@@ -108,6 +112,9 @@ export function AdminApp() {
         <StatusBar state={state} onRetry={async () => { await api("/api/admin/publish", { method: "POST" }); refresh(); }} />
         {tab === "cars" && <CarsPanel onSaved={refresh} />}
         {tab === "stores" && <StoresPanel onSaved={refresh} />}
+        {tab === "news" && <NewsPanel onSaved={refresh} />}
+        {tab === "bids" && <LotsPanel onSaved={refresh} />}
+        {tab === "mall" && <MallPanel onSaved={refresh} />}
         {tab === "settings" && (
           <>
             <ExcelCard onImported={refresh} />

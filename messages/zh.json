@@ -563,7 +563,9 @@
     "backToNews": "全部新闻",
     "related": "更多文章",
     "share": "分享",
-    "pendingBanner": "预览——本文正在等待公司审核，正式网站上不会显示。"
+    "pendingBanner": "预览——本文正在等待公司审核，正式网站上不会显示。",
+    "readMore": "阅读全文",
+    "noneYet": "新闻即将在此发布。"
   },
   "contact": {
     "metaTitle": "联系我们",
@@ -764,7 +766,10 @@
     "wechatAdd": "添加我们的微信",
     "wechatScan": "微信扫一扫，添加我们",
     "close": "关闭",
-    "backToTop": "返回顶部"
+    "backToTop": "返回顶部",
+    "storeWhatsappTip": "与门店在线沟通",
+    "storeWechatHint": "用微信扫码，或搜索门店微信号：",
+    "storeWechatIdHint": "在微信中搜索微信号："
   },
   "lease": {
     "metaTitle": "租赁与融资",
@@ -890,7 +895,16 @@
     "closesIn": "距截止",
     "closesOn": "截止时间 {date}（中国时间）",
     "closed": "已截止",
-    "timeLeft": "{days}天 {hours}时 {minutes}分"
+    "timeLeft": "{days}天 {hours}时 {minutes}分",
+    "conditionLabel": "车况",
+    "year": "年款",
+    "mileageLabel": "里程",
+    "locationLabel": "所在地",
+    "notesTitle": "拍品说明",
+    "opensOn": "{date}（北京时间）开始出价",
+    "closedNotice": "本拍品已结束。",
+    "backToLots": "查看正在竞拍的拍品",
+    "viewCar": "查看该车详细信息"
   },
   "mall": {
     "metaTitle": "配件与用品",
@@ -912,6 +926,10 @@
       "ev-charging": {
         "title": "电动车充电",
         "body": "壁挂充电桩、便携充电器和转换接头。"
+      },
+      "spare-parts": {
+        "title": "汽车配件",
+        "body": "中国品牌车辆的原厂及替换配件。"
       },
       "tyres-wheels": {
         "title": "轮胎与轮毂",
@@ -950,7 +968,18 @@
         "title": "随车发运",
         "body": "配件可与车辆同批发运，节省运费。"
       }
-    }
+    },
+    "productNo": "商品编号",
+    "partNumber": "配件编号（原厂）",
+    "brand": "品牌",
+    "fitsLabel": "适用车型",
+    "minimumOrder": "起订量",
+    "unitPrice": "单价",
+    "askProduct": "咨询此商品",
+    "askProductMessage": "您好 GSAUTO，我对 {product}（商品编号 {sku}）感兴趣。{url}",
+    "noImage": "图片可按需提供",
+    "description": "商品介绍",
+    "related": "同类商品"
   },
   "stock": {
     "km": "{km} 公里",
@@ -1101,7 +1130,12 @@
     "ctaTitle": "对该车行的多辆车感兴趣？",
     "ctaBody": "一次提交询价：我们会确认车辆是否在售，并报出全部车辆的出口单证和运输费用。",
     "photos": "图片",
-    "yardFallback": "广盛出口基地，广州"
+    "yardFallback": "广盛出口基地，广州",
+    "askStoreMessage": "您好 {store}，我在 GSAUTO 网站上看到了贵店的车辆，想了解一下。{url}",
+    "contactTitle": "联系门店",
+    "phone": "电话",
+    "email": "邮箱",
+    "wechat": "微信"
   },
   "maps": {
     "openIn": "打开方式",

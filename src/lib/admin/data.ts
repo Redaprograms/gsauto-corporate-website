@@ -10,7 +10,8 @@ import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
 import sharp from "sharp";
-import { paths, STOCK_ID, STORE_SLUG } from "./paths";
+import { CONTENT_ID, PHOTO_FOLDERS } from "@/lib/content/records";
+import { DATA_DIR, paths, STOCK_ID, STORE_SLUG } from "./paths";
 
 const run = promisify(execFile);
 
@@ -84,16 +85,25 @@ export async function logTail(lines = 40): Promise<string> {
 
 // --------------------------------------------------------------------- photos
 
-/** A photo folder: a car's (photos/<stock ID>) or a store's (store-photos/<slug>). */
-export type Owner = { car: string } | { store: string };
+/**
+ * A photo folder: a car's (photos/<stock ID>), a store's (store-photos/<slug>),
+ * a news article's, an auction lot's or a mall product's (news-photos/<id>…).
+ */
+export type Owner = { car: string } | { store: string } | { news: string } | { lot: string } | { product: string };
+export const OWNER_KEYS = ["car", "store", "news", "lot", "product"] as const;
 
 export function ownerDir(owner: Owner): string {
   if ("car" in owner) {
     if (!STOCK_ID.test(owner.car)) throw new AdminError("车辆编号无效 · Invalid stock ID");
     return path.join(paths.photos, owner.car);
   }
-  if (!STORE_SLUG.test(owner.store)) throw new AdminError("门店无效 · Invalid store");
-  return path.join(paths.storePhotos, owner.store);
+  if ("store" in owner) {
+    if (!STORE_SLUG.test(owner.store)) throw new AdminError("门店无效 · Invalid store");
+    return path.join(paths.storePhotos, owner.store);
+  }
+  const [folder, id] = "news" in owner ? [PHOTO_FOLDERS.news, owner.news] : "lot" in owner ? [PHOTO_FOLDERS.lots, owner.lot] : [PHOTO_FOLDERS.products, owner.product];
+  if (!CONTENT_ID.test(id)) throw new AdminError("编号无效 · Invalid ID");
+  return path.join(DATA_DIR, folder, id);
 }
 
 const isPhoto = (f: string) => !f.startsWith(".") && PHOTO_TYPES.has(path.extname(f).toLowerCase());
@@ -156,8 +166,8 @@ export async function addPhotos(owner: Owner, files: File[]): Promise<string[]> 
     checkPhoto(file);
     const ext = path.extname(file.name).toLowerCase();
     let name = safeName(file.name);
-    // A newly added photo never replaces the cover (or a store's logo) by accident.
-    if (/^(cover|logo)/i.test(name)) name = `photo-${name}`;
+    // A newly added photo never replaces the cover (or a store's logo or WeChat code) by accident.
+    if (/^(cover|logo|wechat)/i.test(name)) name = `photo-${name}`;
     for (let n = 2; existing.has(name.toLowerCase()); n++) name = safeName(`photo-${path.basename(file.name, ext)}-${n}${ext}`);
     existing.add(name.toLowerCase());
     await fs.writeFile(path.join(dir, name), Buffer.from(await file.arrayBuffer()));
@@ -166,8 +176,11 @@ export async function addPhotos(owner: Owner, files: File[]): Promise<string[]> 
   return saved;
 }
 
-/** Sets a store's logo or cover photo (the previous one goes to the trash). */
-export async function setStoreImage(slug: string, kind: "logo" | "cover", file: File) {
+export const STORE_IMAGE_KINDS = ["logo", "cover", "wechat"] as const;
+export type StoreImageKind = (typeof STORE_IMAGE_KINDS)[number];
+
+/** Sets a store's logo, cover photo or WeChat QR code (the previous one goes to the trash). */
+export async function setStoreImage(slug: string, kind: StoreImageKind, file: File) {
   checkPhoto(file);
   const dir = ownerDir({ store: slug });
   await fs.mkdir(dir, { recursive: true });
@@ -179,9 +192,9 @@ export async function deletePhoto(owner: Owner, name: string) {
   await fs.unlink(photoPath(owner, name));
 }
 
-/** Makes this photo a car's cover (shown first); the old cover becomes a normal photo. */
-export async function setCover(id: string, name: string) {
-  const owner = { car: id };
+/** Makes this photo the cover (shown first) of a car, article, lot or product; the old cover becomes a normal photo. */
+export async function setCover(owner: Owner, name: string) {
+  if ("store" in owner) throw new AdminError("Not for stores");
   const file = photoPath(owner, name);
   const dir = ownerDir(owner);
   for (const other of await fs.readdir(dir)) {
@@ -202,7 +215,14 @@ export async function thumbnail(owner: Owner, name: string): Promise<Buffer> {
       await run(process.platform === "darwin" ? "sips" : "heif-dec", process.platform === "darwin" ? ["-s", "format", "jpeg", source, "--out", temporary] : [source, temporary]);
       source = temporary;
     }
-    return await sharp(source).rotate().resize({ width: 360, height: 270, fit: "cover" }).jpeg({ quality: 72 }).toBuffer();
+    // Logos and QR codes whole (square), photos cropped to 4:3.
+    const whole = /^(logo|wechat)\./i.test(name);
+    return await sharp(source)
+      .rotate()
+      .resize(whole ? { width: 360, height: 360, fit: "contain", background: "#ffffff" } : { width: 360, height: 270, fit: "cover" })
+      .flatten({ background: "#ffffff" })
+      .jpeg({ quality: 80 })
+      .toBuffer();
   } finally {
     if (temporary) await fs.unlink(temporary).catch(() => {});
   }

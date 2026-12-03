@@ -40,7 +40,7 @@ export default async function MallPage({ params, searchParams }: PageProps<"/[lo
       />
 
       <section className="container-site -mt-10 relative z-10">
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <ul className={cn("grid grid-cols-2 gap-3 sm:grid-cols-3", categories.length > 6 ? "lg:grid-cols-4 xl:grid-cols-7" : "lg:grid-cols-6")}>
           {categories.map((c) => (
             <li key={c}>
               <Link
