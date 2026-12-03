@@ -1,0 +1,13 @@
+# /etc/systemd/system/gsauto-rebuild.service: import + build + switch
+# (scripts/server/rebuild.sh). Started by gsauto-rebuild.path when the admin
+# page saves a publish request, or by scripts/deploy.sh.
+[Unit]
+Description=GSAUTO website rebuild
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=gsauto
+UMask=0002
+ExecStart=/bin/bash /srv/gsauto/app/scripts/server/rebuild.sh
+TimeoutStartSec=30min

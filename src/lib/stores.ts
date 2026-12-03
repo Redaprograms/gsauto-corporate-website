@@ -22,7 +22,8 @@ export function getStore(slug: string): Store | undefined {
 export function storeOf(v: Vehicle): Store | undefined {
   if (!v.stock) return undefined;
   const stores = getStores();
-  return stores.find((s) => s.exampleBrands?.includes(v.brand)) ?? stores.find((s) => s.stockListName && s.stockListName === v.stock?.store);
+  // The store chosen on the admin page; example stores (preview copies only) take the other cars of their brands.
+  return stores.find((s) => !s.exampleBrands && s.slug === v.stock?.store) ?? stores.find((s) => s.exampleBrands?.includes(v.brand));
 }
 
 /** A store's cars, in the catalog's default order. */

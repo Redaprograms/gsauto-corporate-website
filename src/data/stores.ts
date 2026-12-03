@@ -1,17 +1,13 @@
 /**
- * Stores (car dealers) selling at the GSAUTO base. Each car in the stock list
- * belongs to the store written in its 门店 column: a store here lists the cars
- * whose 门店 is its `stockListName`.
- *
- * To add a real store: add an entry with its names, a short description and
- * the exact 门店 text used in the stock list, then write that text in the 门店
- * column of its cars. Texts missing in a language are shown in English.
+ * Stores (car dealers) selling at the GSAUTO base. Real stores are entered on
+ * the admin page (/admin, "门店") and written to stores.generated.ts by the
+ * import; each car on the admin page says which store sells it.
  *
  * The EXAMPLE stores are placeholders to preview the design: they show the
  * cars of a few brands, and only on preview copies of the site (like the
- * other sample data, never on the live site). Delete them once real stores
- * are listed.
+ * other sample data, never on the live site).
  */
+import { generatedStores } from "./stores.generated.ts";
 
 type Localized = { en: string } & Partial<Record<"zh" | "fr" | "ar" | "ru", string>>;
 
@@ -25,14 +21,12 @@ export interface Store {
   since?: number;
   /** Checked by GSAUTO: shows the "Verified" badge. */
   verified?: boolean;
-  /** Logo in public/, e.g. "/images/stores/my-store.png" (square; shown in a circle). Without one, the store's initials are shown. */
+  /** Logo (square; shown in a circle). Without one, the store's initials are shown. */
   logo?: string;
   /** Wide banner photo at the top of the store page. Without one, a photo of one of its cars is used. */
   cover?: string;
   /** Photos of the store (showroom, yard, team), shown in its "About" section. */
   photos?: string[];
-  /** The text in the stock list's 门店 column for this store's cars. */
-  stockListName?: string;
   /** Example store only: shows the cars of these brands (preview copies only). */
   exampleBrands?: string[];
 }
@@ -40,23 +34,7 @@ export interface Store {
 const GUANGZHOU: Localized = { en: "Guangzhou", zh: "广州", fr: "Canton", ar: "قوانغتشو", ru: "Гуанчжоу" };
 
 export const STORES: Store[] = [
-  {
-    slug: "guangsheng-used-car-city",
-    name: { en: "Guangsheng Used Car City", zh: "广盛二手车城", ar: "مدينة قوانغشنغ للسيارات المستعملة" },
-    description: {
-      en: "GSAUTO's own yard at the Guangzhou Automobile Export (Baiyun) Base. Cars sold directly by GSAUTO, with export documents and shipping handled in-house.",
-      zh: "广盛位于广州汽车出口（白云）基地的自营车场。车辆由广盛直接销售，出口手续和运输由广盛统一办理。",
-      fr: "Le parc de GSAUTO sur la base d’exportation automobile de Guangzhou (Baiyun). Véhicules vendus directement par GSAUTO, documents d’exportation et transport gérés en interne.",
-      ar: "ساحة GSAUTO الخاصة في قاعدة قوانغتشو لتصدير السيارات (بايون). سيارات تبيعها GSAUTO مباشرة، مع تولي مستندات التصدير والشحن داخليًا.",
-      ru: "Собственная площадка GSAUTO на экспортной автомобильной базе Гуанчжоу (Байюнь). Автомобили продаёт сама GSAUTO, экспортные документы и доставку она оформляет сама.",
-    },
-    city: GUANGZHOU,
-    verified: true,
-    logo: "/images/site/logo-mark.png",
-    cover: "/images/site/yard-gate-aerial.webp",
-    photos: ["/images/site/hq-building.webp", "/images/site/yard-aerial.webp", "/images/site/yard-top-down.webp"],
-    stockListName: "广盛二手车城",
-  },
+  ...generatedStores,
   ...[
     { n: 1, since: 2015, brands: ["Toyota", "Lexus", "Honda", "Nissan", "Mazda", "Mitsubishi"] },
     { n: 2, since: 2019, brands: ["BYD", "GAC Aion", "Leapmotor", "Neta", "ORA", "Avatr", "Deepal"] },

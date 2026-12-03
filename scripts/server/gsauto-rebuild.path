@@ -1,0 +1,11 @@
+# /etc/systemd/system/gsauto-rebuild.path: the admin page asks for a rebuild
+# by touching this file (the website itself has no rights to run anything).
+[Unit]
+Description=GSAUTO website rebuild requests
+
+[Path]
+PathChanged=/srv/gsauto/data/rebuild-request
+Unit=gsauto-rebuild.service
+
+[Install]
+WantedBy=multi-user.target

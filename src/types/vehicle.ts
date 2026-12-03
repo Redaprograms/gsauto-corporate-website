@@ -185,9 +185,9 @@ export interface StockInfo {
   msrpCny: number | null;
   /** Where the car is (from the 车源地 column); null = our Guangzhou yard. */
   location?: { zh: string; en: string } | null;
-  /** The store selling the car, as written in the 门店 column (see src/data/stores.ts). */
+  /** Web address (slug) of the store selling the car (see src/data/stores.ts). */
   store?: string | null;
-  /** Row of the car in the stock list. Higher = added later = shown first. */
+  /** Position in the car list. Higher = added later = shown first. */
   row?: number;
 }
 

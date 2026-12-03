@@ -22,11 +22,19 @@
       "problemMatcher": []
     },
     {
-      "label": "Website: publish to the server",
-      "detail": "Read the stock list and photos, then put the website online (copies, builds and restarts on the server)",
+      "label": "Website: publish code to the server",
+      "detail": "Put code changes (texts, design, features) online. Cars and photos are updated on the website's admin page instead.",
       "type": "shell",
-      "command": "npm run cars:import && npm run deploy",
+      "command": "npm run deploy",
       "presentation": { "panel": "dedicated", "reveal": "always", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: set the admin password",
+      "detail": "Choose the password of the website's admin page (/admin). Type it in the terminal panel; it stays hidden.",
+      "type": "shell",
+      "command": "npm run admin:password",
+      "presentation": { "panel": "dedicated", "reveal": "always", "focus": true, "clear": true },
       "problemMatcher": []
     }
   ]

@@ -1,15 +1,16 @@
 /**
- * Chinese → English names used by `npm run cars:import`.
+ * Chinese → English car names, used when a car's English names are left
+ * empty on the admin page (and for stock lists imported from Excel).
  *
- * The inventory file comes from GSAUTO's dealer system in Chinese. Every
- * brand and model series in it must be listed here (with its body type), or
- * the car is skipped and the import prints what to add. Trims missing from
- * TRIMS are still imported: the English trim is then built from the engine,
- * gearbox and seat count, and the import prints a reminder.
+ * Cars are entered in Chinese. A brand or model series listed here gets its
+ * English name and body type automatically; for one that is not, the admin
+ * page asks for the English name once (and then reuses it for other cars).
+ * Trims missing from TRIMS get an English trim built from the engine,
+ * gearbox and seat count.
  *
  * Model names follow the manufacturers' English/export names where one exists.
  */
-import type { BodyType } from "../../src/types/vehicle.ts";
+import type { BodyType } from "../../types/vehicle.ts";
 
 export const BRANDS: Record<string, string> = {
   丰田: "Toyota",

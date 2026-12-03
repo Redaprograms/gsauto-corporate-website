@@ -1,0 +1,24 @@
+# /etc/systemd/system/gsauto.service: the website (Next.js on 127.0.0.1:3000).
+# Runs as the restricted user "gsauto": no sudo, no login.
+[Unit]
+Description=GSAUTO website (Next.js)
+After=network.target
+
+[Service]
+Type=simple
+User=gsauto
+Group=gsauto
+UMask=0002
+WorkingDirectory=/srv/gsauto/app
+EnvironmentFile=/etc/gsauto/env
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/srv/gsauto/app/node_modules/.bin/next start -p 3000 -H 127.0.0.1
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

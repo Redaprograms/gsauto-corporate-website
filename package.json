@@ -18,7 +18,8 @@
     "i18n:check": "node --experimental-strip-types scripts/check-translations.ts",
     "content:check": "node --experimental-strip-types scripts/validate-content.ts",
     "cars:import": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-cars.ts",
-    "deploy": "bash scripts/deploy.sh"
+    "deploy": "bash scripts/deploy.sh",
+    "admin:password": "node scripts/admin-password.mjs"
   },
   "dependencies": {
     "lucide-react": "1.77.0",
