@@ -139,8 +139,13 @@ The API route is `src/app/api/inquiry/route.ts`. Configure at least one server-s
 
 The form never reports success until a configured transport succeeds. It is rate-limited and protected by a honeypot and submission-time check.
 
-## Deployment
+## Publishing (the live server)
 
-Use a Next.js-compatible host such as Vercel. Set `NEXT_PUBLIC_SITE_URL=https://auto.gs.cn` and `SITE_INDEXABLE=true` only for the approved production deployment.
+The website runs on a Tencent Cloud Lighthouse server in Hong Kong (`43.161.206.169`, Ubuntu). nginx receives visitors and passes them to the site, which restarts by itself after a reboot (`gsauto` service).
 
-Do not change DNS or deploy over the existing domain until GSAUTO approves visual QA and the new deployment.
+**To put your changes online:** `Terminal > Run Task… > Website: publish to the server` in VS Code. It reads the stock list and photos, copies the website to the server, builds it and restarts it (about 2 minutes). The stock list, original photos and `.env` files never leave this computer.
+
+- Connecting uses the key `~/.ssh/gsauto_server` on this Mac (its public half is on the server). Another computer needs its own key added to the server.
+- The server's settings (site address, email sending, `SITE_INDEXABLE`) are in `/etc/gsauto/env` on the server, not in the project.
+- A VPN on this computer must let `43.161.206.169` connect directly (V2Box: Route Settings, a rule with that address in the **IP** field, outbound **direct**).
+- Going live on auto.gs.cn: the domain's DNS record (at Xinnet) points `auto` to the server's IP, then a free HTTPS certificate is added with certbot and `SITE_INDEXABLE=true` is set on the server.

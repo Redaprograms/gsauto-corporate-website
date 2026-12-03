@@ -20,6 +20,14 @@
       "command": "npm run start -- -p 3002",
       "presentation": { "panel": "dedicated", "reveal": "always", "clear": true },
       "problemMatcher": []
+    },
+    {
+      "label": "Website: publish to the server",
+      "detail": "Read the stock list and photos, then put the website online (copies, builds and restarts on the server)",
+      "type": "shell",
+      "command": "npm run cars:import && npm run deploy",
+      "presentation": { "panel": "dedicated", "reveal": "always", "clear": true },
+      "problemMatcher": []
     }
   ]
 }
