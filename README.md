@@ -52,7 +52,7 @@ npm run check
 
 ## Cars, stores, news, bids and mall: the admin page
 
-The yard's cars, the stores (dealers at the base), the news, the auction lots and the mall products are edited in a browser, on the website's admin page: **`/admin`** (for now `http://43.161.206.169/admin`), with one password. It works from any computer or phone; nothing needs to be installed. The page is in Chinese and English.
+The yard's cars, the stores (dealers at the base), the news, the auction lots and the mall products are edited in a browser, on the website's admin page: **[https://auto.gs.cn/admin](https://auto.gs.cn/admin)**, with one password. It works from any computer or phone; nothing needs to be installed. The page is in Chinese and English.
 
 - **车辆 Cars**: add a car, change it (price, status…), add its photos (cover first; iPhone HEIC works), or delete it. A sold car is set to **已售 Sold**: it leaves the website but stays in the list. New stock IDs continue after the highest one (A0218, A0219…).
 - **门店 Stores**: add or edit a store (names and description in Chinese and English, optionally French, Arabic, Russian), its logo, cover photo and photos, the Verified badge, its own contacts (phone, WhatsApp, email, WeChat ID and QR code: its page shows them instead of GSAUTO's), the order on the Stores page, or hide it. Each car's store is chosen on the car.
@@ -117,4 +117,4 @@ The website runs on a Tencent Cloud Lighthouse server in Hong Kong (`43.161.206.
 - Connecting uses the key `~/.ssh/gsauto_server` on this Mac (its public half is on the server). Another computer needs its own key added to the server.
 - The server's settings (site address, email sending, `SITE_INDEXABLE`) are in `/etc/gsauto/env` on the server, not in the project.
 - A VPN on this computer must let `43.161.206.169` connect directly (V2Box: Route Settings, a rule with that address in the **IP** field, outbound **direct**).
-- Going live on auto.gs.cn: the domain's DNS record (at Xinnet) points `auto` to the server's IP, then a free HTTPS certificate is added with certbot and `SITE_INDEXABLE=true` is set on the server.
+- The website is at **https://auto.gs.cn**. At Xinnet (where the domain is managed), the records `@` and `www` of auto.gs.cn are **A** records to `43.161.206.169`. The Lighthouse firewall (Tencent Cloud console → the server → 防火墙) allows ports 22, 80 and 443. The free Let's Encrypt certificate renews by itself; every visitor is sent to `https://auto.gs.cn` (also from http, www and the IP address). If the server or the domain ever changes, point the DNS to the new server, open port 443 and run on it `sudo bash /srv/gsauto/app/scripts/server/enable-https.sh --email <company email> --launch`.
