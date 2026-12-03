@@ -5,8 +5,13 @@
 // into a one-way hash on this computer, and only the hash is sent to the
 // server over the encrypted SSH connection. Signs everyone out.
 // Later, the password can also be changed on the admin page itself.
+//
+// Forgotten password, without this computer: in the Tencent Cloud console,
+// open the server, press 登录 (a terminal opens in the browser) and run
+//   sudo node /srv/gsauto/app/scripts/admin-password.mjs --on-server
 import { execFileSync } from "node:child_process";
 import { randomBytes, scrypt } from "node:crypto";
+import { renameSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import readline from "node:readline";
@@ -48,5 +53,12 @@ if (again !== first) {
   process.exit(1);
 }
 const line = await hash(first);
-execFileSync("ssh", ["-i", KEY, "-o", "IdentitiesOnly=yes", SERVER, `umask 007 && cat > ${FILE}.tmp && mv ${FILE}.tmp ${FILE} && echo saved`], { input: `${line}\n`, stdio: ["pipe", "inherit", "inherit"] });
+if (process.argv.includes("--on-server")) {
+  // Readable by the website (group gsauto), like the file sent over SSH.
+  writeFileSync(`${FILE}.tmp`, `${line}\n`, { mode: 0o660 });
+  execFileSync("chown", ["ubuntu:gsauto", `${FILE}.tmp`]);
+  renameSync(`${FILE}.tmp`, FILE);
+} else {
+  execFileSync("ssh", ["-i", KEY, "-o", "IdentitiesOnly=yes", SERVER, `umask 007 && cat > ${FILE}.tmp && mv ${FILE}.tmp ${FILE} && echo saved`], { input: `${line}\n`, stdio: ["pipe", "inherit", "inherit"] });
+}
 console.log("Admin password set. / 管理密码已设置。 Open the website's /admin page to sign in.");
