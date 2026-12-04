@@ -674,7 +674,7 @@
       },
       "where": {
         "title": "Où elles sont traitées",
-        "body": "Les demandes sont transmises à notre équipe par e-mail et peuvent être traitées par nos prestataires de messagerie et d’hébergement, qui peuvent être situés hors de votre pays."
+        "body": "Les demandes sont conservées sur le serveur de notre site, où seule notre équipe peut les consulter, et transmises à notre équipe par e-mail. Elles peuvent être traitées par nos prestataires de messagerie et d’hébergement, qui peuvent être situés hors de votre pays."
       },
       "retention": {
         "title": "Durée de conservation",

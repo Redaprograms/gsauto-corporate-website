@@ -306,9 +306,9 @@ function StoreEditor({ store, flash, onClose, onChanged }: { store: AdminStore |
         <>
           <Card title="标志、封面和微信二维码" en="Logo, cover photo and WeChat QR code">
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              <SingleImage store={store} kind="logo" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
-              <SingleImage store={store} kind="cover" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
-              <SingleImage store={store} kind="wechat" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
+              <SingleImage owner={`store=${encodeURIComponent(store.slug)}`} photos={store.photos} kind="logo" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
+              <SingleImage owner={`store=${encodeURIComponent(store.slug)}`} photos={store.photos} kind="cover" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
+              <SingleImage owner={`store=${encodeURIComponent(store.slug)}`} photos={store.photos} kind="wechat" onChanged={() => onChanged(store.slug, { ok: true, text: "已更新，网站正在更新 · Updated: the website is updating" })} />
             </div>
           </Card>
           <Card title="门店照片" en="Store photos">
@@ -329,12 +329,12 @@ const IMAGE_TEXT = {
   wechat: { zh: "微信二维码", en: "WeChat QR code", hint: "门店微信的二维码（截图即可）。客户扫码添加门店。· The store’s WeChat QR code (a screenshot is fine). Buyers scan it to add the store.", remove: "删除微信二维码？· Remove the WeChat QR code?" },
 } as const;
 
-function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: keyof typeof IMAGE_TEXT; onChanged: () => void }) {
+/** One picture (a store's logo, cover or WeChat QR code, or the company's QR code). `owner` is e.g. "store=<slug>" or "company=gsauto". */
+export function SingleImage({ owner, photos, kind, text = IMAGE_TEXT[kind], onChanged }: { owner: string; photos: { name: string; v: number }[]; kind: keyof typeof IMAGE_TEXT; text?: { zh: string; en: string; hint: string; remove: string }; onChanged: () => void }) {
   const input = useRef<HTMLInputElement>(null);
   const [progress, setProgress] = useState<number | null>(null);
   const [message, setMessage] = useState<Message>(null);
-  const file = store.photos.find((p) => p.name.toLowerCase().startsWith(`${kind}.`));
-  const text = IMAGE_TEXT[kind];
+  const file = photos.find((p) => p.name.toLowerCase().startsWith(`${kind}.`));
 
   async function send(files: FileList) {
     const form = new FormData();
@@ -342,7 +342,7 @@ function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: keyo
     setProgress(0);
     setMessage(null);
     try {
-      await upload(`/api/admin/photos?store=${encodeURIComponent(store.slug)}&kind=${kind}`, form, setProgress);
+      await upload(`/api/admin/photos?${owner}&kind=${kind}`, form, setProgress);
       onChanged();
     } catch (e) {
       setMessage({ ok: false, text: (e as Error).message });
@@ -355,7 +355,7 @@ function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: keyo
   async function remove() {
     if (!file || !window.confirm(text.remove)) return;
     try {
-      await api(`/api/admin/photos?store=${encodeURIComponent(store.slug)}&name=${encodeURIComponent(file.name)}`, { method: "DELETE" });
+      await api(`/api/admin/photos?${owner}&name=${encodeURIComponent(file.name)}`, { method: "DELETE" });
       onChanged();
     } catch (e) {
       setMessage({ ok: false, text: (e as Error).message });
@@ -373,7 +373,7 @@ function SingleImage({ store, kind, onChanged }: { store: AdminStore; kind: keyo
       <div className={cn("mt-3 overflow-hidden bg-porcelain-200", kind === "logo" ? "size-28 rounded-full" : kind === "wechat" ? "size-36 rounded-xs border border-porcelain-300" : "aspect-[16/7] rounded-xs")}>
         {file && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/api/admin/photos?store=${encodeURIComponent(store.slug)}&thumb=${encodeURIComponent(file.name)}&v=${file.v}`} alt="" className="size-full object-cover" />
+          <img src={`/api/admin/photos?${owner}&thumb=${encodeURIComponent(file.name)}&v=${file.v}`} alt="" className="size-full object-cover" />
         )}
       </div>
       <div className="mt-3 flex flex-wrap gap-2">

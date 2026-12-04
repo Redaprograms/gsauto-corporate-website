@@ -8,6 +8,7 @@ import path from "node:path";
 import { readSheet } from "read-excel-file/node";
 import { z } from "zod";
 import { CAR_STATUSES, chineseName, recordsFromSheet, SHEET_FIELDS, slugify, STOCK_ID, STORE_SLUG, textIn, type CarRecord, type Note, type StoreRecord } from "@/lib/stock/records";
+import type { CompanySettings } from "@/lib/company/settings";
 import { BODY_TYPES, DRIVES, POWERTRAINS, TRANSMISSIONS } from "@/types/vehicle";
 import { AdminError, readJson, renamePhotoFolder, toTrash } from "./data";
 import { paths } from "./paths";
@@ -98,6 +99,9 @@ export const LABELS: Record<string, string> = {
   fits: "适用车型 · Fits",
   price: "价格 · Price",
   moq: "起订量 · Minimum order",
+  monthlyExportVolume: "每月出口量 · Monthly exports",
+  parkingAreaSqm: "停车场面积 · Yard area",
+  plateServiceStations: "上牌服务站 · Plate service stations",
 };
 
 export function check<T>(schema: z.ZodType<T>, input: unknown): T {
@@ -184,6 +188,33 @@ const storeSchema = z.object({
     .nullish()
     .transform((c) => (c && Object.values(c).some(Boolean) ? c : null)),
 });
+
+// --------------------------------------------------------------- company
+
+const figure = z.number().int().min(0).max(100_000_000).nullish().transform((v) => v ?? null);
+
+const companySchema = z.object({
+  whatsapp: phoneNumber,
+  phone: phoneNumber,
+  email: z.email().max(120).nullish().or(z.literal("").transform(() => null)).transform((v) => v || null),
+  wechatId: optionalText(40),
+  monthlyExportVolume: figure,
+  parkingAreaSqm: figure,
+  plateServiceStations: figure,
+});
+
+export async function readCompany(): Promise<CompanySettings | null> {
+  return readJson<CompanySettings>(paths.company);
+}
+
+/** Saves the company's contacts and figures (what is left empty keeps the website's original value). */
+export function saveCompany(input: unknown): Promise<CompanySettings> {
+  return locked(async () => {
+    const settings: CompanySettings = { ...check(companySchema, input), updatedAt: new Date().toISOString() };
+    await writeWithBackup(paths.company, settings);
+    return settings;
+  });
+}
 
 // ------------------------------------------------------------------ cars
 

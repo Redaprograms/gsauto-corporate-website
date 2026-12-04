@@ -5,9 +5,15 @@
  * Every value below was migrated from the company's current website
  * (https://auto.gs.cn, captured 2026-11-21). Items marked `verify` must be
  * confirmed by GSAUTO before launch — see docs/APPROVAL-CHECKLIST.md.
+ *
+ * The contacts (WhatsApp, phone, email, WeChat ID and QR code) and the figures
+ * can be changed on the admin page (公司信息 · Company): those values, in
+ * src/data/company.generated.ts, replace the ones written here.
  */
+import { generatedCompany as edited } from "@/data/company.generated";
 
-export const company = {
+/** The values written here, before the admin page's changes. */
+export const companyDefaults = {
   legalName: "Guangsheng Automobile Supply Chain (Guangzhou) Co., Ltd.",
   /**
    * Chinese registered name. Not published on the legacy website, so it is not
@@ -114,5 +120,11 @@ export const company = {
   /** Social profiles — none were listed on the legacy site. Add when available. */
   social: {} as Partial<Record<"linkedin" | "facebook" | "youtube" | "instagram" | "tiktok", string>>,
 } as const;
+
+export const company = {
+  ...companyDefaults,
+  contact: { ...companyDefaults.contact, ...edited.contact },
+  figures: { ...companyDefaults.figures, ...edited.figures },
+};
 
 export type Company = typeof company;

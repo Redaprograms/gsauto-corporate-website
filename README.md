@@ -59,6 +59,8 @@ The yard's cars, the stores (dealers at the base), the news, the auction lots an
 - **新闻 News**: write an article (title, summary, text; category and date) and add its photos (the first is the cover). Its web address comes from the English title.
 - **竞拍 Bids**: add an auction lot (name, starting bid in US dollars, opening and closing time in China time, condition, location, notes) and its photos, or link it to a stock car (its photos and details are used). The Bid page lists a lot between those times; bids arrive as inquiries.
 - **商城 Mall**: add a product (charger, spare part…: name, category, unit price in US dollars or "on request", minimum order, brand, part number, models it fits, description) and its photos. Each product has its own page with an inquiry and a WhatsApp button.
+- **询价 Inquiries**: every inquiry and bid sent from the website, newest first (the tab shows how many wait for an answer). Each is kept on the server even when the email could not be sent; mark it **已处理 Handled** once answered, or delete it (kept 90 days in the trash).
+- **公司信息 Company**: the company's WhatsApp, phone, email and WeChat ID (header, footer, Contact page and WhatsApp buttons), its WeChat QR code, and the figures on the home and About pages (vehicles exported per month, yard area, plate service stations). Emptying a field brings back the value written in `src/content/company.ts`.
 - **设置 Settings**: download every car as a spreadsheet; import a stock list exported to Excel (same stock ID = updated, new ID = added, other cars unchanged; private columns are never read); change the password.
 
 Every change rebuilds the website on the server by itself (2–4 minutes; the site stays online). The bar at the top says when it is done, and lists anything to fix.
@@ -67,9 +69,11 @@ Every change rebuilds the website on the server by itself (2–4 minutes; the si
 
 **English names:** cars are typed in Chinese. Brands and models in `src/lib/stock/dictionary.ts` get their English name automatically; for a new one the form asks for it once (it is then used for every car of that model). Empty technical fields (powertrain, gearbox, body type…) are worked out from the name; the form shows the guess and lets you change it.
 
-**Where it is kept (server):** `/srv/gsauto/data/` holds `cars.json`, `stores.json`, `photos/<stock ID>/`, `store-photos/<store>/`, a copy of the previous version before every change (`history/`), and deleted cars' and stores' photos for 90 days (`trash/`). The import (`scripts/import-cars.ts`) turns them into `src/data/stock/cars.generated.ts`, `src/data/stores.generated.ts` and the website photos.
+**Where it is kept (server):** `/srv/gsauto/data/` holds `cars.json`, `stores.json`, `photos/<stock ID>/`, `store-photos/<store>/`, `company.json` and `company-photos/`, the inquiries (`inquiries/<reference>.json`), a copy of the previous version before every change (`history/`), and deleted cars' and stores' photos for 90 days (`trash/`). The import (`scripts/import-cars.ts`) turns them into `src/data/stock/cars.generated.ts`, `src/data/stores.generated.ts`, `src/data/content.generated.ts`, `src/data/company.generated.ts` and the website photos.
 
-**Password:** set the first one from this computer with `Terminal > Run Task… > Website: set the admin password` (`npm run admin:password`), then change it on the admin page. Use a temporary password until the site has HTTPS.
+**Inquiry emails:** the inquiry form also emails each inquiry through the company mailbox (Exmail SMTP, settings in `/etc/gsauto/env`). Its password is set with `bash scripts/mail-password.sh` (typed hidden, straight to the server). Without it, inquiries still arrive on the admin page.
+
+**Password:** set the first one from this computer with `Terminal > Run Task… > Website: set the admin password` (`npm run admin:password`), then change it on the admin page. Forgotten, without this computer: in the Tencent Cloud console press 登录 on the server and run `sudo node /srv/gsauto/app/scripts/admin-password.mjs --on-server`.
 
 **Example stores** ("Example Store 1–4") only appear on preview copies (`SHOW_SAMPLE_DATA=true`), never on the live site; they are in `src/data/stores.ts`.
 

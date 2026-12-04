@@ -1,10 +1,12 @@
 "use client";
 
-import { AlertTriangle, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Gavel, Info, KeyRound, Loader2, LogOut, Newspaper, RefreshCw, Settings, ShoppingBag, Store, Upload, XCircle } from "lucide-react";
+import { AlertTriangle, Building2, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Gavel, Inbox, Info, KeyRound, Loader2, LogOut, Newspaper, RefreshCw, Settings, ShoppingBag, Store, Upload, XCircle } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { CarsPanel } from "./CarsPanel";
+import { CompanyPanel } from "./CompanyPanel";
 import { LotsPanel, MallPanel, NewsPanel } from "./ContentTabs";
+import { InquiriesPanel } from "./InquiriesPanel";
 import { StoresPanel } from "./StoresPanel";
 import { api, Button, Card, inputClass, Notice, upload, when, type Message } from "./ui";
 
@@ -18,6 +20,7 @@ interface State {
   report: { ok: boolean; finishedAt: string; cars?: number; withOwnPhotos?: number; borrowed?: number; waiting?: number; hidden?: number; stores?: number; notes: Note[] } | null;
   liveSince: string;
   log: string | null;
+  newInquiries?: number;
 }
 
 const STEPS: Record<string, string> = {
@@ -34,6 +37,8 @@ const TABS = [
   { key: "news", zh: "新闻", en: "News", icon: Newspaper },
   { key: "bids", zh: "竞拍", en: "Bids", icon: Gavel },
   { key: "mall", zh: "商城", en: "Mall", icon: ShoppingBag },
+  { key: "inquiries", zh: "询价", en: "Inquiries", icon: Inbox },
+  { key: "company", zh: "公司信息", en: "Company", icon: Building2 },
   { key: "settings", zh: "设置", en: "Settings", icon: Settings },
 ] as const;
 type Tab = (typeof TABS)[number]["key"];
@@ -103,6 +108,7 @@ export function AdminApp() {
               className={cn("flex shrink-0 items-center gap-2 whitespace-nowrap rounded-t-xs px-4 py-2.5 text-sm", tab === key ? "bg-porcelain-50 font-medium text-ink-900" : "text-steel-300 hover:bg-white/10 hover:text-white")}
             >
               <Icon aria-hidden="true" className="size-4" /> {zh} <span className={cn("max-sm:hidden", tab === key ? "text-steel-500" : "text-steel-400")}>· {en}</span>
+              {key === "inquiries" && state?.newInquiries ? <span className="rounded-full bg-signal-600 px-1.5 text-xs font-semibold text-white">{state.newInquiries}</span> : null}
             </a>
           ))}
         </div>
@@ -115,6 +121,8 @@ export function AdminApp() {
         {tab === "news" && <NewsPanel onSaved={refresh} />}
         {tab === "bids" && <LotsPanel onSaved={refresh} />}
         {tab === "mall" && <MallPanel onSaved={refresh} />}
+        {tab === "inquiries" && <InquiriesPanel onChanged={refresh} />}
+        {tab === "company" && <CompanyPanel onSaved={refresh} />}
         {tab === "settings" && (
           <>
             <ExcelCard onImported={refresh} />

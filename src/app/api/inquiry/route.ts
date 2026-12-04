@@ -3,8 +3,9 @@
  *
  * Accepts JSON (from the enhanced client form) or
  * application/x-www-form-urlencoded / multipart (no-JavaScript fallback).
- * Validates, rate-limits, rejects obvious bots and delivers the inquiry via the
- * configured transport(s). Responses:
+ * Validates, rate-limits, rejects obvious bots, keeps the inquiry on the
+ * server (shown on the admin page) and delivers it via the configured
+ * transport(s). It counts as received when it was kept or delivered. Responses:
  *   200 { ok: true, reference }
  *   400 { ok: false, error: "invalid", fields }
  *   429 { ok: false, error: "rateLimited" }
@@ -15,6 +16,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { deliverInquiry } from "@/lib/inquiry/deliver";
 import { rateLimit } from "@/lib/inquiry/rate-limit";
 import { MIN_FILL_MS, createReference, validateInquiry } from "@/lib/inquiry/schema";
+import { markEmailed, saveInquiry } from "@/lib/inquiry/store";
 import { defaultLocale, isLocale, type Locale } from "@/i18n/locales";
 
 export const runtime = "nodejs";
@@ -59,13 +61,19 @@ export async function POST(request: NextRequest) {
   }
 
   const reference = createReference();
+  const receivedAt = new Date().toISOString();
+  const saved = await saveInquiry(reference, receivedAt, result.data);
   const delivery = await deliverInquiry({
     reference,
     inquiry: result.data,
-    receivedAt: new Date().toISOString(),
+    receivedAt,
     ip,
     userAgent: request.headers.get("user-agent") ?? undefined,
   });
+  if (saved) {
+    await markEmailed(reference, delivery.status === "delivered");
+    return respond(ctx, { ok: true, reference }, 200);
+  }
 
   if (delivery.status === "unconfigured") {
     console.warn("[inquiry] No delivery transport configured — see .env.example");

@@ -89,8 +89,10 @@ export async function logTail(lines = 40): Promise<string> {
  * A photo folder: a car's (photos/<stock ID>), a store's (store-photos/<slug>),
  * a news article's, an auction lot's or a mall product's (news-photos/<id>…).
  */
-export type Owner = { car: string } | { store: string } | { news: string } | { lot: string } | { product: string };
-export const OWNER_KEYS = ["car", "store", "news", "lot", "product"] as const;
+export type Owner = { car: string } | { store: string } | { news: string } | { lot: string } | { product: string } | { company: string };
+export const OWNER_KEYS = ["car", "store", "news", "lot", "product", "company"] as const;
+/** The company's own pictures (only its WeChat QR code): ?company=gsauto. */
+export const COMPANY_OWNER = "gsauto";
 
 export function ownerDir(owner: Owner): string {
   if ("car" in owner) {
@@ -100,6 +102,10 @@ export function ownerDir(owner: Owner): string {
   if ("store" in owner) {
     if (!STORE_SLUG.test(owner.store)) throw new AdminError("门店无效 · Invalid store");
     return path.join(paths.storePhotos, owner.store);
+  }
+  if ("company" in owner) {
+    if (owner.company !== COMPANY_OWNER) throw new AdminError("Unknown");
+    return paths.companyPhotos;
   }
   const [folder, id] = "news" in owner ? [PHOTO_FOLDERS.news, owner.news] : "lot" in owner ? [PHOTO_FOLDERS.lots, owner.lot] : [PHOTO_FOLDERS.products, owner.product];
   if (!CONTENT_ID.test(id)) throw new AdminError("编号无效 · Invalid ID");
@@ -179,12 +185,14 @@ export async function addPhotos(owner: Owner, files: File[]): Promise<string[]> 
 export const STORE_IMAGE_KINDS = ["logo", "cover", "wechat"] as const;
 export type StoreImageKind = (typeof STORE_IMAGE_KINDS)[number];
 
-/** Sets a store's logo, cover photo or WeChat QR code (the previous one goes to the trash). */
-export async function setStoreImage(slug: string, kind: StoreImageKind, file: File) {
+/** Sets a store's logo, cover photo or WeChat QR code, or the company's WeChat QR code (the previous one goes to the trash). */
+export async function setSingleImage(owner: { store: string } | { company: string }, kind: StoreImageKind, file: File) {
+  if ("company" in owner && kind !== "wechat") throw new AdminError("Unknown");
   checkPhoto(file);
-  const dir = ownerDir({ store: slug });
+  const dir = ownerDir(owner);
+  const label = "store" in owner ? owner.store : "company";
   await fs.mkdir(dir, { recursive: true });
-  for (const other of await fs.readdir(dir)) if (other.toLowerCase().startsWith(`${kind}.`)) await toTrash(path.join(dir, other), `${slug}-${other}`);
+  for (const other of await fs.readdir(dir)) if (other.toLowerCase().startsWith(`${kind}.`)) await toTrash(path.join(dir, other), `${label}-${other}`);
   await fs.writeFile(path.join(dir, `${kind}${path.extname(file.name).toLowerCase()}`), Buffer.from(await file.arrayBuffer()));
 }
 
@@ -194,7 +202,7 @@ export async function deletePhoto(owner: Owner, name: string) {
 
 /** Makes this photo the cover (shown first) of a car, article, lot or product; the old cover becomes a normal photo. */
 export async function setCover(owner: Owner, name: string) {
-  if ("store" in owner) throw new AdminError("Not for stores");
+  if ("store" in owner || "company" in owner) throw new AdminError("Not for stores");
   const file = photoPath(owner, name);
   const dir = ownerDir(owner);
   for (const other of await fs.readdir(dir)) {

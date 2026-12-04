@@ -133,9 +133,8 @@ export default async function StorePage({ params, searchParams }: Props) {
       <section className="container-site grid gap-8 py-12 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:py-16">
         <div className="rounded-sm border border-porcelain-300 bg-white p-6 sm:p-8">
           <h2 className="text-2xl font-semibold">{t("about")}</h2>
-          <p className="mt-4 max-w-2xl text-lg leading-8 text-steel-500">{localized(store.description, locale)}</p>
           {store.photos?.length ? (
-            <ul className="mt-8 grid grid-cols-3 gap-3">
+            <ul className="mt-5 grid grid-cols-3 gap-3">
               {store.photos.slice(0, 3).map((photo) => (
                 <li key={photo} className="relative aspect-[4/3] overflow-hidden rounded-xs bg-porcelain-200">
                   <Image src={photo} alt={`${name} – ${t("photos")}`} fill sizes="(max-width: 1024px) 33vw, 20vw" className="object-cover" />
@@ -143,6 +142,7 @@ export default async function StorePage({ params, searchParams }: Props) {
               ))}
             </ul>
           ) : null}
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-steel-500">{localized(store.description, locale)}</p>
           <div className="mt-8 border-t border-porcelain-300 pt-6">
             <h3 className="label-mono text-steel-500">{t("services")}</h3>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">

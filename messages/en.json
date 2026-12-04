@@ -674,7 +674,7 @@
       },
       "where": {
         "title": "Where it is processed",
-        "body": "Inquiries are delivered to our team by email and may be processed by our email and hosting providers, which can be located outside your country."
+        "body": "Inquiries are kept on our website's server, where only our team can see them, and delivered to our team by email. They may be processed by our email and hosting providers, which can be located outside your country."
       },
       "retention": {
         "title": "How long we keep it",

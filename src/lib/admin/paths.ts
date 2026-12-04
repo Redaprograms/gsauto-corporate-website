@@ -23,6 +23,11 @@ export const paths = {
   news: path.join(DATA_DIR, "news.json"),
   lots: path.join(DATA_DIR, "lots.json"),
   products: path.join(DATA_DIR, "products.json"),
+  /** The company's contacts and figures, and its WeChat QR code (admin page). */
+  company: path.join(DATA_DIR, "company.json"),
+  companyPhotos: path.join(DATA_DIR, "company-photos"),
+  /** Every inquiry and bid sent from the website, one file each. */
+  inquiries: path.join(DATA_DIR, "inquiries"),
   /** Photos of deleted cars and stores (moved here, not erased). */
   trash: path.join(DATA_DIR, "trash"),
   password: path.join(DATA_DIR, "admin-password"),
