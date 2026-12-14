@@ -23,7 +23,7 @@ export async function Footer() {
   const year = new Date().getFullYear();
   const { contact, address } = company;
   return (
-    <footer className="relative overflow-hidden bg-ink-950 text-white">
+    <footer className="relative overflow-hidden bg-ink-950 text-white print:hidden">
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 end-[-10%] size-[36rem] rounded-full bg-signal-600/10 blur-3xl" />
       <div className="container-site relative grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12 lg:py-20">
         <div className="lg:col-span-4">

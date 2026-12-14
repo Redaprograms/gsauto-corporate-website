@@ -28,6 +28,8 @@ export const paths = {
   companyPhotos: path.join(DATA_DIR, "company-photos"),
   /** Every inquiry and bid sent from the website, one file each. */
   inquiries: path.join(DATA_DIR, "inquiries"),
+  /** The shipments buyers can follow on the tracking page (admin page). */
+  shipments: path.join(DATA_DIR, "shipments.json"),
   /** Photos of deleted cars and stores (moved here, not erased). */
   trash: path.join(DATA_DIR, "trash"),
   password: path.join(DATA_DIR, "admin-password"),

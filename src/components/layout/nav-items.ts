@@ -5,6 +5,7 @@ export const NAV_ITEMS = [
   { key: "bid", href: "/bid" },
   { key: "mall", href: "/mall" },
   { key: "services", href: "/services" },
+  { key: "track", href: "/track" },
   { key: "global", href: "/global" },
   { key: "about", href: "/about" },
   { key: "news", href: "/news" },

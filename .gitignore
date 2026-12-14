@@ -45,3 +45,6 @@ next-env.d.ts
 # Raw photo exports from the stock system (zips); processed copies go to inventory/photos.
 /车型图*/
 ~$*.xlsx
+
+# Handover documents for the company (kept off GitHub)
+/handover/

@@ -11,9 +11,9 @@ const MAX_REQUESTS = 5;
 
 const hits = new Map<string, number[]>();
 
-export function rateLimit(key: string, now = Date.now()): { allowed: boolean; retryAfterSeconds: number } {
+export function rateLimit(key: string, now = Date.now(), max = MAX_REQUESTS): { allowed: boolean; retryAfterSeconds: number } {
   const recent = (hits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
-  if (recent.length >= MAX_REQUESTS) {
+  if (recent.length >= max) {
     const retry = Math.ceil((WINDOW_MS - (now - recent[0]!)) / 1000);
     hits.set(key, recent);
     return { allowed: false, retryAfterSeconds: retry };

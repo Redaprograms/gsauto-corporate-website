@@ -19,6 +19,13 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
+/**
+ * Only the 5 languages exist: any other first part of the address (bots try
+ * /xmlrpc.php, /wp-login.php…) is "not found" at once, instead of rendering
+ * a page with an unknown language, which failed with an error.
+ */
+export const dynamicParams = false;
+
 export const viewport: Viewport = {
   themeColor: "#0c1016",
   width: "device-width",

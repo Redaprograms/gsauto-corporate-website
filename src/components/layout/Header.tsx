@@ -19,7 +19,7 @@ export async function Header() {
   const { contact } = company;
 
   return (
-    <header className="sticky top-0 z-50 bg-ink-900/95 text-white backdrop-blur-md supports-[backdrop-filter]:bg-ink-900/85">
+    <header className="sticky top-0 z-50 bg-ink-900/95 text-white backdrop-blur-md supports-[backdrop-filter]:bg-ink-900/85 print:hidden">
       {/* Utility bar */}
       <div className="hidden border-b border-white/[0.07] lg:block">
         <div className="container-site flex h-9 items-center justify-between text-[0.8125rem] text-steel-300">
@@ -60,7 +60,7 @@ export async function Header() {
         </Link>
 
         <nav aria-label={t("primary")} className="hidden xl:block">
-          <ul className="flex items-center gap-7 2xl:gap-9">
+          <ul className="flex items-center gap-5 2xl:gap-9">
             {NAV_ITEMS.map((item) => (
               <li key={item.key}>
                 <NavLink href={item.href}>{t(item.key)}</NavLink>

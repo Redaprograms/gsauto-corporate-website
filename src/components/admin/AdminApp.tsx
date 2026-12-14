@@ -1,12 +1,13 @@
 "use client";
 
-import { AlertTriangle, Building2, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Gavel, Inbox, Info, KeyRound, Loader2, LogOut, Newspaper, RefreshCw, Settings, ShoppingBag, Store, Upload, XCircle } from "lucide-react";
+import { AlertTriangle, Building2, Car, CheckCircle2, ChevronDown, Download, ExternalLink, FileSpreadsheet, Gavel, Inbox, Info, KeyRound, Loader2, LogOut, Newspaper, RefreshCw, Settings, Ship, ShoppingBag, Store, Upload, XCircle } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { CarsPanel } from "./CarsPanel";
 import { CompanyPanel } from "./CompanyPanel";
 import { LotsPanel, MallPanel, NewsPanel } from "./ContentTabs";
 import { InquiriesPanel } from "./InquiriesPanel";
+import { ShipmentsPanel } from "./ShipmentsPanel";
 import { StoresPanel } from "./StoresPanel";
 import { api, Button, Card, inputClass, Notice, upload, when, type Message } from "./ui";
 
@@ -38,6 +39,7 @@ const TABS = [
   { key: "bids", zh: "竞拍", en: "Bids", icon: Gavel },
   { key: "mall", zh: "商城", en: "Mall", icon: ShoppingBag },
   { key: "inquiries", zh: "询价", en: "Inquiries", icon: Inbox },
+  { key: "shipments", zh: "发货", en: "Shipments", icon: Ship },
   { key: "company", zh: "公司信息", en: "Company", icon: Building2 },
   { key: "settings", zh: "设置", en: "Settings", icon: Settings },
 ] as const;
@@ -105,9 +107,11 @@ export function AdminApp() {
               href={`#${key}`}
               onClick={() => setTab(key)}
               aria-current={tab === key ? "page" : undefined}
-              className={cn("flex shrink-0 items-center gap-2 whitespace-nowrap rounded-t-xs px-4 py-2.5 text-sm", tab === key ? "bg-porcelain-50 font-medium text-ink-900" : "text-steel-300 hover:bg-white/10 hover:text-white")}
+              title={en}
+              className={cn("flex shrink-0 items-center gap-2 whitespace-nowrap rounded-t-xs px-3.5 py-2.5 text-sm", tab === key ? "bg-porcelain-50 font-medium text-ink-900" : "text-steel-300 hover:bg-white/10 hover:text-white")}
             >
-              <Icon aria-hidden="true" className="size-4" /> {zh} <span className={cn("max-sm:hidden", tab === key ? "text-steel-500" : "text-steel-400")}>· {en}</span>
+              {/* The English name only on the open tab, so all tabs fit on one line. */}
+              <Icon aria-hidden="true" className="size-4" /> {zh} <span className={cn("text-steel-500 max-sm:hidden", tab !== key && "sr-only")}>· {en}</span>
               {key === "inquiries" && state?.newInquiries ? <span className="rounded-full bg-signal-600 px-1.5 text-xs font-semibold text-white">{state.newInquiries}</span> : null}
             </a>
           ))}
@@ -122,6 +126,7 @@ export function AdminApp() {
         {tab === "bids" && <LotsPanel onSaved={refresh} />}
         {tab === "mall" && <MallPanel onSaved={refresh} />}
         {tab === "inquiries" && <InquiriesPanel onChanged={refresh} />}
+        {tab === "shipments" && <ShipmentsPanel />}
         {tab === "company" && <CompanyPanel onSaved={refresh} />}
         {tab === "settings" && (
           <>

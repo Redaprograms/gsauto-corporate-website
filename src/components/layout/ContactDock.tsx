@@ -37,7 +37,7 @@ export function ContactDock({ contact = company.contact, store = false }: { cont
   const hasWechat = Boolean(contact.wechatQr || contact.wechatId);
 
   return (
-    <div {...(store ? { "data-store-dock": "" } : { "data-site-dock": "" })} className="fixed bottom-5 end-4 z-40 flex flex-col items-end gap-2.5 sm:end-5">
+    <div {...(store ? { "data-store-dock": "" } : { "data-site-dock": "" })} className="fixed bottom-5 end-4 z-40 flex flex-col items-end gap-2.5 sm:end-5 print:hidden">
       {hasWechat && wechatOpen && (
         <div role="dialog" aria-label={t("wechat")} className="mb-1 w-64 rounded-sm border border-porcelain-300 bg-white p-4 text-center shadow-lift">
           <div className="flex items-center justify-between">

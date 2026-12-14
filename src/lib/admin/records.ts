@@ -102,6 +102,18 @@ export const LABELS: Record<string, string> = {
   monthlyExportVolume: "每月出口量 · Monthly exports",
   parkingAreaSqm: "停车场面积 · Yard area",
   plateServiceStations: "上牌服务站 · Plate service stations",
+  customer: "客户 · Customer",
+  cars: "货物 · Cars shipped",
+  vessel: "船名 · Ship name",
+  imo: "IMO 编号 · IMO number",
+  container: "集装箱号 · Container number",
+  billOfLading: "提单号 · B/L number",
+  from: "起运港 · From",
+  to: "目的港 · To",
+  departure: "开船日期 · Departure",
+  eta: "预计到港 · Estimated arrival",
+  note: "给客户的说明 · Note for the buyer",
+  internalNote: "内部备注 · Internal note",
 };
 
 export function check<T>(schema: z.ZodType<T>, input: unknown): T {
