@@ -74,7 +74,7 @@ export function getBrands(locale = "en"): BrandSummary[] {
 }
 
 export function getBodyTypeCounts(): Record<BodyType, number> {
-  const counts = { sedan: 0, suv: 0, mpv: 0, van: 0, "ev-van": 0, pickup: 0, hatchback: 0, sports: 0 } satisfies Record<BodyType, number>;
+  const counts = { sedan: 0, suv: 0, mpv: 0, van: 0, "ev-van": 0, pickup: 0, truck: 0, hatchback: 0, sports: 0 } satisfies Record<BodyType, number>;
   for (const v of allVehicles) counts[v.bodyType] += 1;
   return counts;
 }

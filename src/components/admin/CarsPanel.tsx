@@ -20,7 +20,7 @@ export const STATUS_LABELS: Record<CarStatus, { zh: string; en: string; tone: st
   reserved: { zh: "已订", en: "Reserved", tone: "bg-amber-50 text-amber-900" },
   sold: { zh: "已售（不显示）", en: "Sold (hidden)", tone: "bg-porcelain-200 text-ink-700" },
 };
-const BODY_LABELS: Record<string, string> = { sedan: "轿车 · Sedan", suv: "SUV", mpv: "MPV", van: "面包车/厢式车 · Van", "ev-van": "电动厢式车 · EV van", pickup: "皮卡 · Pickup", hatchback: "两厢车 · Hatchback", sports: "跑车 · Sports" };
+const BODY_LABELS: Record<string, string> = { sedan: "轿车 · Sedan", suv: "SUV", mpv: "MPV", van: "面包车/厢式车 · Van", "ev-van": "电动厢式车 · EV van", pickup: "皮卡 · Pickup", truck: "轻卡/微卡 · Light truck", hatchback: "两厢车 · Hatchback", sports: "跑车 · Sports" };
 const POWER_LABELS: Record<string, string> = { bev: "纯电动 · Electric", phev: "插电混动 · Plug-in hybrid", erev: "增程式 · Range extender", hev: "油电混动 · Hybrid", gasoline: "汽油 · Petrol", diesel: "柴油 · Diesel" };
 const GEAR_LABELS: Record<string, string> = { automatic: "自动 · Automatic", manual: "手动 · Manual", dct: "双离合 · DCT", cvt: "无级变速 · CVT", "single-speed": "单速（电动车）· Single-speed" };
 const DRIVE_LABELS: Record<string, string> = { "2wd": "两驱 · 2WD", "4wd": "四驱 · 4WD" };

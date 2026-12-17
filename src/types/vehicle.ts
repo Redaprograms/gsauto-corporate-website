@@ -17,6 +17,7 @@ export const BODY_TYPES = [
   "van",
   "ev-van",
   "pickup",
+  "truck",
   "hatchback",
   "sports",
 ] as const;
@@ -230,6 +231,13 @@ export interface Vehicle {
   availability: Availability;
   /** Export price; leave out (or null) to show "Price on request". */
   price?: VehiclePrice | null;
+  /**
+   * Manufacturer's guide price in China (指导价) of the version shown, in CNY.
+   * Shown as "New price in China" next to the export price; never the export price.
+   */
+  msrpCny?: number | null;
+  /** Short reference shown to buyers, e.g. "GS-RC-EC75-C". Defaults to one built from the slug. */
+  reference?: string;
   featured?: boolean;
   /** Display order for "featured" listings (lower first). */
   featuredRank?: number;

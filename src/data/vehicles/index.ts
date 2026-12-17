@@ -1,4 +1,5 @@
 import type { Vehicle } from "@/types/vehicle";
+import { electricCommercialVehicles } from "./electric-commercial.ts";
 
 export const vehicles: Vehicle[] = [
   {
@@ -130,4 +131,5 @@ export const vehicles: Vehicle[] = [
     featuredRank: 4,
     source: { origin: "legacy-website", url: "https://auto.gs.cn", retrievedAt: "2026-11-21", legacyName: "Volkswagen Tiguan L" },
   },
+  ...electricCommercialVehicles,
 ];

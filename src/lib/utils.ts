@@ -20,8 +20,9 @@ export function slugify(value: string): string {
 }
 
 /** Short, human-readable reference code for a vehicle, e.g. "GS-11001785". */
-export function vehicleReference(v: { legacyId?: string; slug: string; stock?: { id: string } }): string {
+export function vehicleReference(v: { legacyId?: string; reference?: string; slug: string; stock?: { id: string } }): string {
   if (v.stock) return v.stock.id;
+  if (v.reference) return v.reference;
   return v.legacyId ? `GS-${v.legacyId}` : `GS-${v.slug.toUpperCase().slice(0, 12)}`;
 }
 

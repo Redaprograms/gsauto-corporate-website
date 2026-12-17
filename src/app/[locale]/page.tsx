@@ -197,14 +197,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
                   </span>
                 </Link>
               ))}
-              <Link href={`/vehicles?power=${NEW_ENERGY.join(",")}`} className="group col-span-2 flex flex-col justify-between gap-8 bg-white p-6 transition-colors hover:bg-ink-900 hover:text-white sm:col-span-1">
+              <Link href={`/vehicles?power=${NEW_ENERGY.join(",")}`} className="group flex flex-col justify-between gap-8 bg-white p-6 transition-colors hover:bg-ink-900 hover:text-white">
                 <span className="label-mono text-emerald-700 group-hover:text-emerald-300">{t("categories.count", { count: newEnergy })}</span>
                 <span className="flex items-center justify-between gap-3 text-lg font-semibold">
                   {t("categories.newEnergy")}
                   <Arrow className="opacity-0 transition-opacity group-hover:opacity-100" />
                 </span>
               </Link>
-              <Link href="/vehicles" className="group col-span-2 flex flex-col justify-between gap-8 bg-signal-600 p-6 text-white transition-colors hover:bg-signal-700 sm:col-span-3">
+              <Link href="/vehicles" className="group col-span-2 flex flex-col justify-between gap-8 bg-signal-600 p-6 text-white transition-colors hover:bg-signal-700">
                 <span className="label-mono text-signal-100">{t("categories.count", { count: all.length })}</span>
                 <span className="flex items-center justify-between gap-3 text-lg font-semibold">
                   {t("categories.all")}

@@ -42,8 +42,10 @@ export const BRAND_NAMES: Record<string, { zh: string; ar: string }> = {
   Neta: { zh: "哪吒", ar: "نيتا" },
   Nissan: { zh: "日产", ar: "نيسان" },
   ORA: { zh: "欧拉", ar: "أورا" },
+  Ruichi: { zh: "瑞驰", ar: "رويتشي" },
   Toyota: { zh: "丰田", ar: "تويوتا" },
   Volkswagen: { zh: "大众", ar: "فولكس واجن" },
+  VORVAN: { zh: "富万", ar: "فورفان" },
   Zotye: { zh: "众泰", ar: "زوتي" },
 };
 

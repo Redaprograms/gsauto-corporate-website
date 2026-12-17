@@ -31,3 +31,13 @@ test("every brand on the site has its Chinese and Arabic name", async () => {
     assert.ok(names?.zh && names?.ar, `${brand}: add its Chinese and Arabic names to src/data/brands.ts`);
   }
 });
+
+// Spec tables are translated by looking up their English text in `specText`.
+// next-intl reads a dot in a key as a nested name, so such a key never matches.
+test("spec translations have no dot in their English text", async () => {
+  for (const locale of ["en", "zh", "fr", "ar", "ru"]) {
+    const { specText } = (await import(`../messages/${locale}.json`, { with: { type: "json" } })).default;
+    const dotted = Object.keys(specText).filter((key) => key.includes("."));
+    assert.deepEqual(dotted, [], `${locale}: rename these specText keys`);
+  }
+});

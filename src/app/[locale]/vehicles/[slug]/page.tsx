@@ -100,6 +100,7 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
   const pageUrl = absoluteUrl(localizedPath(locale, `/vehicles/${slug}`));
   const description = (await stockSummary(vehicle, locale)) ?? vehicleDescription(vehicle, locale);
   const price = vehicle.price;
+  const msrp = stock?.msrpCny ?? vehicle.msrpCny;
   const representative = vehicle.images.some((i) => i.kind === "representative");
   const km = stock?.mileageKm != null ? sl("km", { km: formatNumber(locale, stock.mileageKm) }) : null;
   const location = stockLocation(vehicle, locale) ?? sl("yard");
@@ -215,11 +216,11 @@ export default async function VehicleDetailPage({ params }: { params: Promise<{ 
             <div className="mt-6 border-y border-porcelain-300 py-5">
               <p className="label-mono text-steel-500">{t("priceTitle")}</p>
               <Price amount={price?.amount} currency={price?.currency} basis={price?.basis} from={price?.from} sample={price?.sample} size="lg" note={Boolean(price)} className="mt-2" />
-              {stock?.msrpCny && (
+              {msrp ? (
                 <p className="mt-3 text-xs text-steel-500">
-                  {sl("msrp", { price: formatMoney(locale, stock.msrpCny, "CNY") })}
+                  {sl("msrp", { price: formatMoney(locale, msrp, "CNY") })}
                 </p>
-              )}
+              ) : null}
             </div>
 
             <dl className="divide-y divide-porcelain-300 text-sm">
